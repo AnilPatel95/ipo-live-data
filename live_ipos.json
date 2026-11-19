@@ -22,12 +22,12 @@
       "allotmentDate": "25-Nov",
       "listingDate": "27-Nov",
       "gmpValue": 67.0,
-      "gmpUpdatedTime": "19-Nov 15:37",
+      "gmpUpdatedTime": "19-Nov 19:37",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 1.75,
-      "subscriptionNii": 3.5,
-      "subscriptionRetail": 2.63,
-      "subscriptionTotal": 2.92,
+      "subscriptionQib": 2.27,
+      "subscriptionNii": 4.54,
+      "subscriptionRetail": 3.4,
+      "subscriptionTotal": 3.78,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "NSE Emerge",
@@ -93,12 +93,12 @@
       "allotmentDate": "23-Nov",
       "listingDate": "26-Nov",
       "gmpValue": 17.0,
-      "gmpUpdatedTime": "19-Nov 15:37",
+      "gmpUpdatedTime": "19-Nov 19:37",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 1.69,
-      "subscriptionNii": 3.37,
-      "subscriptionRetail": 2.53,
-      "subscriptionTotal": 2.81,
+      "subscriptionQib": 1.85,
+      "subscriptionNii": 3.7,
+      "subscriptionRetail": 2.77,
+      "subscriptionTotal": 3.08,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -163,13 +163,13 @@
       "closeDate": "23-Nov",
       "allotmentDate": "25-Nov",
       "listingDate": "27-Nov",
-      "gmpValue": 2.7,
-      "gmpUpdatedTime": "19-Nov 15:37",
+      "gmpValue": 1.9,
+      "gmpUpdatedTime": "19-Nov 19:37",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.22,
-      "subscriptionNii": 0.44,
-      "subscriptionRetail": 0.33,
-      "subscriptionTotal": 0.37,
+      "subscriptionQib": 0.23,
+      "subscriptionNii": 0.46,
+      "subscriptionRetail": 0.34,
+      "subscriptionTotal": 0.38,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -218,6 +218,77 @@
       ]
     },
     {
+      "id": "ipo_foodlinkfb",
+      "companyName": "Foodlink F&B Holdings",
+      "symbol": "FOODLINKFB",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 0.0,
+      "priceBandHigh": 0.0,
+      "lotSize": 1,
+      "issueSizeCr": 50.0,
+      "freshIssueCr": 40.0,
+      "ofsCr": 10.0,
+      "openDate": "26-Nov",
+      "closeDate": "30-Nov",
+      "allotmentDate": "1-Dec",
+      "listingDate": "3-Dec",
+      "gmpValue": 12.0,
+      "gmpUpdatedTime": "19-Nov 19:37",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Foodlink F&B Holdings is entering the Indian capital markets with an aggregate issue size of ₹50.00 Cr in the MAINBOARD segment.",
+      "strengths": [
+        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 110.0,
+          "patCr": 11.0,
+          "netWorthCr": 70.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 80.0,
+          "patCr": 8.0,
+          "netWorthCr": 55.0
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 55.0,
+          "patCr": 4.5,
+          "netWorthCr": 40.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 15.0,
+      "eps": 0.0,
+      "marketCapCr": 210.0,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Foodlink F&B Holdings operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
       "id": "ipo_shreesiddh",
       "companyName": "Shree Siddhivinayak Greentech Industries",
       "symbol": "SHREESIDDH",
@@ -235,7 +306,7 @@
       "allotmentDate": "30-Nov",
       "listingDate": "2-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "19-Nov 15:29",
+      "gmpUpdatedTime": "19-Nov 19:28",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -1482,77 +1553,6 @@
       "leadManagers": "Kotak Mahindra Capital, BofA Securities, Axis Capital, Goldman Sachs, SBI Capital",
       "useOfProceeds": [
         "Augment Tier-I capital base to meet future capital requirements and onward lending"
-      ]
-    },
-    {
-      "id": "ipo_bonfigliol",
-      "companyName": "Bonfiglioli Transmissions IPO",
-      "symbol": "BONFIGLIOL",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "LISTED",
-      "priceBandLow": 557.0,
-      "priceBandHigh": 586.0,
-      "lotSize": 25,
-      "issueSizeCr": 2533.66,
-      "freshIssueCr": 2026.93,
-      "ofsCr": 506.73,
-      "openDate": "15-Oct",
-      "closeDate": "19-Oct",
-      "allotmentDate": "21-Oct",
-      "listingDate": "23-Oct",
-      "gmpValue": 66.0,
-      "gmpUpdatedTime": "23-Oct 9:37",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 27.63,
-      "subscriptionNii": 55.26,
-      "subscriptionRetail": 41.45,
-      "subscriptionTotal": 46.05,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Bonfiglioli Transmissions IPO is entering the Indian capital markets with an aggregate issue size of ₹2,533.66 Cr in the MAINBOARD segment.",
-      "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 5574.1,
-          "patCr": 557.4,
-          "netWorthCr": 3547.1
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 4053.9,
-          "patCr": 405.4,
-          "netWorthCr": 2787.0
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 2787.0,
-          "patCr": 228.0,
-          "netWorthCr": 2026.9
-        }
-      ],
-      "listingPrice": 652.0,
-      "listingGainsPercent": 11.26,
-      "peRatio": 21.0,
-      "eps": 26.64,
-      "marketCapCr": 10641.4,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Bonfiglioli Transmissions IPO operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
       ]
     },
     {
