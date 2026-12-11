@@ -1,0 +1,32 @@
+name: Auto-Sync Live IPOs to CDN
+
+on:
+  schedule:
+    # 10:00 AM, 1:30 PM, and 6:30 PM IST (Mon-Fri) plus daily weekend check
+    - cron: '30 4,8,13 * * 1-5'
+    - cron: '30 6 * * 0,6'
+  workflow_dispatch:
+
+jobs:
+  sync-feed:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Feed Repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run IPO Aggregator Engine
+        run: python scripts/sync_live_ipos.py
+
+      - name: Commit and Push Live IPO Feed
+        run: |
+          git config --global user.name "IPO Tracker Bot"
+          git config --global user.email "bot@shuttletechnologies.com"
+          git add live_ipos.json
+          git diff --staged --quiet || (git commit -m "chore(feed): Automated live IPO feed update" && git push)
