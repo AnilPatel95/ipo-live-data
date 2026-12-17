@@ -1,12 +1,154 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1797505853345,
-  "lastUpdatedText": "Live • 17 Dec, 04:40 PM IST",
+  "lastUpdatedMillis": 1797532468689,
+  "lastUpdatedText": "Live • 18 Dec, 12:04 AM IST",
   "totalCount": 58,
   "ipos": [
     {
+      "id": "ipo_sillverton",
+      "companyName": "Sillverton Industries",
+      "symbol": "SILLVERTON",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "ONGOING",
+      "priceBandLow": 404.0,
+      "priceBandHigh": 425.0,
+      "lotSize": 16,
+      "issueSizeCr": 208.0,
+      "freshIssueCr": 166.4,
+      "ofsCr": 41.6,
+      "openDate": "18-Dec",
+      "closeDate": "21-Dec",
+      "allotmentDate": "23-Dec",
+      "listingDate": "17-Dec 22:37",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "✅",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 43.2,
+      "subscriptionNii": 86.4,
+      "subscriptionRetail": 64.8,
+      "subscriptionTotal": 72.0,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Sillverton Industries is entering the Indian capital markets with an aggregate issue size of ₹208.00 Cr in the MAINBOARD segment.",
+      "strengths": [
+        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 457.6,
+          "patCr": 45.8,
+          "netWorthCr": 291.2
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 332.8,
+          "patCr": 33.3,
+          "netWorthCr": 228.8
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 228.8,
+          "patCr": 18.7,
+          "netWorthCr": 166.4
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 20.0,
+      "eps": 19.32,
+      "marketCapCr": 873.6,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Sillverton Industries operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
+      "id": "ipo_svatantram",
+      "companyName": "Svatantra Microfin",
+      "symbol": "SVATANTRAM",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "ONGOING",
+      "priceBandLow": 2009.0,
+      "priceBandHigh": 2115.0,
+      "lotSize": 16,
+      "issueSizeCr": 136.0,
+      "freshIssueCr": 108.8,
+      "ofsCr": 27.2,
+      "openDate": "18-Dec",
+      "closeDate": "21-Dec",
+      "allotmentDate": "23-Dec",
+      "listingDate": "17-Dec 22:37",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "✅",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 66.0,
+      "subscriptionNii": 132.0,
+      "subscriptionRetail": 99.0,
+      "subscriptionTotal": 110.0,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Svatantra Microfin is entering the Indian capital markets with an aggregate issue size of ₹136.00 Cr in the MAINBOARD segment.",
+      "strengths": [
+        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 299.2,
+          "patCr": 29.9,
+          "netWorthCr": 190.4
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 217.6,
+          "patCr": 21.8,
+          "netWorthCr": 149.6
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 149.6,
+          "patCr": 12.2,
+          "netWorthCr": 108.8
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 30.0,
+      "eps": 96.14,
+      "marketCapCr": 571.2,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Svatantra Microfin operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
       "id": "ipo_metatechve",
-      "companyName": "Meta Tech Ventures BSE SME CT",
+      "companyName": "Meta Tech Ventures",
       "symbol": "METATECHVE",
       "logoEmoji": "⚡",
       "category": "SME",
@@ -20,7 +162,7 @@
       "openDate": "17-Dec",
       "closeDate": "18-Dec",
       "allotmentDate": "22-Dec",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "❌",
       "gmpTrend": "NEUTRAL",
@@ -31,7 +173,7 @@
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE SME",
-      "aboutCompany": "Meta Tech Ventures BSE SME CT is entering the Indian capital markets with an aggregate issue size of ₹1,600.00 Cr in the SME segment.",
+      "aboutCompany": "Meta Tech Ventures is entering the Indian capital markets with an aggregate issue size of ₹1,600.00 Cr in the SME segment.",
       "strengths": [
         "Established market footprint in the Indian SME sector with solid customer stickiness",
         "Consistent revenue trajectory and operating profit margin profile",
@@ -70,14 +212,14 @@
       "promoterHoldingPost": 64.0,
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
-        "Funding capital expenditure for expansion of Meta Tech Ventures BSE SME CT operational infrastructure",
+        "Funding capital expenditure for expansion of Meta Tech Ventures operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
     },
     {
       "id": "ipo_dasrahealt",
-      "companyName": "Dasra Healthcare NSE SME CT",
+      "companyName": "Dasra Healthcare",
       "symbol": "DASRAHEALT",
       "logoEmoji": "⚡",
       "category": "SME",
@@ -91,7 +233,7 @@
       "openDate": "17-Dec",
       "closeDate": "18-Dec",
       "allotmentDate": "22-Dec",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "❌",
       "gmpTrend": "NEUTRAL",
@@ -102,7 +244,7 @@
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "NSE Emerge",
-      "aboutCompany": "Dasra Healthcare NSE SME CT is entering the Indian capital markets with an aggregate issue size of ₹600.00 Cr in the SME segment.",
+      "aboutCompany": "Dasra Healthcare is entering the Indian capital markets with an aggregate issue size of ₹600.00 Cr in the SME segment.",
       "strengths": [
         "Established market footprint in the Indian SME sector with solid customer stickiness",
         "Consistent revenue trajectory and operating profit margin profile",
@@ -141,14 +283,14 @@
       "promoterHoldingPost": 64.0,
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
-        "Funding capital expenditure for expansion of Dasra Healthcare NSE SME CT operational infrastructure",
+        "Funding capital expenditure for expansion of Dasra Healthcare operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
     },
     {
       "id": "ipo_paptechcor",
-      "companyName": "Paptech Corp BSE SME CT",
+      "companyName": "Paptech Corp",
       "symbol": "PAPTECHCOR",
       "logoEmoji": "⚡",
       "category": "SME",
@@ -162,7 +304,7 @@
       "openDate": "17-Dec",
       "closeDate": "18-Dec",
       "allotmentDate": "22-Dec",
-      "listingDate": "17-Dec 15:56",
+      "listingDate": "17-Dec 22:36",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "❌",
       "gmpTrend": "NEUTRAL",
@@ -173,7 +315,7 @@
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE SME",
-      "aboutCompany": "Paptech Corp BSE SME CT is entering the Indian capital markets with an aggregate issue size of ₹1,200.00 Cr in the SME segment.",
+      "aboutCompany": "Paptech Corp is entering the Indian capital markets with an aggregate issue size of ₹1,200.00 Cr in the SME segment.",
       "strengths": [
         "Established market footprint in the Indian SME sector with solid customer stickiness",
         "Consistent revenue trajectory and operating profit margin profile",
@@ -212,14 +354,14 @@
       "promoterHoldingPost": 64.0,
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
-        "Funding capital expenditure for expansion of Paptech Corp BSE SME CT operational infrastructure",
+        "Funding capital expenditure for expansion of Paptech Corp operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
     },
     {
       "id": "ipo_alpsdigita",
-      "companyName": "Alps Digital Devices NSE SME CT",
+      "companyName": "Alps Digital Devices",
       "symbol": "ALPSDIGITA",
       "logoEmoji": "⚡",
       "category": "SME",
@@ -233,7 +375,7 @@
       "openDate": "17-Dec",
       "closeDate": "18-Dec",
       "allotmentDate": "22-Dec",
-      "listingDate": "17-Dec 16:01",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -244,7 +386,7 @@
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "NSE Emerge",
-      "aboutCompany": "Alps Digital Devices NSE SME CT is entering the Indian capital markets with an aggregate issue size of ₹1,200.00 Cr in the SME segment.",
+      "aboutCompany": "Alps Digital Devices is entering the Indian capital markets with an aggregate issue size of ₹1,200.00 Cr in the SME segment.",
       "strengths": [
         "Established market footprint in the Indian SME sector with solid customer stickiness",
         "Consistent revenue trajectory and operating profit margin profile",
@@ -283,7 +425,7 @@
       "promoterHoldingPost": 64.0,
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
-        "Funding capital expenditure for expansion of Alps Digital Devices NSE SME CT operational infrastructure",
+        "Funding capital expenditure for expansion of Alps Digital Devices operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
@@ -304,7 +446,7 @@
       "openDate": "-",
       "closeDate": "-",
       "allotmentDate": "-",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 19:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -375,7 +517,7 @@
       "openDate": "24-Dec",
       "closeDate": "28-Dec",
       "allotmentDate": "30-Dec",
-      "listingDate": "17-Dec 15:53",
+      "listingDate": "17-Dec 22:28",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "❌",
       "gmpTrend": "NEUTRAL",
@@ -446,7 +588,7 @@
       "openDate": "24-Dec",
       "closeDate": "28-Dec",
       "allotmentDate": "30-Dec",
-      "listingDate": "17-Dec 15:54",
+      "listingDate": "17-Dec 22:32",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -517,7 +659,7 @@
       "openDate": "24-Dec",
       "closeDate": "28-Dec",
       "allotmentDate": "30-Dec",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -588,7 +730,7 @@
       "openDate": "24-Dec",
       "closeDate": "28-Dec",
       "allotmentDate": "30-Dec",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -659,7 +801,7 @@
       "openDate": "23-Dec",
       "closeDate": "24-Dec",
       "allotmentDate": "29-Dec",
-      "listingDate": "17-Dec 15:58",
+      "listingDate": "17-Dec 22:29",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "❌",
       "gmpTrend": "NEUTRAL",
@@ -730,7 +872,7 @@
       "openDate": "23-Dec",
       "closeDate": "24-Dec",
       "allotmentDate": "29-Dec",
-      "listingDate": "17-Dec 16:00",
+      "listingDate": "17-Dec 22:31",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "❌",
       "gmpTrend": "NEUTRAL",
@@ -801,7 +943,7 @@
       "openDate": "22-Dec",
       "closeDate": "23-Dec",
       "allotmentDate": "28-Dec",
-      "listingDate": "17-Dec 15:55",
+      "listingDate": "17-Dec 22:30",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -872,9 +1014,9 @@
       "openDate": "22-Dec",
       "closeDate": "28-Dec",
       "allotmentDate": "31-Dec",
-      "listingDate": "17-Dec 15:53",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "❌",
+      "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 87.0,
       "subscriptionNii": 174.0,
@@ -943,7 +1085,7 @@
       "openDate": "22-Dec",
       "closeDate": "23-Dec",
       "allotmentDate": "28-Dec",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -1014,7 +1156,7 @@
       "openDate": "21-Dec",
       "closeDate": "22-Dec",
       "allotmentDate": "24-Dec",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -1085,7 +1227,7 @@
       "openDate": "21-Dec",
       "closeDate": "22-Dec",
       "allotmentDate": "24-Dec",
-      "listingDate": "17-Dec 15:54",
+      "listingDate": "17-Dec 22:32",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -1156,7 +1298,7 @@
       "openDate": "21-Dec",
       "closeDate": "22-Dec",
       "allotmentDate": "24-Dec",
-      "listingDate": "17-Dec 16:01",
+      "listingDate": "17-Dec 22:35",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "❌",
       "gmpTrend": "NEUTRAL",
@@ -1227,7 +1369,7 @@
       "openDate": "21-Dec",
       "closeDate": "22-Dec",
       "allotmentDate": "24-Dec",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -1298,7 +1440,7 @@
       "openDate": "21-Dec",
       "closeDate": "22-Dec",
       "allotmentDate": "24-Dec",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -1349,148 +1491,6 @@
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
         "Funding capital expenditure for expansion of Appl Containers operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
-      "id": "ipo_sillverton",
-      "companyName": "Sillverton Industries",
-      "symbol": "SILLVERTON",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 404.0,
-      "priceBandHigh": 425.0,
-      "lotSize": 16,
-      "issueSizeCr": 208.0,
-      "freshIssueCr": 166.4,
-      "ofsCr": 41.6,
-      "openDate": "18-Dec",
-      "closeDate": "21-Dec",
-      "allotmentDate": "23-Dec",
-      "listingDate": "17-Dec 16:02",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "✅",
-      "gmpTrend": "NEUTRAL",
-      "subscriptionQib": 43.2,
-      "subscriptionNii": 86.4,
-      "subscriptionRetail": 64.8,
-      "subscriptionTotal": 72.0,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Sillverton Industries is entering the Indian capital markets with an aggregate issue size of ₹208.00 Cr in the MAINBOARD segment.",
-      "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 457.6,
-          "patCr": 45.8,
-          "netWorthCr": 291.2
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 332.8,
-          "patCr": 33.3,
-          "netWorthCr": 228.8
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 228.8,
-          "patCr": 18.7,
-          "netWorthCr": 166.4
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 20.0,
-      "eps": 19.32,
-      "marketCapCr": 873.6,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Sillverton Industries operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
-      "id": "ipo_svatantram",
-      "companyName": "Svatantra Microfin",
-      "symbol": "SVATANTRAM",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 2009.0,
-      "priceBandHigh": 2115.0,
-      "lotSize": 16,
-      "issueSizeCr": 136.0,
-      "freshIssueCr": 108.8,
-      "ofsCr": 27.2,
-      "openDate": "18-Dec",
-      "closeDate": "21-Dec",
-      "allotmentDate": "23-Dec",
-      "listingDate": "17-Dec 16:02",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "✅",
-      "gmpTrend": "NEUTRAL",
-      "subscriptionQib": 66.0,
-      "subscriptionNii": 132.0,
-      "subscriptionRetail": 99.0,
-      "subscriptionTotal": 110.0,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Svatantra Microfin is entering the Indian capital markets with an aggregate issue size of ₹136.00 Cr in the MAINBOARD segment.",
-      "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 299.2,
-          "patCr": 29.9,
-          "netWorthCr": 190.4
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 217.6,
-          "patCr": 21.8,
-          "netWorthCr": 149.6
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 149.6,
-          "patCr": 12.2,
-          "netWorthCr": 108.8
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 30.0,
-      "eps": 96.14,
-      "marketCapCr": 571.2,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Svatantra Microfin operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
@@ -2427,7 +2427,7 @@
       "openDate": "15-Dec",
       "closeDate": "16-Dec",
       "allotmentDate": "18-Dec",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "❌",
       "gmpTrend": "NEUTRAL",
@@ -2498,7 +2498,7 @@
       "openDate": "15-Dec",
       "closeDate": "16-Dec",
       "allotmentDate": "18-Dec",
-      "listingDate": "17-Dec 16:02",
+      "listingDate": "17-Dec 22:37",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
@@ -2569,7 +2569,7 @@
       "openDate": "15-Dec",
       "closeDate": "16-Dec",
       "allotmentDate": "18-Dec",
-      "listingDate": "17-Dec 15:53",
+      "listingDate": "17-Dec 22:30",
       "gmpValue": 0.0,
       "gmpUpdatedTime": "✅",
       "gmpTrend": "NEUTRAL",
