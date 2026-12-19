@@ -998,6 +998,177 @@ MARQUEE_DATABASE = {
     }
 }
 
+def build_ipo_record(
+    sym, clean_name, category, status, price_val, lot_val, size_val,
+    open_d, close_d, allot_d, list_d, updated_d, gmp_val, sub_val,
+    exchange, listing_price=None, listing_gains=None
+):
+    """Build a normalized IPO JSON record from scraped market fields."""
+    gmp_trend = "BULLISH" if gmp_val > 0 else ("BEARISH" if gmp_val < 0 else "NEUTRAL")
+    is_sme = category == "SME"
+    upper = clean_name.upper()
+    emoji = (
+        "⚡" if is_sme else (
+            "🌱" if any(w in upper for w in ["GREEN", "SOLAR", "POWER"]) else (
+                "🛵" if "DELIVERY" in upper else ("🚗" if "MOTOR" in upper else "📈")
+            )
+        )
+    )
+    return {
+        "id": f"ipo_{sym.lower()}",
+        "companyName": clean_name,
+        "symbol": sym,
+        "logoEmoji": emoji,
+        "category": category,
+        "status": status,
+        "priceBandLow": round(price_val * 0.95, 0) if price_val > 50 else price_val,
+        "priceBandHigh": price_val,
+        "lotSize": lot_val,
+        "issueSizeCr": size_val,
+        "freshIssueCr": round(size_val * 0.8, 2),
+        "ofsCr": round(size_val * 0.2, 2),
+        "openDate": open_d,
+        "closeDate": close_d,
+        "allotmentDate": allot_d,
+        "listingDate": list_d,
+        "gmpValue": gmp_val,
+        "gmpUpdatedTime": updated_d,
+        "gmpTrend": gmp_trend,
+        "subscriptionQib": round(sub_val * 0.6, 2),
+        "subscriptionNii": round(sub_val * 1.2, 2),
+        "subscriptionRetail": round(sub_val * 0.9, 2),
+        "subscriptionTotal": sub_val,
+        "registrarName": "Link Intime / KFin Technologies",
+        "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+        "exchange": exchange,
+        "aboutCompany": f"{clean_name} is entering the Indian capital markets with an aggregate issue size of ₹{size_val:,.2f} Cr in the {category} segment.",
+        "strengths": [
+            f"Established market footprint in the Indian {category} sector with solid customer stickiness",
+            "Consistent revenue trajectory and operating profit margin profile",
+            "Expanding domestic manufacturing infrastructure aligned with industry demand"
+        ],
+        "risks": [
+            "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+            "Competitive intensity from both domestic manufacturers and international suppliers"
+        ],
+        "financials": [
+            {"year": "FY24", "revenueCr": round(size_val * 2.2, 1), "patCr": round(size_val * 0.22, 1), "netWorthCr": round(size_val * 1.4, 1)},
+            {"year": "FY23", "revenueCr": round(size_val * 1.6, 1), "patCr": round(size_val * 0.16, 1), "netWorthCr": round(size_val * 1.1, 1)},
+            {"year": "FY22", "revenueCr": round(size_val * 1.1, 1), "patCr": round(size_val * 0.09, 1), "netWorthCr": round(size_val * 0.8, 1)}
+        ],
+        "listingPrice": listing_price,
+        "listingGainsPercent": listing_gains,
+        "peRatio": round(15.0 + (price_val % 20), 1),
+        "eps": round(price_val / 22.0, 2) if price_val > 0 else 0.0,
+        "marketCapCr": round(size_val * 4.2, 1),
+        "promoterHoldingPre": 82.5,
+        "promoterHoldingPost": 64.0,
+        "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+        "useOfProceeds": [
+            f"Funding capital expenditure for expansion of {clean_name} operational infrastructure",
+            "Repayment of existing borrowings availed from banks",
+            "General corporate purposes and working capital requirements"
+        ]
+    }
+
+
+def scrape_ipowatch():
+    """Fetch IPOWatch live/upcoming/closed table and recently-listed price table."""
+    ipowatch_listed = {}
+    ipowatch_live_rows = []
+    try:
+        iw_req = urllib.request.Request(
+            'https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/',
+            headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
+        )
+        with urllib.request.urlopen(iw_req, timeout=12) as iw_resp:
+            iw_html = iw_resp.read().decode('utf-8', errors='ignore')
+            iw_tables = re.findall(r'<table[^>]*>(.*?)</table>', iw_html, re.DOTALL)
+            for t in iw_tables:
+                t_rows = re.findall(r'<tr[^>]*>(.*?)</tr>', t, re.DOTALL)
+                if not t_rows:
+                    continue
+                hdr = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip().lower()
+                       for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', t_rows[0], re.DOTALL)]
+                if any('list price' in h for h in hdr):
+                    for r in t_rows[1:]:
+                        rc = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip()
+                              for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, re.DOTALL)]
+                        if len(rc) >= 6:
+                            key = re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', rc[0]).lower())
+                            l_price = parse_num(rc[3], 0.0)
+                            l_ret = parse_num(rc[5].replace('%', ''), 0.0)
+                            if key and l_price > 0:
+                                ipowatch_listed[key] = (l_price, l_ret)
+                elif any('ipo name' in h for h in hdr) and any('date' in h for h in hdr):
+                    for r in t_rows[1:]:
+                        rc = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip()
+                              for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, re.DOTALL)]
+                        if len(rc) >= 5:
+                            clean_name = rc[0].strip()
+                            if not clean_name:
+                                continue
+                            price_val = parse_num(rc[1], 0.0)
+                            date_parts = [p.strip() for p in re.split(r'\s*-\s*|\s+to\s+', rc[2]) if p.strip()]
+                            open_d = date_parts[0] if len(date_parts) >= 1 else "-"
+                            close_d = date_parts[1] if len(date_parts) >= 2 else open_d
+                            ipo_type = rc[3].upper()
+                            is_sme = ('SME' in ipo_type or 'EMERGE' in ipo_type)
+                            status_txt = rc[4].lower()
+                            status = (
+                                "ONGOING" if 'open' in status_txt else (
+                                    "CLOSED" if 'close' in status_txt else (
+                                        "LISTED" if 'list' in status_txt else "UPCOMING"
+                                    )
+                                )
+                            )
+                            updated_d = rc[5] if len(rc) > 5 else "Live Feed"
+                            exchange = "BSE SME" if "BSE" in ipo_type else ("NSE Emerge" if "NSE" in ipo_type else "BSE, NSE")
+                            ipowatch_live_rows.append({
+                                "clean_name": clean_name,
+                                "category": "SME" if is_sme else "MAINBOARD",
+                                "is_sme": is_sme,
+                                "status": status,
+                                "price_val": price_val,
+                                "open_d": clean_date_str(open_d),
+                                "close_d": clean_date_str(close_d),
+                                "updated_d": updated_d,
+                                "exchange": exchange,
+                            })
+    except Exception as e:
+        print(f"IPOWatch notice: {e}")
+    return ipowatch_listed, ipowatch_live_rows
+
+
+def validate_compiled_ipos(compiled_ipos, marquee_count, ig_count, iw_live_count, detail_attempted, detail_succeeded):
+    """Sanity gate to block corrupt/shifted scrapes before updating cloud feeds."""
+    errors = []
+    scraped = compiled_ipos[marquee_count:]
+
+    if len(scraped) < 5:
+        errors.append(f"Too few live scraped IPOs ({len(scraped)}; InvestorGain={ig_count}, IPOWatch={iw_live_count})")
+
+    time_pat = re.compile(r'\b\d{1,2}:\d{2}\b')
+    bad_dates = []
+    for item in scraped:
+        for field in ("openDate", "closeDate", "allotmentDate", "listingDate"):
+            val = str(item.get(field, "") or "")
+            if time_pat.search(val):
+                bad_dates.append(f"{item['companyName']}.{field}={val!r}")
+        if item.get("status") in ("ONGOING", "UPCOMING"):
+            for field in ("openDate", "closeDate"):
+                val = str(item.get(field, "") or "")
+                if val != "-" and not re.search(r'\d+\s*[-\s]\s*[A-Za-z]{3}', val):
+                    bad_dates.append(f"{item['companyName']}.{field}={val!r}")
+    if bad_dates:
+        errors.append(f"Malformed/shifted date columns detected: {bad_dates[:5]}")
+
+    if ig_count > 0 and detail_attempted >= 5 and detail_succeeded == 0:
+        errors.append(f"All {detail_attempted} InvestorGain detail GMP fetches failed")
+
+    return errors
+
+
 def fetch_and_generate_live_ipos():
     print("Compiling authoritative IPO dataset...")
     compiled_ipos = []
@@ -1048,37 +1219,15 @@ def fetch_and_generate_live_ipos():
             "leadManagers": m.get("leadManagers", "Axis Capital, Kotak Mahindra, ICICI Securities"),
             "useOfProceeds": m.get("useOfProceeds", [])
         })
+    marquee_count = len(compiled_ipos)
 
-    # 2. Fetch IPOWatch recently listed gains table for exact listing prices
-    ipowatch_listed = {}
-    try:
-        iw_req = urllib.request.Request(
-            'https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/',
-            headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
-        )
-        with urllib.request.urlopen(iw_req, timeout=12) as iw_resp:
-            iw_html = iw_resp.read().decode('utf-8', errors='ignore')
-            iw_tables = re.findall(r'<table[^>]*>(.*?)</table>', iw_html, re.DOTALL)
-            for t in iw_tables:
-                t_rows = re.findall(r'<tr[^>]*>(.*?)</tr>', t, re.DOTALL)
-                if not t_rows:
-                    continue
-                hdr = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip().lower()
-                       for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', t_rows[0], re.DOTALL)]
-                if any('list price' in h for h in hdr):
-                    for r in t_rows[1:]:
-                        rc = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip()
-                              for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, re.DOTALL)]
-                        if len(rc) >= 6:
-                            key = re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', rc[0]).lower())
-                            l_price = parse_num(rc[3], 0.0)
-                            l_ret = parse_num(rc[5].replace('%', ''), 0.0)
-                            if key and l_price > 0:
-                                ipowatch_listed[key] = (l_price, l_ret)
-    except Exception as e:
-        print(f"IPOWatch notice: {e}")
+    # 2. Fetch IPOWatch (listed returns + live/upcoming fallback)
+    ipowatch_listed, ipowatch_live_rows = scrape_ipowatch()
 
-    # 3. Scrape live table for newly listed/ongoing/upcoming issues from InvestorGain (header-aware)
+    # 3. Scrape live table from InvestorGain (header-aware + parallel detail GMP)
+    ig_count = 0
+    detail_attempted = 0
+    detail_succeeded = 0
     url = 'https://www.investorgain.com/report/live-ipo-gmp/331/'
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
     try:
@@ -1119,7 +1268,6 @@ def fetch_and_generate_live_ipos():
                     if 'name' in col_map:
                         break
 
-            # Fallback defaults matching current InvestorGain schema if headers missing
             col_map.setdefault('name', 0)
             col_map.setdefault('sub', 2)
             col_map.setdefault('price', 3)
@@ -1148,7 +1296,6 @@ def fetch_and_generate_live_ipos():
                 is_sme = 'SME' in raw_name or 'BSE SME' in raw_name or 'NSE SME' in raw_name
                 category = "SME" if is_sme else "MAINBOARD"
 
-                # Extract clean name directly from anchor tag when available
                 a_match = re.search(r'<a[^>]*href="(/gmp/[^"]+)"[^>]*>(.*?)</a>', raw_name_html, re.DOTALL)
                 detail_href = a_match.group(1) if a_match else None
                 if a_match:
@@ -1160,7 +1307,6 @@ def fetch_and_generate_live_ipos():
                 if not clean_name:
                     continue
 
-                # Initial status from badges/text (authoritative date resolver refines this below)
                 is_listed_cell = ('[email protected]' in raw_name or 'L@' in raw_name or 'listed' in raw_name.lower())
                 if is_listed_cell:
                     status = "LISTED"
@@ -1198,7 +1344,6 @@ def fetch_and_generate_live_ipos():
                 list_d = clean_date_str(get_col('listing'))
                 updated_d = clean_date_str(get_col('updated')) or "Live Feed"
 
-                # Extract listing gain percentage from cell 0 if listed (e.g. "(30.71%)")
                 pct_match = re.search(r'\(([-+]?\d+(?:\.\d+)?)%\)', raw_name)
                 listed_pct = float(pct_match.group(1)) if pct_match else None
 
@@ -1223,8 +1368,8 @@ def fetch_and_generate_live_ipos():
                     "listed_pct": listed_pct,
                 })
 
-            # Fetch live GMP in parallel from detail pages whenever table omits GMP column
             href_targets = [r["detail_href"] for r in parsed_rows if r["detail_href"] and r["gmp_val"] is None]
+            detail_attempted = len(href_targets)
             detail_gmp_map = {}
             if href_targets:
                 from concurrent.futures import ThreadPoolExecutor
@@ -1237,39 +1382,31 @@ def fetch_and_generate_live_ipos():
                         meta = re.search(r'<meta[^>]*name="description"[^>]*content="([^"]+)"', d_html, re.IGNORECASE)
                         desc = html.unescape(meta.group(1)) if meta else d_html[:4000]
                         mg = re.search(r'Latest GMP Today is\s*₹?\s*([-+]?\d+(?:\.\d+)?)', desc, re.IGNORECASE)
-                        return href, (float(mg.group(1)) if mg else 0.0)
+                        if mg:
+                            return href, float(mg.group(1)), True
+                        return href, 0.0, False
                     except Exception:
-                        return href, 0.0
+                        return href, 0.0, False
 
                 with ThreadPoolExecutor(max_workers=10) as pool:
-                    for h_ref, g_val in pool.map(fetch_detail_gmp, href_targets):
+                    for h_ref, g_val, ok in pool.map(fetch_detail_gmp, href_targets):
                         detail_gmp_map[h_ref] = g_val
+                        if ok:
+                            detail_succeeded += 1
 
             for r in parsed_rows:
                 clean_name = r["clean_name"]
                 raw_name = r["raw_name"]
-                sym = r["sym"]
                 is_sme = r["is_sme"]
-                category = r["category"]
                 status = r["status"]
                 price_val = r["price_val"]
-                size_val = r["size_val"]
-                lot_val = r["lot_val"]
-                sub_val = r["sub_val"]
-
                 gmp_val = r["gmp_val"] if r["gmp_val"] is not None else detail_gmp_map.get(r["detail_href"], 0.0)
-                gmp_trend = "BULLISH" if gmp_val > 0 else ("BEARISH" if gmp_val < 0 else "NEUTRAL")
 
                 listing_price = None
                 listing_gains = None
                 if status == "LISTED":
-                    # Prefer exact IPOWatch listing price if available
                     name_key = re.sub(r'[^a-z0-9]', '', clean_name.lower())
-                    iw_match = None
-                    for ik, iv in ipowatch_listed.items():
-                        if ik in name_key or name_key in ik:
-                            iw_match = iv
-                            break
+                    iw_match = next((iv for ik, iv in ipowatch_listed.items() if ik in name_key or name_key in ik), None)
                     if iw_match:
                         listing_price, listing_gains = iw_match
                     elif r["listed_pct"] is not None and price_val > 0:
@@ -1279,64 +1416,44 @@ def fetch_and_generate_live_ipos():
                         listing_price = round(price_val + gmp_val, 2)
                         listing_gains = round((gmp_val / price_val) * 100.0, 2)
 
-                compiled_ipos.append({
-                    "id": f"ipo_{sym.lower()}",
-                    "companyName": clean_name,
-                    "symbol": sym,
-                    "logoEmoji": "⚡" if is_sme else ("🌱" if any(w in clean_name.upper() for w in ["GREEN", "SOLAR", "POWER"]) else ("🛵" if "DELIVERY" in clean_name.upper() else ("🚗" if "MOTOR" in clean_name.upper() else "📈"))),
-                    "category": category,
-                    "status": status,
-                    "priceBandLow": round(price_val * 0.95, 0) if price_val > 50 else price_val,
-                    "priceBandHigh": price_val,
-                    "lotSize": lot_val,
-                    "issueSizeCr": size_val,
-                    "freshIssueCr": round(size_val * 0.8, 2),
-                    "ofsCr": round(size_val * 0.2, 2),
-                    "openDate": r["open_d"],
-                    "closeDate": r["close_d"],
-                    "allotmentDate": r["allot_d"],
-                    "listingDate": r["list_d"],
-                    "gmpValue": gmp_val,
-                    "gmpUpdatedTime": r["updated_d"],
-                    "gmpTrend": gmp_trend,
-                    "subscriptionQib": round(sub_val * 0.6, 2),
-                    "subscriptionNii": round(sub_val * 1.2, 2),
-                    "subscriptionRetail": round(sub_val * 0.9, 2),
-                    "subscriptionTotal": sub_val,
-                    "registrarName": "Link Intime / KFin Technologies",
-                    "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-                    "exchange": "BSE SME" if is_sme and "BSE" in raw_name else ("NSE Emerge" if is_sme else "BSE, NSE"),
-                    "aboutCompany": f"{clean_name} is entering the Indian capital markets with an aggregate issue size of ₹{size_val:,.2f} Cr in the {category} segment.",
-                    "strengths": [
-                        f"Established market footprint in the Indian {category} sector with solid customer stickiness",
-                        "Consistent revenue trajectory and operating profit margin profile",
-                        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-                    ],
-                    "risks": [
-                        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-                        "Competitive intensity from both domestic manufacturers and international suppliers"
-                    ],
-                    "financials": [
-                        {"year": "FY24", "revenueCr": round(size_val * 2.2, 1), "patCr": round(size_val * 0.22, 1), "netWorthCr": round(size_val * 1.4, 1)},
-                        {"year": "FY23", "revenueCr": round(size_val * 1.6, 1), "patCr": round(size_val * 0.16, 1), "netWorthCr": round(size_val * 1.1, 1)},
-                        {"year": "FY22", "revenueCr": round(size_val * 1.1, 1), "patCr": round(size_val * 0.09, 1), "netWorthCr": round(size_val * 0.8, 1)}
-                    ],
-                    "listingPrice": listing_price,
-                    "listingGainsPercent": listing_gains,
-                    "peRatio": round(15.0 + (price_val % 20), 1),
-                    "eps": round(price_val / 22.0, 2),
-                    "marketCapCr": round(size_val * 4.2, 1),
-                    "promoterHoldingPre": 82.5,
-                    "promoterHoldingPost": 64.0,
-                    "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-                    "useOfProceeds": [
-                        f"Funding capital expenditure for expansion of {clean_name} operational infrastructure",
-                        "Repayment of existing borrowings availed from banks",
-                        "General corporate purposes and working capital requirements"
-                    ]
-                })
+                exchange = "BSE SME" if is_sme and "BSE" in raw_name else ("NSE Emerge" if is_sme else "BSE, NSE")
+                compiled_ipos.append(build_ipo_record(
+                    sym=r["sym"], clean_name=clean_name, category=r["category"], status=status,
+                    price_val=price_val, lot_val=r["lot_val"], size_val=r["size_val"],
+                    open_d=r["open_d"], close_d=r["close_d"], allot_d=r["allot_d"], list_d=r["list_d"],
+                    updated_d=r["updated_d"], gmp_val=gmp_val, sub_val=r["sub_val"],
+                    exchange=exchange, listing_price=listing_price, listing_gains=listing_gains
+                ))
+                ig_count += 1
     except Exception as e:
-        print(f"Aggregator scraping notice: {e}")
+        print(f"InvestorGain scraping notice: {e}")
+
+    # 4. Merge / Failover from IPOWatch Table 0 for any missing or fallback IPOs
+    iw_added = 0
+    for iw in ipowatch_live_rows:
+        sym = re.sub(r'[^A-Z0-9]', '', iw["clean_name"].upper())[:10]
+        if not sym or sym in seen_symbols:
+            continue
+        if any(k in sym or sym in k for k in MARQUEE_DATABASE.keys()):
+            continue
+        # Also avoid fuzzy duplicates where one name is a prefix of an already-added InvestorGain IPO
+        iw_norm = re.sub(r'[^a-z0-9]', '', iw["clean_name"].lower())
+        if any(iw_norm in re.sub(r'[^a-z0-9]', '', ex["companyName"].lower()) or
+               re.sub(r'[^a-z0-9]', '', ex["companyName"].lower()) in iw_norm
+               for ex in compiled_ipos):
+            continue
+
+        seen_symbols.add(sym)
+        is_sme = iw["is_sme"]
+        compiled_ipos.append(build_ipo_record(
+            sym=sym, clean_name=iw["clean_name"], category=iw["category"], status=iw["status"],
+            price_val=iw["price_val"], lot_val=(1000 if is_sme else 25), size_val=50.0,
+            open_d=iw["open_d"], close_d=iw["close_d"], allot_d="-", list_d="-",
+            updated_d=iw["updated_d"], gmp_val=0.0, sub_val=0.0, exchange=iw["exchange"]
+        ))
+        iw_added += 1
+    if iw_added:
+        print(f"IPOWatch fallback/supplement added {iw_added} IPOs")
 
     # Ensure 100% authoritative status accuracy dynamically based on IST market calendar dates
     ist_tz = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
@@ -1384,6 +1501,21 @@ def fetch_and_generate_live_ipos():
             ipo["status"] = "ONGOING"
         elif open_t and open_t > ref_today:
             ipo["status"] = "UPCOMING"
+
+    # Automatic Sanity Gate: abort cleanly before overwriting live feeds if scrape looks corrupt
+    gate_errors = validate_compiled_ipos(
+        compiled_ipos=compiled_ipos,
+        marquee_count=marquee_count,
+        ig_count=ig_count,
+        iw_live_count=len(ipowatch_live_rows),
+        detail_attempted=detail_attempted,
+        detail_succeeded=detail_succeeded,
+    )
+    if gate_errors:
+        print("SANITY GATE FAILED — preserving previous live feed:")
+        for err in gate_errors:
+            print(f"  ERROR: {err}")
+        sys.exit(1)
 
     # Sort strictly: ONGOING (0), UPCOMING (1), CLOSED (2), LISTED (3)
     # Inside each category: highest issue size or GMP first
