@@ -1049,7 +1049,36 @@ def fetch_and_generate_live_ipos():
             "useOfProceeds": m.get("useOfProceeds", [])
         })
 
-    # 2. Scrape live table for any newly listed/upcoming issues from InvestorGain
+    # 2. Fetch IPOWatch recently listed gains table for exact listing prices
+    ipowatch_listed = {}
+    try:
+        iw_req = urllib.request.Request(
+            'https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/',
+            headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
+        )
+        with urllib.request.urlopen(iw_req, timeout=12) as iw_resp:
+            iw_html = iw_resp.read().decode('utf-8', errors='ignore')
+            iw_tables = re.findall(r'<table[^>]*>(.*?)</table>', iw_html, re.DOTALL)
+            for t in iw_tables:
+                t_rows = re.findall(r'<tr[^>]*>(.*?)</tr>', t, re.DOTALL)
+                if not t_rows:
+                    continue
+                hdr = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip().lower()
+                       for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', t_rows[0], re.DOTALL)]
+                if any('list price' in h for h in hdr):
+                    for r in t_rows[1:]:
+                        rc = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip()
+                              for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, re.DOTALL)]
+                        if len(rc) >= 6:
+                            key = re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)', '', rc[0]).lower())
+                            l_price = parse_num(rc[3], 0.0)
+                            l_ret = parse_num(rc[5].replace('%', ''), 0.0)
+                            if key and l_price > 0:
+                                ipowatch_listed[key] = (l_price, l_ret)
+    except Exception as e:
+        print(f"IPOWatch notice: {e}")
+
+    # 3. Scrape live table for newly listed/ongoing/upcoming issues from InvestorGain (header-aware)
     url = 'https://www.investorgain.com/report/live-ipo-gmp/331/'
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
     try:
@@ -1058,59 +1087,197 @@ def fetch_and_generate_live_ipos():
             matches = re.findall(r'<tr[^>]*>(.*?)</tr>', page_html, re.DOTALL)
             print(f"Scraped {len(matches)} raw HTML rows from aggregator")
 
-            for m in matches[2:]:
+            # Build dynamic header map so InvestorGain column changes never shift dates/values
+            col_map = {}
+            for m in matches:
+                if '<th' in m:
+                    hdr_cells = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip().lower()
+                                 for c in re.findall(r'<th[^>]*>(.*?)</th>', m, re.DOTALL)]
+                    for idx, h_txt in enumerate(hdr_cells):
+                        if 'name' in h_txt:
+                            col_map['name'] = idx
+                        elif 'gmp' in h_txt and 'update' not in h_txt:
+                            col_map['gmp'] = idx
+                        elif 'sub' in h_txt:
+                            col_map['sub'] = idx
+                        elif 'price' in h_txt:
+                            col_map['price'] = idx
+                        elif 'size' in h_txt:
+                            col_map['size'] = idx
+                        elif 'lot' in h_txt:
+                            col_map['lot'] = idx
+                        elif 'open' in h_txt:
+                            col_map['open'] = idx
+                        elif 'close' in h_txt:
+                            col_map['close'] = idx
+                        elif 'boa' in h_txt or 'allot' in h_txt:
+                            col_map['allot'] = idx
+                        elif 'list' in h_txt:
+                            col_map['listing'] = idx
+                        elif 'update' in h_txt:
+                            col_map['updated'] = idx
+                    if 'name' in col_map:
+                        break
+
+            # Fallback defaults matching current InvestorGain schema if headers missing
+            col_map.setdefault('name', 0)
+            col_map.setdefault('sub', 2)
+            col_map.setdefault('price', 3)
+            col_map.setdefault('size', 4)
+            col_map.setdefault('lot', 5)
+            col_map.setdefault('open', 6)
+            col_map.setdefault('close', 7)
+            col_map.setdefault('allot', 8)
+            col_map.setdefault('listing', 9)
+            col_map.setdefault('updated', 10)
+
+            parsed_rows = []
+            for m in matches:
+                if '<th' in m:
+                    continue
                 cells = re.findall(r'<td[^>]*>(.*?)</td>', m, re.DOTALL)
                 clean_cells = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip() for c in cells]
-                if len(clean_cells) < 11:
+                if len(clean_cells) < 10:
                     continue
 
-                raw_name = clean_cells[0]
+                raw_name_html = cells[col_map['name']]
+                raw_name = clean_cells[col_map['name']]
+                if raw_name.lower().startswith('name'):
+                    continue
+
                 is_sme = 'SME' in raw_name or 'BSE SME' in raw_name or 'NSE SME' in raw_name
                 category = "SME" if is_sme else "MAINBOARD"
 
-                # Status
-                if raw_name.endswith(' O') or ' O ' in raw_name:
-                    status = "ONGOING"
-                elif raw_name.endswith(' C') or ' C ' in raw_name:
-                    status = "CLOSED"
-                elif 'Listed' in raw_name or 'listed' in raw_name.lower() or '[email protected]' in raw_name:
-                    status = "LISTED"
+                # Extract clean name directly from anchor tag when available
+                a_match = re.search(r'<a[^>]*href="(/gmp/[^"]+)"[^>]*>(.*?)</a>', raw_name_html, re.DOTALL)
+                detail_href = a_match.group(1) if a_match else None
+                if a_match:
+                    clean_name = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(a_match.group(2)))).strip()
                 else:
-                    status = "UPCOMING"
-
-                clean_name = re.sub(r'\s*(BSE|NSE)?\s*(SME)?\s*(IPO)?\s*[UOC]$', '', raw_name).strip()
-                clean_name = re.sub(r'\s*\[email.*?$', '', clean_name).strip()
-                clean_name = re.sub(r'\s*\(\d+%\)$', '', clean_name).strip()
+                    clean_name = re.sub(r'\s*\[email.*?$', '', raw_name).strip()
+                    clean_name = re.sub(r'\s*(BSE|NSE)?\s*(SME)?\s*(IPO)?\s*([UOC]|Allotted|CT)(\s+Allotted)?$', '', clean_name).strip()
+                clean_name = re.sub(r'\s*\([-+]?\d+(?:\.\d+)?%\)$', '', clean_name).strip()
                 if not clean_name:
                     continue
+
+                # Initial status from badges/text (authoritative date resolver refines this below)
+                is_listed_cell = ('[email protected]' in raw_name or 'L@' in raw_name or 'listed' in raw_name.lower())
+                if is_listed_cell:
+                    status = "LISTED"
+                elif ' O ' in f' {raw_name} ' or '>O<' in raw_name_html:
+                    status = "ONGOING"
+                elif ' C ' in f' {raw_name} ' or '>C<' in raw_name_html or 'Allotted' in raw_name:
+                    status = "CLOSED"
+                else:
+                    status = "UPCOMING"
 
                 sym = re.sub(r'[^A-Z0-9]', '', clean_name.upper())[:10]
                 if not sym or sym in seen_symbols:
                     continue
-
-                # Check if this company is one of the marquee symbols
                 if any(k in sym or sym in k for k in MARQUEE_DATABASE.keys()):
                     continue
-
                 seen_symbols.add(sym)
 
-                gmp_val = parse_num(clean_cells[1], 0.0)
-                sub_val = parse_num(clean_cells[3], 0.0)
-                price_val = parse_num(clean_cells[4], 100.0)
-                size_val = parse_num(clean_cells[5], 50.0)
-                lot_val = int(parse_num(clean_cells[6], 1.0))
+                def get_col(key, default=""):
+                    idx = col_map.get(key)
+                    return clean_cells[idx] if (idx is not None and idx < len(clean_cells)) else default
+
+                gmp_val = parse_num(get_col('gmp'), 0.0) if 'gmp' in col_map else None
+                sub_val = parse_num(get_col('sub'), 0.0)
+                price_val = parse_num(get_col('price'), 0.0)
+                size_val = parse_num(get_col('size'), 50.0)
+                if size_val <= 0:
+                    size_val = 50.0
+                lot_val = int(parse_num(get_col('lot'), 0.0))
                 if lot_val <= 0:
                     lot_val = 1000 if is_sme else 25
 
-                open_d = clean_date_str(clean_cells[7])
-                close_d = clean_date_str(clean_cells[8])
-                allot_d = clean_date_str(clean_cells[9])
-                list_d = clean_date_str(clean_cells[10])
-                updated_d = clean_cells[11] if len(clean_cells) > 11 else "Live Feed"
+                open_d = clean_date_str(get_col('open'))
+                close_d = clean_date_str(get_col('close'))
+                allot_d = clean_date_str(get_col('allot'))
+                list_d = clean_date_str(get_col('listing'))
+                updated_d = clean_date_str(get_col('updated')) or "Live Feed"
 
+                # Extract listing gain percentage from cell 0 if listed (e.g. "(30.71%)")
+                pct_match = re.search(r'\(([-+]?\d+(?:\.\d+)?)%\)', raw_name)
+                listed_pct = float(pct_match.group(1)) if pct_match else None
+
+                parsed_rows.append({
+                    "sym": sym,
+                    "clean_name": clean_name,
+                    "raw_name": raw_name,
+                    "category": category,
+                    "is_sme": is_sme,
+                    "status": status,
+                    "detail_href": detail_href,
+                    "gmp_val": gmp_val,
+                    "sub_val": sub_val,
+                    "price_val": price_val,
+                    "size_val": size_val,
+                    "lot_val": lot_val,
+                    "open_d": open_d,
+                    "close_d": close_d,
+                    "allot_d": allot_d,
+                    "list_d": list_d,
+                    "updated_d": updated_d,
+                    "listed_pct": listed_pct,
+                })
+
+            # Fetch live GMP in parallel from detail pages whenever table omits GMP column
+            href_targets = [r["detail_href"] for r in parsed_rows if r["detail_href"] and r["gmp_val"] is None]
+            detail_gmp_map = {}
+            if href_targets:
+                from concurrent.futures import ThreadPoolExecutor
+                def fetch_detail_gmp(href):
+                    try:
+                        d_url = 'https://www.investorgain.com' + href
+                        d_req = urllib.request.Request(d_url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
+                        with urllib.request.urlopen(d_req, timeout=10) as d_resp:
+                            d_html = d_resp.read().decode('utf-8', errors='ignore')
+                        meta = re.search(r'<meta[^>]*name="description"[^>]*content="([^"]+)"', d_html, re.IGNORECASE)
+                        desc = html.unescape(meta.group(1)) if meta else d_html[:4000]
+                        mg = re.search(r'Latest GMP Today is\s*₹?\s*([-+]?\d+(?:\.\d+)?)', desc, re.IGNORECASE)
+                        return href, (float(mg.group(1)) if mg else 0.0)
+                    except Exception:
+                        return href, 0.0
+
+                with ThreadPoolExecutor(max_workers=10) as pool:
+                    for h_ref, g_val in pool.map(fetch_detail_gmp, href_targets):
+                        detail_gmp_map[h_ref] = g_val
+
+            for r in parsed_rows:
+                clean_name = r["clean_name"]
+                raw_name = r["raw_name"]
+                sym = r["sym"]
+                is_sme = r["is_sme"]
+                category = r["category"]
+                status = r["status"]
+                price_val = r["price_val"]
+                size_val = r["size_val"]
+                lot_val = r["lot_val"]
+                sub_val = r["sub_val"]
+
+                gmp_val = r["gmp_val"] if r["gmp_val"] is not None else detail_gmp_map.get(r["detail_href"], 0.0)
                 gmp_trend = "BULLISH" if gmp_val > 0 else ("BEARISH" if gmp_val < 0 else "NEUTRAL")
-                listing_price = (price_val + gmp_val) if status == "LISTED" else None
-                listing_gains = round((gmp_val / price_val) * 100.0, 2) if (status == "LISTED" and price_val > 0) else None
+
+                listing_price = None
+                listing_gains = None
+                if status == "LISTED":
+                    # Prefer exact IPOWatch listing price if available
+                    name_key = re.sub(r'[^a-z0-9]', '', clean_name.lower())
+                    iw_match = None
+                    for ik, iv in ipowatch_listed.items():
+                        if ik in name_key or name_key in ik:
+                            iw_match = iv
+                            break
+                    if iw_match:
+                        listing_price, listing_gains = iw_match
+                    elif r["listed_pct"] is not None and price_val > 0:
+                        listing_gains = r["listed_pct"]
+                        listing_price = round(price_val * (1.0 + listing_gains / 100.0), 2)
+                    elif price_val > 0:
+                        listing_price = round(price_val + gmp_val, 2)
+                        listing_gains = round((gmp_val / price_val) * 100.0, 2)
 
                 compiled_ipos.append({
                     "id": f"ipo_{sym.lower()}",
@@ -1125,12 +1292,12 @@ def fetch_and_generate_live_ipos():
                     "issueSizeCr": size_val,
                     "freshIssueCr": round(size_val * 0.8, 2),
                     "ofsCr": round(size_val * 0.2, 2),
-                    "openDate": open_d,
-                    "closeDate": close_d,
-                    "allotmentDate": allot_d,
-                    "listingDate": list_d,
+                    "openDate": r["open_d"],
+                    "closeDate": r["close_d"],
+                    "allotmentDate": r["allot_d"],
+                    "listingDate": r["list_d"],
                     "gmpValue": gmp_val,
-                    "gmpUpdatedTime": updated_d,
+                    "gmpUpdatedTime": r["updated_d"],
                     "gmpTrend": gmp_trend,
                     "subscriptionQib": round(sub_val * 0.6, 2),
                     "subscriptionNii": round(sub_val * 1.2, 2),
