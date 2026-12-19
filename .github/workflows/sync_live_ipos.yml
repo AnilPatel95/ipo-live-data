@@ -2,9 +2,9 @@ name: Auto-Sync Live IPOs to CDN
 
 on:
   schedule:
-    # 10:00 AM, 1:30 PM, and 6:30 PM IST (Mon-Fri) plus daily weekend check
+    # 6:00 AM IST daily rollover + 10:00 AM, 1:30 PM, and 6:30 PM IST (Mon-Fri)
+    - cron: '30 0 * * *'
     - cron: '30 4,8,13 * * 1-5'
-    - cron: '30 6 * * 0,6'
   workflow_dispatch:
 
 jobs:
