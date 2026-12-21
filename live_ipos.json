@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1797744494731,
-  "lastUpdatedText": "Live • 20 Dec, 10:58 AM IST",
+  "lastUpdatedMillis": 1797832812062,
+  "lastUpdatedText": "Live • 21 Dec, 11:30 AM IST",
   "totalCount": 58,
   "ipos": [
     {
@@ -21,13 +21,13 @@
       "closeDate": "22-Dec",
       "allotmentDate": "23-Dec",
       "listingDate": "28-Dec",
-      "gmpValue": 266.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpValue": 255.0,
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 1.85,
-      "subscriptionNii": 3.71,
-      "subscriptionRetail": 2.78,
-      "subscriptionTotal": 3.09,
+      "subscriptionQib": 3.78,
+      "subscriptionNii": 7.56,
+      "subscriptionRetail": 5.67,
+      "subscriptionTotal": 6.3,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -92,13 +92,13 @@
       "closeDate": "21-Dec",
       "allotmentDate": "22-Dec",
       "listingDate": "24-Dec",
-      "gmpValue": 90.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpValue": 81.0,
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 1.39,
-      "subscriptionNii": 2.78,
-      "subscriptionRetail": 2.09,
-      "subscriptionTotal": 2.32,
+      "subscriptionQib": 2.88,
+      "subscriptionNii": 5.76,
+      "subscriptionRetail": 4.32,
+      "subscriptionTotal": 4.8,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -163,13 +163,13 @@
       "closeDate": "21-Dec",
       "allotmentDate": "22-Dec",
       "listingDate": "24-Dec",
-      "gmpValue": 27.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpValue": 29.0,
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 2.24,
-      "subscriptionNii": 4.48,
-      "subscriptionRetail": 3.36,
-      "subscriptionTotal": 3.73,
+      "subscriptionQib": 2.66,
+      "subscriptionNii": 5.33,
+      "subscriptionRetail": 4.0,
+      "subscriptionTotal": 4.44,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -218,6 +218,77 @@
       ]
     },
     {
+      "id": "ipo_ecofuelsys",
+      "companyName": "Ecofuel Systems India",
+      "symbol": "ECOFUELSYS",
+      "logoEmoji": "⚡",
+      "category": "SME",
+      "status": "ONGOING",
+      "priceBandLow": 103.0,
+      "priceBandHigh": 108.0,
+      "lotSize": 1200,
+      "issueSizeCr": 64.83,
+      "freshIssueCr": 51.86,
+      "ofsCr": 12.97,
+      "openDate": "21-Dec",
+      "closeDate": "23-Dec",
+      "allotmentDate": "24-Dec",
+      "listingDate": "29-Dec",
+      "gmpValue": 10.0,
+      "gmpUpdatedTime": "21-Dec 11:02",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 0.01,
+      "subscriptionNii": 0.01,
+      "subscriptionRetail": 0.01,
+      "subscriptionTotal": 0.01,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "NSE Emerge",
+      "aboutCompany": "Ecofuel Systems India is entering the Indian capital markets with an aggregate issue size of ₹64.83 Cr in the SME segment.",
+      "strengths": [
+        "Established market footprint in the Indian SME sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 142.6,
+          "patCr": 14.3,
+          "netWorthCr": 90.8
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 103.7,
+          "patCr": 10.4,
+          "netWorthCr": 71.3
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 71.3,
+          "patCr": 5.8,
+          "netWorthCr": 51.9
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 23.0,
+      "eps": 4.91,
+      "marketCapCr": 272.3,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Ecofuel Systems India operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
       "id": "ipo_ujinpharma",
       "companyName": "Ujin Pharma",
       "symbol": "UJINPHARMA",
@@ -234,13 +305,13 @@
       "closeDate": "21-Dec",
       "allotmentDate": "22-Dec",
       "listingDate": "24-Dec",
-      "gmpValue": 6.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpValue": 7.0,
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.85,
-      "subscriptionNii": 1.7,
-      "subscriptionRetail": 1.28,
-      "subscriptionTotal": 1.42,
+      "subscriptionQib": 1.12,
+      "subscriptionNii": 2.23,
+      "subscriptionRetail": 1.67,
+      "subscriptionTotal": 1.86,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -289,77 +360,6 @@
       ]
     },
     {
-      "id": "ipo_aparadvert",
-      "companyName": "Apar Advertisers",
-      "symbol": "APARADVERT",
-      "logoEmoji": "⚡",
-      "category": "SME",
-      "status": "ONGOING",
-      "priceBandLow": 71.0,
-      "priceBandHigh": 75.0,
-      "lotSize": 1600,
-      "issueSizeCr": 18.8,
-      "freshIssueCr": 15.04,
-      "ofsCr": 3.76,
-      "openDate": "18-Dec",
-      "closeDate": "22-Dec",
-      "allotmentDate": "23-Dec",
-      "listingDate": "28-Dec",
-      "gmpValue": 1.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 1.0,
-      "subscriptionNii": 2.0,
-      "subscriptionRetail": 1.5,
-      "subscriptionTotal": 1.67,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE SME",
-      "aboutCompany": "Apar Advertisers is entering the Indian capital markets with an aggregate issue size of ₹18.80 Cr in the SME segment.",
-      "strengths": [
-        "Established market footprint in the Indian SME sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 41.4,
-          "patCr": 4.1,
-          "netWorthCr": 26.3
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 30.1,
-          "patCr": 3.0,
-          "netWorthCr": 20.7
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 20.7,
-          "patCr": 1.7,
-          "netWorthCr": 15.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 30.0,
-      "eps": 3.41,
-      "marketCapCr": 79.0,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Apar Advertisers operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
       "id": "ipo_haritindus",
       "companyName": "Harit Industries",
       "symbol": "HARITINDUS",
@@ -376,13 +376,13 @@
       "closeDate": "21-Dec",
       "allotmentDate": "22-Dec",
       "listingDate": "24-Dec",
-      "gmpValue": 1.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpValue": 2.5,
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.98,
-      "subscriptionNii": 1.96,
-      "subscriptionRetail": 1.47,
-      "subscriptionTotal": 1.63,
+      "subscriptionQib": 1.18,
+      "subscriptionNii": 2.35,
+      "subscriptionRetail": 1.76,
+      "subscriptionTotal": 1.96,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "NSE Emerge",
@@ -431,6 +431,148 @@
       ]
     },
     {
+      "id": "ipo_aparadvert",
+      "companyName": "Apar Advertisers",
+      "symbol": "APARADVERT",
+      "logoEmoji": "⚡",
+      "category": "SME",
+      "status": "ONGOING",
+      "priceBandLow": 71.0,
+      "priceBandHigh": 75.0,
+      "lotSize": 1600,
+      "issueSizeCr": 18.8,
+      "freshIssueCr": 15.04,
+      "ofsCr": 3.76,
+      "openDate": "18-Dec",
+      "closeDate": "22-Dec",
+      "allotmentDate": "23-Dec",
+      "listingDate": "28-Dec",
+      "gmpValue": 1.0,
+      "gmpUpdatedTime": "21-Dec 11:02",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 1.18,
+      "subscriptionNii": 2.35,
+      "subscriptionRetail": 1.76,
+      "subscriptionTotal": 1.96,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE SME",
+      "aboutCompany": "Apar Advertisers is entering the Indian capital markets with an aggregate issue size of ₹18.80 Cr in the SME segment.",
+      "strengths": [
+        "Established market footprint in the Indian SME sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 41.4,
+          "patCr": 4.1,
+          "netWorthCr": 26.3
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 30.1,
+          "patCr": 3.0,
+          "netWorthCr": 20.7
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 20.7,
+          "patCr": 1.7,
+          "netWorthCr": 15.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 30.0,
+      "eps": 3.41,
+      "marketCapCr": 79.0,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Apar Advertisers operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
+      "id": "ipo_neptunehol",
+      "companyName": "Neptune Holidays",
+      "symbol": "NEPTUNEHOL",
+      "logoEmoji": "⚡",
+      "category": "SME",
+      "status": "ONGOING",
+      "priceBandLow": 68.0,
+      "priceBandHigh": 72.0,
+      "lotSize": 1600,
+      "issueSizeCr": 33.18,
+      "freshIssueCr": 26.54,
+      "ofsCr": 6.64,
+      "openDate": "21-Dec",
+      "closeDate": "23-Dec",
+      "allotmentDate": "24-Dec",
+      "listingDate": "29-Dec",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "21-Dec 10:53",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 0.01,
+      "subscriptionNii": 0.01,
+      "subscriptionRetail": 0.01,
+      "subscriptionTotal": 0.01,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE SME",
+      "aboutCompany": "Neptune Holidays is entering the Indian capital markets with an aggregate issue size of ₹33.18 Cr in the SME segment.",
+      "strengths": [
+        "Established market footprint in the Indian SME sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 73.0,
+          "patCr": 7.3,
+          "netWorthCr": 46.5
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 53.1,
+          "patCr": 5.3,
+          "netWorthCr": 36.5
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 36.5,
+          "patCr": 3.0,
+          "netWorthCr": 26.5
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 27.0,
+      "eps": 3.27,
+      "marketCapCr": 139.4,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Neptune Holidays operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
       "id": "ipo_ndrinvittr",
       "companyName": "NDR InvIT Trust InvIT",
       "symbol": "NDRINVITTR",
@@ -448,7 +590,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "31-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "20-Dec 10:36",
+      "gmpUpdatedTime": "21-Dec 11:01",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.01,
       "subscriptionNii": 0.01,
@@ -519,12 +661,12 @@
       "allotmentDate": "22-Dec",
       "listingDate": "24-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpUpdatedTime": "21-Dec 10:59",
       "gmpTrend": "NEUTRAL",
-      "subscriptionQib": 0.05,
-      "subscriptionNii": 0.11,
-      "subscriptionRetail": 0.08,
-      "subscriptionTotal": 0.09,
+      "subscriptionQib": 0.09,
+      "subscriptionNii": 0.18,
+      "subscriptionRetail": 0.14,
+      "subscriptionTotal": 0.15,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -573,6 +715,77 @@
       ]
     },
     {
+      "id": "ipo_translinet",
+      "companyName": "Transline Technologies",
+      "symbol": "TRANSLINET",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 252.0,
+      "priceBandHigh": 265.0,
+      "lotSize": 56,
+      "issueSizeCr": 429.07,
+      "freshIssueCr": 343.26,
+      "ofsCr": 85.81,
+      "openDate": "28-Dec",
+      "closeDate": "30-Dec",
+      "allotmentDate": "31-Dec",
+      "listingDate": "4-Jan",
+      "gmpValue": 18.0,
+      "gmpUpdatedTime": "21-Dec 11:02",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Transline Technologies is entering the Indian capital markets with an aggregate issue size of ₹429.07 Cr in the MAINBOARD segment.",
+      "strengths": [
+        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 944.0,
+          "patCr": 94.4,
+          "netWorthCr": 600.7
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 686.5,
+          "patCr": 68.7,
+          "netWorthCr": 472.0
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 472.0,
+          "patCr": 38.6,
+          "netWorthCr": 343.3
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 20.0,
+      "eps": 12.05,
+      "marketCapCr": 1802.1,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Transline Technologies operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
       "id": "ipo_supreetche",
       "companyName": "Supreet Chemicals",
       "symbol": "SUPREETCHE",
@@ -590,7 +803,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 10.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -644,77 +857,6 @@
       ]
     },
     {
-      "id": "ipo_translinet",
-      "companyName": "Transline Technologies",
-      "symbol": "TRANSLINET",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 0.0,
-      "priceBandHigh": 0.0,
-      "lotSize": 25,
-      "issueSizeCr": 50.0,
-      "freshIssueCr": 40.0,
-      "ofsCr": 10.0,
-      "openDate": "28-Dec",
-      "closeDate": "30-Dec",
-      "allotmentDate": "31-Dec",
-      "listingDate": "4-Jan",
-      "gmpValue": 8.0,
-      "gmpUpdatedTime": "20-Dec 5:55",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Transline Technologies is entering the Indian capital markets with an aggregate issue size of ₹50.00 Cr in the MAINBOARD segment.",
-      "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 110.0,
-          "patCr": 11.0,
-          "netWorthCr": 70.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 80.0,
-          "patCr": 8.0,
-          "netWorthCr": 55.0
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 55.0,
-          "patCr": 4.5,
-          "netWorthCr": 40.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 15.0,
-      "eps": 0.0,
-      "marketCapCr": 210.0,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Transline Technologies operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
       "id": "ipo_krishnabui",
       "companyName": "Krishna Buildspace",
       "symbol": "KRISHNABUI",
@@ -732,7 +874,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 7.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -786,77 +928,6 @@
       ]
     },
     {
-      "id": "ipo_ecofuelsys",
-      "companyName": "Ecofuel Systems India",
-      "symbol": "ECOFUELSYS",
-      "logoEmoji": "⚡",
-      "category": "SME",
-      "status": "UPCOMING",
-      "priceBandLow": 103.0,
-      "priceBandHigh": 108.0,
-      "lotSize": 1200,
-      "issueSizeCr": 64.83,
-      "freshIssueCr": 51.86,
-      "ofsCr": 12.97,
-      "openDate": "21-Dec",
-      "closeDate": "23-Dec",
-      "allotmentDate": "24-Dec",
-      "listingDate": "29-Dec",
-      "gmpValue": 5.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "NSE Emerge",
-      "aboutCompany": "Ecofuel Systems India is entering the Indian capital markets with an aggregate issue size of ₹64.83 Cr in the SME segment.",
-      "strengths": [
-        "Established market footprint in the Indian SME sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 142.6,
-          "patCr": 14.3,
-          "netWorthCr": 90.8
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 103.7,
-          "patCr": 10.4,
-          "netWorthCr": 71.3
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 71.3,
-          "patCr": 5.8,
-          "netWorthCr": 51.9
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 23.0,
-      "eps": 4.91,
-      "marketCapCr": 272.3,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Ecofuel Systems India operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
       "id": "ipo_sagardefen",
       "companyName": "Sagar Defence Engineering",
       "symbol": "SAGARDEFEN",
@@ -873,8 +944,8 @@
       "closeDate": "24-Dec",
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
-      "gmpValue": 4.5,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpValue": 3.5,
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -928,6 +999,77 @@
       ]
     },
     {
+      "id": "ipo_conceptiat",
+      "companyName": "Conceptia Technologies",
+      "symbol": "CONCEPTIAT",
+      "logoEmoji": "⚡",
+      "category": "SME",
+      "status": "UPCOMING",
+      "priceBandLow": 77.0,
+      "priceBandHigh": 81.0,
+      "lotSize": 1600,
+      "issueSizeCr": 21.07,
+      "freshIssueCr": 16.86,
+      "ofsCr": 4.21,
+      "openDate": "28-Dec",
+      "closeDate": "30-Dec",
+      "allotmentDate": "31-Dec",
+      "listingDate": "4-Jan",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "-",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "NSE Emerge",
+      "aboutCompany": "Conceptia Technologies is entering the Indian capital markets with an aggregate issue size of ₹21.07 Cr in the SME segment.",
+      "strengths": [
+        "Established market footprint in the Indian SME sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 46.4,
+          "patCr": 4.6,
+          "netWorthCr": 29.5
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 33.7,
+          "patCr": 3.4,
+          "netWorthCr": 23.2
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 23.2,
+          "patCr": 1.9,
+          "netWorthCr": 16.9
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 16.0,
+      "eps": 3.68,
+      "marketCapCr": 88.5,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Conceptia Technologies operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
       "id": "ipo_maharajapo",
       "companyName": "Maharaja Polyfab",
       "symbol": "MAHARAJAPO",
@@ -945,7 +1087,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "20-Dec 10:36",
+      "gmpUpdatedTime": "21-Dec 10:58",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -994,77 +1136,6 @@
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
         "Funding capital expenditure for expansion of Maharaja Polyfab operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
-      "id": "ipo_neptunehol",
-      "companyName": "Neptune Holidays",
-      "symbol": "NEPTUNEHOL",
-      "logoEmoji": "⚡",
-      "category": "SME",
-      "status": "UPCOMING",
-      "priceBandLow": 68.0,
-      "priceBandHigh": 72.0,
-      "lotSize": 1600,
-      "issueSizeCr": 33.18,
-      "freshIssueCr": 26.54,
-      "ofsCr": 6.64,
-      "openDate": "21-Dec",
-      "closeDate": "23-Dec",
-      "allotmentDate": "24-Dec",
-      "listingDate": "29-Dec",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "20-Dec 10:35",
-      "gmpTrend": "NEUTRAL",
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE SME",
-      "aboutCompany": "Neptune Holidays is entering the Indian capital markets with an aggregate issue size of ₹33.18 Cr in the SME segment.",
-      "strengths": [
-        "Established market footprint in the Indian SME sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 73.0,
-          "patCr": 7.3,
-          "netWorthCr": 46.5
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 53.1,
-          "patCr": 5.3,
-          "netWorthCr": 36.5
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 36.5,
-          "patCr": 3.0,
-          "netWorthCr": 26.5
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 27.0,
-      "eps": 3.27,
-      "marketCapCr": 139.4,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Neptune Holidays operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
@@ -1864,7 +1935,7 @@
       "allotmentDate": "18-Dec",
       "listingDate": "22-Dec",
       "gmpValue": 4.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 38.71,
       "subscriptionNii": 77.42,
@@ -2004,7 +2075,7 @@
       "allotmentDate": "21-Dec",
       "listingDate": "23-Dec",
       "gmpValue": 2.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 4.6,
       "subscriptionNii": 9.19,
@@ -2075,7 +2146,7 @@
       "allotmentDate": "18-Dec",
       "listingDate": "22-Dec",
       "gmpValue": 2.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 1.27,
       "subscriptionNii": 2.54,
@@ -2146,7 +2217,7 @@
       "allotmentDate": "18-Dec",
       "listingDate": "22-Dec",
       "gmpValue": 2.0,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 13.15,
       "subscriptionNii": 26.3,
@@ -2217,7 +2288,7 @@
       "allotmentDate": "21-Dec",
       "listingDate": "23-Dec",
       "gmpValue": 1.5,
-      "gmpUpdatedTime": "20-Dec 10:37",
+      "gmpUpdatedTime": "21-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 1.47,
       "subscriptionNii": 2.94,
@@ -2288,7 +2359,7 @@
       "allotmentDate": "14-Dec",
       "listingDate": "16-Dec",
       "gmpValue": 1.0,
-      "gmpUpdatedTime": "20-Dec 5:55",
+      "gmpUpdatedTime": "21-Dec 5:55",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.86,
       "subscriptionNii": 1.73,
@@ -2429,7 +2500,7 @@
       "allotmentDate": "18-Dec",
       "listingDate": "22-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "20-Dec 10:30",
+      "gmpUpdatedTime": "21-Dec 10:57",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.68,
       "subscriptionNii": 1.37,
@@ -2971,77 +3042,6 @@
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
         "Funding capital expenditure for expansion of Tmc Transformers (India) operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
-      "id": "ipo_integrisme",
-      "companyName": "Integris Medtech",
-      "symbol": "INTEGRISME",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "LISTED",
-      "priceBandLow": 449.0,
-      "priceBandHigh": 473.0,
-      "lotSize": 31,
-      "issueSizeCr": 1112.6,
-      "freshIssueCr": 890.08,
-      "ofsCr": 222.52,
-      "openDate": "4-Dec",
-      "closeDate": "8-Dec",
-      "allotmentDate": "9-Dec",
-      "listingDate": "11-Dec",
-      "gmpValue": 12.0,
-      "gmpUpdatedTime": "11-Dec 9:37",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 1.18,
-      "subscriptionNii": 2.36,
-      "subscriptionRetail": 1.77,
-      "subscriptionTotal": 1.97,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Integris Medtech is entering the Indian capital markets with an aggregate issue size of ₹1,112.60 Cr in the MAINBOARD segment.",
-      "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 2447.7,
-          "patCr": 244.8,
-          "netWorthCr": 1557.6
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 1780.2,
-          "patCr": 178.0,
-          "netWorthCr": 1223.9
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 1223.9,
-          "patCr": 100.1,
-          "netWorthCr": 890.1
-        }
-      ],
-      "listingPrice": 480.99,
-      "listingGainsPercent": 1.69,
-      "peRatio": 28.0,
-      "eps": 21.5,
-      "marketCapCr": 4672.9,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Integris Medtech operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
