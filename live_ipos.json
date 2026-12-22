@@ -1,80 +1,9 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1797940636881,
-  "lastUpdatedText": "Live • 22 Dec, 05:27 PM IST",
+  "lastUpdatedMillis": 1797969540204,
+  "lastUpdatedText": "Live • 23 Dec, 01:29 AM IST",
   "totalCount": 58,
   "ipos": [
-    {
-      "id": "ipo_anjalilabt",
-      "companyName": "Anjali Labtech",
-      "symbol": "ANJALILABT",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "ONGOING",
-      "priceBandLow": 512.0,
-      "priceBandHigh": 539.0,
-      "lotSize": 27,
-      "issueSizeCr": 1100.0,
-      "freshIssueCr": 880.0,
-      "ofsCr": 220.0,
-      "openDate": "18-Dec",
-      "closeDate": "22-Dec",
-      "allotmentDate": "23-Dec",
-      "listingDate": "28-Dec",
-      "gmpValue": 271.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 65.11,
-      "subscriptionNii": 130.21,
-      "subscriptionRetail": 97.66,
-      "subscriptionTotal": 108.51,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Anjali Labtech is entering the Indian capital markets with an aggregate issue size of ₹1,100.00 Cr in the MAINBOARD segment.",
-      "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 2420.0,
-          "patCr": 242.0,
-          "netWorthCr": 1540.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 1760.0,
-          "patCr": 176.0,
-          "netWorthCr": 1210.0
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 1210.0,
-          "patCr": 99.0,
-          "netWorthCr": 880.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 34.0,
-      "eps": 24.5,
-      "marketCapCr": 4620.0,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Anjali Labtech operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
     {
       "id": "ipo_ecofuelsys",
       "companyName": "Ecofuel Systems India",
@@ -92,13 +21,13 @@
       "closeDate": "23-Dec",
       "allotmentDate": "24-Dec",
       "listingDate": "29-Dec",
-      "gmpValue": 17.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
+      "gmpValue": 12.0,
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.58,
-      "subscriptionNii": 1.15,
-      "subscriptionRetail": 0.86,
-      "subscriptionTotal": 0.96,
+      "subscriptionQib": 0.59,
+      "subscriptionNii": 1.19,
+      "subscriptionRetail": 0.89,
+      "subscriptionTotal": 0.99,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "NSE Emerge",
@@ -147,77 +76,6 @@
       ]
     },
     {
-      "id": "ipo_krishnabui",
-      "companyName": "Krishna Buildspace",
-      "symbol": "KRISHNABUI",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "ONGOING",
-      "priceBandLow": 129.0,
-      "priceBandHigh": 136.0,
-      "lotSize": 110,
-      "issueSizeCr": 134.64,
-      "freshIssueCr": 107.71,
-      "ofsCr": 26.93,
-      "openDate": "22-Dec",
-      "closeDate": "24-Dec",
-      "allotmentDate": "28-Dec",
-      "listingDate": "30-Dec",
-      "gmpValue": 10.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.31,
-      "subscriptionNii": 0.61,
-      "subscriptionRetail": 0.46,
-      "subscriptionTotal": 0.51,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Krishna Buildspace is entering the Indian capital markets with an aggregate issue size of ₹134.64 Cr in the MAINBOARD segment.",
-      "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 296.2,
-          "patCr": 29.6,
-          "netWorthCr": 188.5
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 215.4,
-          "patCr": 21.5,
-          "netWorthCr": 148.1
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 148.1,
-          "patCr": 12.1,
-          "netWorthCr": 107.7
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 31.0,
-      "eps": 6.18,
-      "marketCapCr": 565.5,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Krishna Buildspace operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
       "id": "ipo_supreetche",
       "companyName": "Supreet Chemicals",
       "symbol": "SUPREETCHE",
@@ -234,13 +92,13 @@
       "closeDate": "24-Dec",
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
-      "gmpValue": 9.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
+      "gmpValue": 7.0,
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.47,
-      "subscriptionNii": 0.95,
-      "subscriptionRetail": 0.71,
-      "subscriptionTotal": 0.79,
+      "subscriptionQib": 0.48,
+      "subscriptionNii": 0.96,
+      "subscriptionRetail": 0.72,
+      "subscriptionTotal": 0.8,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -305,8 +163,8 @@
       "closeDate": "24-Dec",
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
-      "gmpValue": 1.25,
-      "gmpUpdatedTime": "22-Dec 16:37",
+      "gmpValue": 0.5,
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.07,
       "subscriptionNii": 0.13,
@@ -377,12 +235,12 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "22-Dec 16:35",
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "NEUTRAL",
-      "subscriptionQib": 0.2,
-      "subscriptionNii": 0.41,
-      "subscriptionRetail": 0.31,
-      "subscriptionTotal": 0.34,
+      "subscriptionQib": 0.22,
+      "subscriptionNii": 0.43,
+      "subscriptionRetail": 0.32,
+      "subscriptionTotal": 0.36,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
       "exchange": "BSE SME",
@@ -431,6 +289,77 @@
       ]
     },
     {
+      "id": "ipo_krishnabui",
+      "companyName": "Krishna Buildspace",
+      "symbol": "KRISHNABUI",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "ONGOING",
+      "priceBandLow": 129.0,
+      "priceBandHigh": 136.0,
+      "lotSize": 110,
+      "issueSizeCr": 134.64,
+      "freshIssueCr": 107.71,
+      "ofsCr": 26.93,
+      "openDate": "22-Dec",
+      "closeDate": "24-Dec",
+      "allotmentDate": "28-Dec",
+      "listingDate": "30-Dec",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "22-Dec 23:37",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 0.32,
+      "subscriptionNii": 0.64,
+      "subscriptionRetail": 0.48,
+      "subscriptionTotal": 0.53,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Krishna Buildspace is entering the Indian capital markets with an aggregate issue size of ₹134.64 Cr in the MAINBOARD segment.",
+      "strengths": [
+        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 296.2,
+          "patCr": 29.6,
+          "netWorthCr": 188.5
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 215.4,
+          "patCr": 21.5,
+          "netWorthCr": 148.1
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 148.1,
+          "patCr": 12.1,
+          "netWorthCr": 107.7
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 31.0,
+      "eps": 6.18,
+      "marketCapCr": 565.5,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Krishna Buildspace operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
       "id": "ipo_neptunehol",
       "companyName": "Neptune Holidays",
       "symbol": "NEPTUNEHOL",
@@ -448,7 +377,7 @@
       "allotmentDate": "24-Dec",
       "listingDate": "29-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "22-Dec 16:32",
+      "gmpUpdatedTime": "22-Dec 23:30",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.05,
       "subscriptionNii": 0.11,
@@ -502,148 +431,6 @@
       ]
     },
     {
-      "id": "ipo_ndrinvittr",
-      "companyName": "NDR InvIT Trust InvIT",
-      "symbol": "NDRINVITTR",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "ONGOING",
-      "priceBandLow": 138.0,
-      "priceBandHigh": 145.0,
-      "lotSize": 103,
-      "issueSizeCr": 750.0,
-      "freshIssueCr": 600.0,
-      "ofsCr": 150.0,
-      "openDate": "18-Dec",
-      "closeDate": "22-Dec",
-      "allotmentDate": "28-Dec",
-      "listingDate": "31-Dec",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
-      "gmpTrend": "NEUTRAL",
-      "subscriptionQib": 0.01,
-      "subscriptionNii": 0.01,
-      "subscriptionRetail": 0.01,
-      "subscriptionTotal": 0.01,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "NDR InvIT Trust InvIT is entering the Indian capital markets with an aggregate issue size of ₹750.00 Cr in the MAINBOARD segment.",
-      "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 1650.0,
-          "patCr": 165.0,
-          "netWorthCr": 1050.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 1200.0,
-          "patCr": 120.0,
-          "netWorthCr": 825.0
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 825.0,
-          "patCr": 67.5,
-          "netWorthCr": 600.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 20.0,
-      "eps": 6.59,
-      "marketCapCr": 3150.0,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of NDR InvIT Trust InvIT operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
-      "id": "ipo_aparadvert",
-      "companyName": "Apar Advertisers",
-      "symbol": "APARADVERT",
-      "logoEmoji": "⚡",
-      "category": "SME",
-      "status": "ONGOING",
-      "priceBandLow": 71.0,
-      "priceBandHigh": 75.0,
-      "lotSize": 1600,
-      "issueSizeCr": 18.8,
-      "freshIssueCr": 15.04,
-      "ofsCr": 3.76,
-      "openDate": "18-Dec",
-      "closeDate": "22-Dec",
-      "allotmentDate": "23-Dec",
-      "listingDate": "28-Dec",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
-      "gmpTrend": "NEUTRAL",
-      "subscriptionQib": 5.96,
-      "subscriptionNii": 11.92,
-      "subscriptionRetail": 8.94,
-      "subscriptionTotal": 9.93,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE SME",
-      "aboutCompany": "Apar Advertisers is entering the Indian capital markets with an aggregate issue size of ₹18.80 Cr in the SME segment.",
-      "strengths": [
-        "Established market footprint in the Indian SME sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 41.4,
-          "patCr": 4.1,
-          "netWorthCr": 26.3
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 30.1,
-          "patCr": 3.0,
-          "netWorthCr": 20.7
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 20.7,
-          "patCr": 1.7,
-          "netWorthCr": 15.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 30.0,
-      "eps": 3.41,
-      "marketCapCr": 79.0,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Apar Advertisers operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
       "id": "ipo_conceptiat",
       "companyName": "Conceptia Technologies",
       "symbol": "CONCEPTIAT",
@@ -661,7 +448,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 20.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -732,7 +519,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 18.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -803,7 +590,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "22-Dec 16:31",
+      "gmpUpdatedTime": "22-Dec 23:32",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -874,7 +661,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "22-Dec 16:30",
+      "gmpUpdatedTime": "22-Dec 23:31",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -923,6 +710,77 @@
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
         "Funding capital expenditure for expansion of Shriram Food Industry operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
+      "id": "ipo_anjalilabt",
+      "companyName": "Anjali Labtech",
+      "symbol": "ANJALILABT",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "CLOSED",
+      "priceBandLow": 512.0,
+      "priceBandHigh": 539.0,
+      "lotSize": 27,
+      "issueSizeCr": 1100.0,
+      "freshIssueCr": 880.0,
+      "ofsCr": 220.0,
+      "openDate": "18-Dec",
+      "closeDate": "22-Dec",
+      "allotmentDate": "23-Dec",
+      "listingDate": "28-Dec",
+      "gmpValue": 271.0,
+      "gmpUpdatedTime": "22-Dec 23:37",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 65.23,
+      "subscriptionNii": 130.46,
+      "subscriptionRetail": 97.85,
+      "subscriptionTotal": 108.72,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Anjali Labtech is entering the Indian capital markets with an aggregate issue size of ₹1,100.00 Cr in the MAINBOARD segment.",
+      "strengths": [
+        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 2420.0,
+          "patCr": 242.0,
+          "netWorthCr": 1540.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 1760.0,
+          "patCr": 176.0,
+          "netWorthCr": 1210.0
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 1210.0,
+          "patCr": 99.0,
+          "netWorthCr": 880.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 34.0,
+      "eps": 24.5,
+      "marketCapCr": 4620.0,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Anjali Labtech operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
@@ -1086,7 +944,7 @@
       "allotmentDate": "22-Dec",
       "listingDate": "24-Dec",
       "gmpValue": 97.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 38.85,
       "subscriptionNii": 77.7,
@@ -1440,8 +1298,8 @@
       "closeDate": "21-Dec",
       "allotmentDate": "22-Dec",
       "listingDate": "24-Dec",
-      "gmpValue": 25.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
+      "gmpValue": 24.0,
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 5.13,
       "subscriptionNii": 10.26,
@@ -1793,8 +1651,8 @@
       "closeDate": "21-Dec",
       "allotmentDate": "22-Dec",
       "listingDate": "24-Dec",
-      "gmpValue": 7.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
+      "gmpValue": 6.5,
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 5.81,
       "subscriptionNii": 11.63,
@@ -1987,6 +1845,77 @@
       ]
     },
     {
+      "id": "ipo_svatantram",
+      "companyName": "Svatantra Microfin",
+      "symbol": "SVATANTRAM",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "CLOSED",
+      "priceBandLow": 104.0,
+      "priceBandHigh": 110.0,
+      "lotSize": 136,
+      "issueSizeCr": 2115.0,
+      "freshIssueCr": 1692.0,
+      "ofsCr": 423.0,
+      "openDate": "16-Dec",
+      "closeDate": "18-Dec",
+      "allotmentDate": "21-Dec",
+      "listingDate": "23-Dec",
+      "gmpValue": 1.5,
+      "gmpUpdatedTime": "22-Dec 23:37",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 1.47,
+      "subscriptionNii": 2.94,
+      "subscriptionRetail": 2.21,
+      "subscriptionTotal": 2.45,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Svatantra Microfin is entering the Indian capital markets with an aggregate issue size of ₹2,115.00 Cr in the MAINBOARD segment.",
+      "strengths": [
+        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 4653.0,
+          "patCr": 465.3,
+          "netWorthCr": 2961.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 3384.0,
+          "patCr": 338.4,
+          "netWorthCr": 2326.5
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 2326.5,
+          "patCr": 190.3,
+          "netWorthCr": 1692.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 25.0,
+      "eps": 5.0,
+      "marketCapCr": 8883.0,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Svatantra Microfin operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
       "id": "ipo_sillverton",
       "companyName": "Sillverton Industries",
       "symbol": "SILLVERTON",
@@ -2003,8 +1932,8 @@
       "closeDate": "18-Dec",
       "allotmentDate": "21-Dec",
       "listingDate": "23-Dec",
-      "gmpValue": 2.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
+      "gmpValue": 1.5,
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 4.6,
       "subscriptionNii": 9.19,
@@ -2129,77 +2058,6 @@
       ]
     },
     {
-      "id": "ipo_svatantram",
-      "companyName": "Svatantra Microfin",
-      "symbol": "SVATANTRAM",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 104.0,
-      "priceBandHigh": 110.0,
-      "lotSize": 136,
-      "issueSizeCr": 2115.0,
-      "freshIssueCr": 1692.0,
-      "ofsCr": 423.0,
-      "openDate": "16-Dec",
-      "closeDate": "18-Dec",
-      "allotmentDate": "21-Dec",
-      "listingDate": "23-Dec",
-      "gmpValue": 0.5,
-      "gmpUpdatedTime": "22-Dec 16:37",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 1.47,
-      "subscriptionNii": 2.94,
-      "subscriptionRetail": 2.21,
-      "subscriptionTotal": 2.45,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Svatantra Microfin is entering the Indian capital markets with an aggregate issue size of ₹2,115.00 Cr in the MAINBOARD segment.",
-      "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 4653.0,
-          "patCr": 465.3,
-          "netWorthCr": 2961.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 3384.0,
-          "patCr": 338.4,
-          "netWorthCr": 2326.5
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 2326.5,
-          "patCr": 190.3,
-          "netWorthCr": 1692.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 25.0,
-      "eps": 5.0,
-      "marketCapCr": 8883.0,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Svatantra Microfin operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
       "id": "ipo_core4",
       "companyName": "Core4 Engineers Limited",
       "symbol": "CORE4",
@@ -2270,6 +2128,148 @@
       ]
     },
     {
+      "id": "ipo_ndrinvittr",
+      "companyName": "NDR InvIT Trust InvIT",
+      "symbol": "NDRINVITTR",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "CLOSED",
+      "priceBandLow": 138.0,
+      "priceBandHigh": 145.0,
+      "lotSize": 103,
+      "issueSizeCr": 750.0,
+      "freshIssueCr": 600.0,
+      "ofsCr": 150.0,
+      "openDate": "18-Dec",
+      "closeDate": "22-Dec",
+      "allotmentDate": "28-Dec",
+      "listingDate": "31-Dec",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "22-Dec 23:29",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 0.01,
+      "subscriptionNii": 0.01,
+      "subscriptionRetail": 0.01,
+      "subscriptionTotal": 0.01,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "NDR InvIT Trust InvIT is entering the Indian capital markets with an aggregate issue size of ₹750.00 Cr in the MAINBOARD segment.",
+      "strengths": [
+        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 1650.0,
+          "patCr": 165.0,
+          "netWorthCr": 1050.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 1200.0,
+          "patCr": 120.0,
+          "netWorthCr": 825.0
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 825.0,
+          "patCr": 67.5,
+          "netWorthCr": 600.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 20.0,
+      "eps": 6.59,
+      "marketCapCr": 3150.0,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of NDR InvIT Trust InvIT operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
+      "id": "ipo_aparadvert",
+      "companyName": "Apar Advertisers",
+      "symbol": "APARADVERT",
+      "logoEmoji": "⚡",
+      "category": "SME",
+      "status": "CLOSED",
+      "priceBandLow": 71.0,
+      "priceBandHigh": 75.0,
+      "lotSize": 1600,
+      "issueSizeCr": 18.8,
+      "freshIssueCr": 15.04,
+      "ofsCr": 3.76,
+      "openDate": "18-Dec",
+      "closeDate": "22-Dec",
+      "allotmentDate": "23-Dec",
+      "listingDate": "28-Dec",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "22-Dec 23:37",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 6.05,
+      "subscriptionNii": 12.1,
+      "subscriptionRetail": 9.07,
+      "subscriptionTotal": 10.08,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE SME",
+      "aboutCompany": "Apar Advertisers is entering the Indian capital markets with an aggregate issue size of ₹18.80 Cr in the SME segment.",
+      "strengths": [
+        "Established market footprint in the Indian SME sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 41.4,
+          "patCr": 4.1,
+          "netWorthCr": 26.3
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 30.1,
+          "patCr": 3.0,
+          "netWorthCr": 20.7
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 20.7,
+          "patCr": 1.7,
+          "netWorthCr": 15.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 30.0,
+      "eps": 3.41,
+      "marketCapCr": 79.0,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Apar Advertisers operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
       "id": "ipo_hotelpolot",
       "companyName": "Hotel Polo Towers",
       "symbol": "HOTELPOLOT",
@@ -2287,7 +2287,7 @@
       "allotmentDate": "22-Dec",
       "listingDate": "24-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "22-Dec 16:30",
+      "gmpUpdatedTime": "22-Dec 23:31",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.67,
       "subscriptionNii": 1.34,
@@ -2358,7 +2358,7 @@
       "allotmentDate": "22-Dec",
       "listingDate": "24-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "22-Dec 16:37",
+      "gmpUpdatedTime": "22-Dec 23:37",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 2.63,
       "subscriptionNii": 5.27,
