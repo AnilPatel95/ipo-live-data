@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798141060554,
-  "lastUpdatedText": "Live • 25 Dec, 01:07 AM IST",
+  "lastUpdatedMillis": 1798180913440,
+  "lastUpdatedText": "Live • 25 Dec, 12:11 PM IST",
   "totalCount": 58,
   "ipos": [
     {
@@ -22,7 +22,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 50.0,
-      "gmpUpdatedTime": "24-Dec 23:02",
+      "gmpUpdatedTime": "25-Dec 11:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -93,7 +93,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 14.0,
-      "gmpUpdatedTime": "24-Dec 23:02",
+      "gmpUpdatedTime": "25-Dec 11:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -164,7 +164,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 6.0,
-      "gmpUpdatedTime": "24-Dec 23:02",
+      "gmpUpdatedTime": "25-Dec 11:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -235,7 +235,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "24-Dec 22:56",
+      "gmpUpdatedTime": "25-Dec 11:36",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -289,77 +289,6 @@
       ]
     },
     {
-      "id": "ipo_utazzoserv",
-      "companyName": "Utazzo Services",
-      "symbol": "UTAZZOSERV",
-      "logoEmoji": "⚡",
-      "category": "SME",
-      "status": "UPCOMING",
-      "priceBandLow": 60.0,
-      "priceBandHigh": 63.0,
-      "lotSize": 2000,
-      "issueSizeCr": 17.49,
-      "freshIssueCr": 13.99,
-      "ofsCr": 3.5,
-      "openDate": "28-Dec",
-      "closeDate": "30-Dec",
-      "allotmentDate": "31-Dec",
-      "listingDate": "4-Jan",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "24-Dec 22:31",
-      "gmpTrend": "NEUTRAL",
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE SME",
-      "aboutCompany": "Utazzo Services is entering the Indian capital markets with an aggregate issue size of ₹17.49 Cr in the SME segment.",
-      "strengths": [
-        "Established market footprint in the Indian SME sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 38.5,
-          "patCr": 3.8,
-          "netWorthCr": 24.5
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 28.0,
-          "patCr": 2.8,
-          "netWorthCr": 19.2
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 19.2,
-          "patCr": 1.6,
-          "netWorthCr": 14.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 18.0,
-      "eps": 2.86,
-      "marketCapCr": 73.5,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Utazzo Services operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
       "id": "ipo_anjalilabt",
       "companyName": "Anjali Labtech",
       "symbol": "ANJALILABT",
@@ -377,7 +306,7 @@
       "allotmentDate": "23-Dec",
       "listingDate": "28-Dec",
       "gmpValue": 258.0,
-      "gmpUpdatedTime": "24-Dec 23:02",
+      "gmpUpdatedTime": "25-Dec 11:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 65.23,
       "subscriptionNii": 130.46,
@@ -1014,7 +943,7 @@
       "allotmentDate": "24-Dec",
       "listingDate": "29-Dec",
       "gmpValue": 12.0,
-      "gmpUpdatedTime": "24-Dec 23:02",
+      "gmpUpdatedTime": "25-Dec 11:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 2.33,
       "subscriptionNii": 4.67,
@@ -1226,7 +1155,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 7.0,
-      "gmpUpdatedTime": "24-Dec 23:02",
+      "gmpUpdatedTime": "25-Dec 11:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 27.14,
       "subscriptionNii": 54.29,
@@ -1436,7 +1365,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 2.0,
-      "gmpUpdatedTime": "24-Dec 23:02",
+      "gmpUpdatedTime": "25-Dec 11:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 3.91,
       "subscriptionNii": 7.82,
@@ -1507,7 +1436,7 @@
       "allotmentDate": "14-Dec",
       "listingDate": "16-Dec",
       "gmpValue": 1.0,
-      "gmpUpdatedTime": "24-Dec 5:55",
+      "gmpUpdatedTime": "25-Dec 5:55",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.86,
       "subscriptionNii": 1.73,
@@ -1577,8 +1506,8 @@
       "closeDate": "24-Dec",
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
-      "gmpValue": 0.45,
-      "gmpUpdatedTime": "24-Dec 23:02",
+      "gmpValue": 0.3,
+      "gmpUpdatedTime": "25-Dec 11:37",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 1.1,
       "subscriptionNii": 2.21,
@@ -1719,7 +1648,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "24-Dec 22:54",
+      "gmpUpdatedTime": "25-Dec 11:37",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.79,
       "subscriptionNii": 1.58,
@@ -1790,7 +1719,7 @@
       "allotmentDate": "24-Dec",
       "listingDate": "29-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "24-Dec 23:00",
+      "gmpUpdatedTime": "25-Dec 11:32",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.67,
       "subscriptionNii": 1.34,
@@ -1844,77 +1773,6 @@
       ]
     },
     {
-      "id": "ipo_aparadvert",
-      "companyName": "Apar Advertisers",
-      "symbol": "APARADVERT",
-      "logoEmoji": "⚡",
-      "category": "SME",
-      "status": "CLOSED",
-      "priceBandLow": 71.0,
-      "priceBandHigh": 75.0,
-      "lotSize": 1600,
-      "issueSizeCr": 18.8,
-      "freshIssueCr": 15.04,
-      "ofsCr": 3.76,
-      "openDate": "18-Dec",
-      "closeDate": "22-Dec",
-      "allotmentDate": "23-Dec",
-      "listingDate": "28-Dec",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "24-Dec 23:02",
-      "gmpTrend": "NEUTRAL",
-      "subscriptionQib": 6.05,
-      "subscriptionNii": 12.1,
-      "subscriptionRetail": 9.07,
-      "subscriptionTotal": 10.08,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE SME",
-      "aboutCompany": "Apar Advertisers is entering the Indian capital markets with an aggregate issue size of ₹18.80 Cr in the SME segment.",
-      "strengths": [
-        "Established market footprint in the Indian SME sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 41.4,
-          "patCr": 4.1,
-          "netWorthCr": 26.3
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 30.1,
-          "patCr": 3.0,
-          "netWorthCr": 20.7
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 20.7,
-          "patCr": 1.7,
-          "netWorthCr": 15.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 30.0,
-      "eps": 3.41,
-      "marketCapCr": 79.0,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Apar Advertisers operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
       "id": "ipo_ndrinvittr",
       "companyName": "NDR InvIT Trust InvIT",
       "symbol": "NDRINVITTR",
@@ -1932,7 +1790,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "31-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "24-Dec 22:58",
+      "gmpUpdatedTime": "25-Dec 11:29",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.01,
       "subscriptionNii": 0.01,
@@ -1981,6 +1839,77 @@
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
         "Funding capital expenditure for expansion of NDR InvIT Trust InvIT operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
+      "id": "ipo_aparadvert",
+      "companyName": "Apar Advertisers",
+      "symbol": "APARADVERT",
+      "logoEmoji": "⚡",
+      "category": "SME",
+      "status": "CLOSED",
+      "priceBandLow": 71.0,
+      "priceBandHigh": 75.0,
+      "lotSize": 1600,
+      "issueSizeCr": 18.8,
+      "freshIssueCr": 15.04,
+      "ofsCr": 3.76,
+      "openDate": "18-Dec",
+      "closeDate": "22-Dec",
+      "allotmentDate": "23-Dec",
+      "listingDate": "28-Dec",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "25-Dec 11:37",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 6.05,
+      "subscriptionNii": 12.1,
+      "subscriptionRetail": 9.07,
+      "subscriptionTotal": 10.08,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE SME",
+      "aboutCompany": "Apar Advertisers is entering the Indian capital markets with an aggregate issue size of ₹18.80 Cr in the SME segment.",
+      "strengths": [
+        "Established market footprint in the Indian SME sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 41.4,
+          "patCr": 4.1,
+          "netWorthCr": 26.3
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 30.1,
+          "patCr": 3.0,
+          "netWorthCr": 20.7
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 20.7,
+          "patCr": 1.7,
+          "netWorthCr": 15.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 30.0,
+      "eps": 3.41,
+      "marketCapCr": 79.0,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Apar Advertisers operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
@@ -4035,6 +3964,77 @@
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
         "Funding capital expenditure for expansion of Mother Agri Food operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
+      "id": "ipo_cloudinter",
+      "companyName": "Cloud Interiors",
+      "symbol": "CLOUDINTER",
+      "logoEmoji": "⚡",
+      "category": "SME",
+      "status": "LISTED",
+      "priceBandLow": 63.0,
+      "priceBandHigh": 66.0,
+      "lotSize": 2000,
+      "issueSizeCr": 43.03,
+      "freshIssueCr": 34.42,
+      "ofsCr": 8.61,
+      "openDate": "7-Dec",
+      "closeDate": "9-Dec",
+      "allotmentDate": "10-Dec",
+      "listingDate": "14-Dec",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "14-Dec 9:37",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 12.68,
+      "subscriptionNii": 25.37,
+      "subscriptionRetail": 19.03,
+      "subscriptionTotal": 21.14,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE SME",
+      "aboutCompany": "Cloud Interiors is entering the Indian capital markets with an aggregate issue size of ₹43.03 Cr in the SME segment.",
+      "strengths": [
+        "Established market footprint in the Indian SME sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 94.7,
+          "patCr": 9.5,
+          "netWorthCr": 60.2
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 68.8,
+          "patCr": 6.9,
+          "netWorthCr": 47.3
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 47.3,
+          "patCr": 3.9,
+          "netWorthCr": 34.4
+        }
+      ],
+      "listingPrice": 63.0,
+      "listingGainsPercent": -4.55,
+      "peRatio": 21.0,
+      "eps": 3.0,
+      "marketCapCr": 180.7,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Cloud Interiors operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
