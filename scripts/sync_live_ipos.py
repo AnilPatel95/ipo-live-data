@@ -1032,12 +1032,121 @@ MARQUEE_DATABASE = {
     }
 }
 
+REGISTRAR_URL_MAP = {
+    "link intime": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+    "mufg": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+    "kfin": "https://ipostatus.kfintech.com/",
+    "bigshare": "https://ipo.bigshareonline.com/IPO_Status.html",
+    "skyline": "https://www.skylinerta.com/ipo.php",
+    "maashitla": "https://maashitla.com/allotment-status/public-issues",
+    "cameo": "https://ipo.cameoindia.com/",
+    "purva": "https://www.purvashare.com/investor-service/ipo-query",
+    "integrated": "https://www.integratedregistry.in/RegistrarsToSTA.aspx?OD=1",
+    "mas services": "https://www.masserv.com/opt.asp",
+    "beetal": "https://www.beetalfinancial.com/beetalfinancial/ipo-status.asp",
+    "karm": "https://karm.in/",
+    "accurate": "https://www.accuratesecurities.in/ipo/",
+}
+
+
+def resolve_registrar_url(reg_name, reg_info_html=""):
+    """Extract official registrar allotment URL from detail info or name mapping."""
+    if reg_info_html:
+        m = re.search(r'(https?://[^\s"\'<>\\]+)', reg_info_html)
+        if m:
+            url = m.group(1).rstrip('.,;:')
+            if any(k in url.lower() for k in ("linkintime", "mufg", "kfin", "bigshare", "skyline", "maashitla", "cameo", "purva", "integrated", "masserv", "beetal", "accurate")):
+                return url
+    low = (reg_name or "").lower()
+    for k, v in REGISTRAR_URL_MAP.items():
+        if k in low:
+            return v
+    return "https://in.mpms.mufg.com/Initial_Offer/public-issues.html"
+
+
+def _extract_rsc_value(stream, key):
+    """Extract a JSON-encoded field value for a given key from decoded Next.js RSC stream."""
+    marker = f'"{key}":'
+    idx = stream.find(marker)
+    if idx == -1:
+        return None
+    val_start = idx + len(marker)
+    while val_start < len(stream) and stream[val_start] in ' \t\r\n':
+        val_start += 1
+    try:
+        val, _ = json.JSONDecoder().raw_decode(stream[val_start:])
+        return val
+    except Exception:
+        return None
+
+
+def _parse_financials_table(d_html):
+    """Parse real audited financials table (Income / PAT / Net Worth in ₹ Cr) from /ipo/ HTML."""
+    tables = re.findall(r'<table[^>]*>(.*?)</table>', d_html, re.DOTALL)
+    for t in tables:
+        rows = re.findall(r'<tr[^>]*>(.*?)</tr>', t, re.DOTALL)
+        if len(rows) < 4:
+            continue
+        parsed = []
+        for r in rows:
+            cells = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip()
+                     for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, re.DOTALL)]
+            if cells:
+                parsed.append(cells)
+        if not parsed:
+            continue
+        hdr_join = ' '.join(parsed[0]).lower()
+        if 'period' not in hdr_join or len(parsed[0]) < 2:
+            continue
+        periods = parsed[0][1:]
+        rev_row = pat_row = nw_row = None
+        for row in parsed[1:]:
+            lbl = row[0].lower()
+            if 'total income' in lbl or 'revenue' in lbl:
+                rev_row = row[1:]
+            elif 'profit after tax' in lbl or lbl == 'pat':
+                pat_row = row[1:]
+            elif 'net worth' in lbl:
+                nw_row = row[1:]
+        if not (rev_row or pat_row or nw_row):
+            continue
+        unit_scale = 1.0
+        for row in parsed:
+            joined = ' '.join(row).lower()
+            if 'in ₹ lakh' in joined or 'in rs. lakh' in joined or 'in lakh' in joined:
+                unit_scale = 0.01
+                break
+        result = []
+        for idx, p_lbl in enumerate(periods[:4]):
+            yr_m = re.search(r'(\d{4})', p_lbl)
+            mon_m = re.search(r'([A-Za-z]{3})', p_lbl)
+            if yr_m and mon_m and mon_m.group(1).lower() != 'mar':
+                short_yr = f"{mon_m.group(1).capitalize()}'{yr_m.group(1)[-2:]}"
+            elif yr_m:
+                short_yr = f"FY{yr_m.group(1)[-2:]}"
+            else:
+                short_yr = p_lbl[:8]
+            rev = parse_num(rev_row[idx], 0.0) * unit_scale if (rev_row and idx < len(rev_row)) else 0.0
+            pat = parse_num(pat_row[idx], 0.0) * unit_scale if (pat_row and idx < len(pat_row)) else 0.0
+            nw = parse_num(nw_row[idx], 0.0) * unit_scale if (nw_row and idx < len(nw_row)) else 0.0
+            result.append({
+                "year": short_yr,
+                "revenueCr": round(rev, 2),
+                "patCr": round(pat, 2),
+                "netWorthCr": round(nw, 2),
+            })
+        if result:
+            return result
+    return []
+
+
 def build_ipo_record(
     sym, clean_name, category, status, price_val, lot_val, size_val,
     open_d, close_d, allot_d, list_d, updated_d, gmp_val, sub_val,
-    exchange, listing_price=None, listing_gains=None
+    exchange, listing_price=None, listing_gains=None, extra=None
 ):
-    """Build a normalized IPO JSON record from scraped market fields."""
+    """Build a normalized IPO JSON record using real scraped fields whenever available."""
+    extra = extra or {}
     gmp_trend = "BULLISH" if gmp_val > 0 else ("BEARISH" if gmp_val < 0 else "NEUTRAL")
     is_sme = category == "SME"
     upper = clean_name.upper()
@@ -1048,6 +1157,32 @@ def build_ipo_record(
             )
         )
     )
+    price_low = extra.get("price_low")
+    if price_low is None or price_low <= 0:
+        price_low = price_val
+    price_high = extra.get("price_high")
+    if price_high is None or price_high <= 0:
+        price_high = price_val
+
+    fresh_cr = extra.get("fresh_cr")
+    ofs_cr = extra.get("ofs_cr")
+    if fresh_cr is None:
+        fresh_cr = 0.0
+    if ofs_cr is None:
+        ofs_cr = 0.0
+
+    sector = extra.get("sector") or ""
+    about_text = f"{clean_name} is entering the Indian capital markets ({category})"
+    if sector:
+        about_text += f" in the {sector} sector"
+    if size_val > 0:
+        about_text += f" with an issue size of ₹{size_val:,.2f} Cr"
+    about_text += "."
+
+    reg_name = extra.get("registrar_name") or "Not Disclosed"
+    reg_url = extra.get("registrar_url") or resolve_registrar_url(reg_name)
+    lead_mgrs = extra.get("lead_managers") or "Not Disclosed"
+
     return {
         "id": f"ipo_{sym.lower()}",
         "companyName": clean_name,
@@ -1055,12 +1190,12 @@ def build_ipo_record(
         "logoEmoji": emoji,
         "category": category,
         "status": status,
-        "priceBandLow": round(price_val * 0.95, 0) if price_val > 50 else price_val,
-        "priceBandHigh": price_val,
+        "priceBandLow": round(price_low, 2),
+        "priceBandHigh": round(price_high, 2),
         "lotSize": lot_val,
-        "issueSizeCr": size_val,
-        "freshIssueCr": round(size_val * 0.8, 2),
-        "ofsCr": round(size_val * 0.2, 2),
+        "issueSizeCr": round(size_val, 2),
+        "freshIssueCr": round(fresh_cr, 2),
+        "ofsCr": round(ofs_cr, 2),
         "openDate": open_d,
         "closeDate": close_d,
         "allotmentDate": allot_d,
@@ -1068,41 +1203,38 @@ def build_ipo_record(
         "gmpValue": gmp_val,
         "gmpUpdatedTime": updated_d,
         "gmpTrend": gmp_trend,
-        "subscriptionQib": round(sub_val * 0.6, 2),
-        "subscriptionNii": round(sub_val * 1.2, 2),
-        "subscriptionRetail": round(sub_val * 0.9, 2),
+        "gmpHistory": extra.get("gmp_history") or [],
+        "subscriptionQib": extra.get("sub_qib", 0.0),
+        "subscriptionNii": extra.get("sub_nii", 0.0),
+        "subscriptionRetail": extra.get("sub_retail", 0.0),
         "subscriptionTotal": sub_val,
-        "registrarName": "Link Intime / KFin Technologies",
-        "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+        "registrarName": reg_name,
+        "registrarUrl": reg_url,
         "exchange": exchange,
-        "aboutCompany": f"{clean_name} is entering the Indian capital markets with an aggregate issue size of ₹{size_val:,.2f} Cr in the {category} segment.",
-        "strengths": [
-            f"Established market footprint in the Indian {category} sector with solid customer stickiness",
-            "Consistent revenue trajectory and operating profit margin profile",
-            "Expanding domestic manufacturing infrastructure aligned with industry demand"
-        ],
-        "risks": [
-            "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-            "Competitive intensity from both domestic manufacturers and international suppliers"
-        ],
-        "financials": [
-            {"year": "FY24", "revenueCr": round(size_val * 2.2, 1), "patCr": round(size_val * 0.22, 1), "netWorthCr": round(size_val * 1.4, 1)},
-            {"year": "FY23", "revenueCr": round(size_val * 1.6, 1), "patCr": round(size_val * 0.16, 1), "netWorthCr": round(size_val * 1.1, 1)},
-            {"year": "FY22", "revenueCr": round(size_val * 1.1, 1), "patCr": round(size_val * 0.09, 1), "netWorthCr": round(size_val * 0.8, 1)}
-        ],
+        "aboutCompany": about_text,
+        "strengths": [],
+        "risks": [],
+        "financials": extra.get("financials") or [],
         "listingPrice": listing_price,
         "listingGainsPercent": listing_gains,
-        "peRatio": round(15.0 + (price_val % 20), 1),
-        "eps": round(price_val / 22.0, 2) if price_val > 0 else 0.0,
-        "marketCapCr": round(size_val * 4.2, 1),
-        "promoterHoldingPre": 82.5,
-        "promoterHoldingPost": 64.0,
-        "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-        "useOfProceeds": [
-            f"Funding capital expenditure for expansion of {clean_name} operational infrastructure",
-            "Repayment of existing borrowings availed from banks",
-            "General corporate purposes and working capital requirements"
-        ]
+        "peRatio": extra.get("pe_ratio"),
+        "eps": extra.get("eps"),
+        "marketCapCr": extra.get("market_cap_cr"),
+        "promoterHoldingPre": extra.get("promoter_pre"),
+        "promoterHoldingPost": extra.get("promoter_post"),
+        "faceValue": extra.get("face_value"),
+        "roe": extra.get("roe"),
+        "roce": extra.get("roce"),
+        "patMargin": extra.get("pat_margin"),
+        "debtToEquity": extra.get("debt_to_equity"),
+        "priceToBook": extra.get("price_to_book"),
+        "sector": sector,
+        "rhpUrl": extra.get("rhp_url") or "",
+        "drhpUrl": extra.get("drhp_url") or "",
+        "anchorUrl": extra.get("anchor_url") or "",
+        "hasAnchor": bool(extra.get("has_anchor", False)),
+        "leadManagers": lead_mgrs,
+        "useOfProceeds": []
     }
 
 
@@ -1502,43 +1634,155 @@ def fetch_and_generate_live_ipos():
                         "listed_pct": listed_pct,
                     })
 
-            href_targets = [r["detail_href"] for r in parsed_rows if r["detail_href"] and r["gmp_val"] is None]
+            href_targets = [r["detail_href"] for r in parsed_rows if r["detail_href"]]
             detail_attempted = len(href_targets)
-            detail_gmp_map = {}
+            detail_extra_map = {}
             if href_targets:
                 from concurrent.futures import ThreadPoolExecutor
-                def fetch_detail_gmp(href):
+                def fetch_detail_info(href):
+                    extra = {}
                     try:
                         norm_href = href.replace('/gmp/', '/ipo/', 1) if href.startswith('/gmp/') else href
                         d_url = 'https://www.investorgain.com' + norm_href
                         d_req = urllib.request.Request(d_url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'})
-                        with urllib.request.urlopen(d_req, timeout=10) as d_resp:
+                        with urllib.request.urlopen(d_req, timeout=12) as d_resp:
                             d_html = d_resp.read().decode('utf-8', errors='ignore')
 
-                        # Primary: structured gmpData array inside Next.js RSC stream
                         d_stream = extract_next_f_stream(d_html)
-                        g_idx = d_stream.find('"gmpData":')
-                        if g_idx != -1:
-                            arr_start = d_stream.find('[', g_idx)
-                            if arr_start != -1:
-                                g_arr, _ = json.JSONDecoder().raw_decode(d_stream[arr_start:])
-                                if isinstance(g_arr, list) and g_arr:
-                                    g_val = parse_num(g_arr[0].get('gmp'), 0.0)
-                                    return href, g_val, True
+                        gmp_ok = False
+                        gmp_val_d = 0.0
 
-                        # Secondary: meta description text
-                        meta = re.search(r'<meta[^>]*name="description"[^>]*content="([^"]+)"', d_html, re.IGNORECASE)
-                        desc = html.unescape(meta.group(1)) if meta else d_html[:4000]
-                        mg = re.search(r'Latest GMP Today is\s*₹?\s*([-+]?\d+(?:\.\d+)?)', desc, re.IGNORECASE)
-                        if mg:
-                            return href, float(mg.group(1)), True
-                        return href, 0.0, False
+                        g_arr = _extract_rsc_value(d_stream, "gmpData")
+                        if isinstance(g_arr, list) and g_arr:
+                            gmp_val_d = parse_num(g_arr[0].get('gmp'), 0.0)
+                            gmp_ok = True
+                            hist = []
+                            for g_item in g_arr[:10]:
+                                g_date = str(g_item.get('gmp_date') or '').strip()
+                                if g_date:
+                                    # Shorten "27-12-2026" -> "27 Dec"
+                                    dm = re.match(r'(\d{1,2})-(\d{1,2})-(\d{4})', g_date)
+                                    if dm:
+                                        m_names = ['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+                                        mi = int(dm.group(2))
+                                        g_date = f"{int(dm.group(1))} {m_names[mi] if 1 <= mi <= 12 else dm.group(2)}"
+                                    hist.append({
+                                        "date": g_date,
+                                        "gmp": round(parse_num(g_item.get('gmp'), 0.0), 2),
+                                        "estPercent": round(parse_num(g_item.get('gmp_percent_calc'), 0.0), 2),
+                                    })
+                            hist.reverse()  # oldest -> newest for chart rendering
+                            extra["gmp_history"] = hist
+
+                        if not gmp_ok:
+                            meta = re.search(r'<meta[^>]*name="description"[^>]*content="([^"]+)"', d_html, re.IGNORECASE)
+                            desc = html.unescape(meta.group(1)) if meta else d_html[:4000]
+                            mg = re.search(r'Latest GMP Today is\s*₹?\s*([-+]?\d+(?:\.\d+)?)', desc, re.IGNORECASE)
+                            if mg:
+                                gmp_val_d = float(mg.group(1))
+                                gmp_ok = True
+
+                        # Real valuation, KPI, registrar, prospectus & anchor fields
+                        def _opt_float(key):
+                            v = _extract_rsc_value(d_stream, key)
+                            if v is None or v == "":
+                                return None
+                            try:
+                                num = float(str(v).replace(',', '').replace('₹', '').replace('%', '').strip())
+                                return round(num, 2) if num == num else None
+                            except Exception:
+                                return None
+
+                        p_low = _opt_float("issue_price_lower")
+                        p_high = _opt_float("issue_price_upper")
+                        if p_low:
+                            extra["price_low"] = p_low
+                        if p_high:
+                            extra["price_high"] = p_high
+
+                        fresh_amt = _opt_float("issue_size_fresh_in_amt")
+                        ofs_amt = _opt_float("issue_size_ofs_in_amt")
+                        if fresh_amt is not None and fresh_amt >= 0:
+                            extra["fresh_cr"] = round(fresh_amt / 1e7, 2)
+                        if ofs_amt is not None and ofs_amt >= 0:
+                            extra["ofs_cr"] = round(ofs_amt / 1e7, 2)
+
+                        pe = _opt_float("pe_ratio")
+                        if pe and pe > 0:
+                            extra["pe_ratio"] = pe
+                        eps = _opt_float("kpi_eps") or _opt_float("kpi_eps_post")
+                        if eps is not None:
+                            extra["eps"] = eps
+                        mcap = _opt_float("market_cap")
+                        if mcap and mcap > 0:
+                            extra["market_cap_cr"] = mcap
+                        fv = _opt_float("face_value")
+                        if fv and fv > 0:
+                            extra["face_value"] = fv
+                        roe = _opt_float("kpi_roe") or _opt_float("kpi_ronw")
+                        if roe is not None:
+                            extra["roe"] = roe
+                        roce = _opt_float("kpi_roce")
+                        if roce is not None:
+                            extra["roce"] = roce
+                        pat_m = _opt_float("kpi_pat_margin")
+                        if pat_m is not None:
+                            extra["pat_margin"] = pat_m
+                        dte = _opt_float("kpi_debt_equity")
+                        if dte is not None:
+                            extra["debt_to_equity"] = dte
+                        ptb = _opt_float("price_to_book_value")
+                        if ptb is not None:
+                            extra["price_to_book"] = ptb
+
+                        pre_sh = _opt_float("promoter_pre_issue_shares")
+                        tot_pre = _opt_float("total_shareholding_pre_issue")
+                        if pre_sh and tot_pre and tot_pre > 0:
+                            extra["promoter_pre"] = round((pre_sh / tot_pre) * 100.0, 2)
+                        post_sh = _opt_float("promoter_post_issue_shares")
+                        tot_post = _opt_float("total_shareholding_post_issue")
+                        if post_sh and tot_post and tot_post > 0:
+                            extra["promoter_post"] = round((post_sh / tot_post) * 100.0, 2)
+
+                        sector = _extract_rsc_value(d_stream, "company_sector")
+                        if isinstance(sector, str) and sector.strip():
+                            extra["sector"] = sector.strip()
+
+                        reg_name = _extract_rsc_value(d_stream, "registrar_name")
+                        reg_info = _extract_rsc_value(d_stream, "registrar_basic_info")
+                        if isinstance(reg_name, str) and reg_name.strip():
+                            extra["registrar_name"] = reg_name.strip()
+                            extra["registrar_url"] = resolve_registrar_url(reg_name, reg_info if isinstance(reg_info, str) else "")
+
+                        lms = _extract_rsc_value(d_stream, "ipoLeadManagersList")
+                        if isinstance(lms, list) and lms:
+                            lm_names = [str(x.get("comp_name") or "").strip() for x in lms if isinstance(x, dict) and x.get("comp_name")]
+                            if lm_names:
+                                extra["lead_managers"] = ", ".join(lm_names)
+
+                        rhp_url = _extract_rsc_value(d_stream, "prospectus_rhp")
+                        drhp_url = _extract_rsc_value(d_stream, "prospectus_drhp")
+                        anc_url = _extract_rsc_value(d_stream, "anchor_investor_url")
+                        anc_status = _extract_rsc_value(d_stream, "anchor_investor_status")
+                        if isinstance(rhp_url, str) and rhp_url.startswith("http"):
+                            extra["rhp_url"] = rhp_url.strip()
+                        if isinstance(drhp_url, str) and drhp_url.startswith("http"):
+                            extra["drhp_url"] = drhp_url.strip()
+                        if isinstance(anc_url, str) and anc_url.startswith("http"):
+                            extra["anchor_url"] = anc_url.strip()
+                        extra["has_anchor"] = bool(anc_status == 1 or extra.get("anchor_url"))
+
+                        fins = _parse_financials_table(d_html)
+                        if fins:
+                            extra["financials"] = fins
+
+                        return href, gmp_val_d, gmp_ok, extra
                     except Exception:
-                        return href, 0.0, False
+                        return href, 0.0, False, extra
 
                 with ThreadPoolExecutor(max_workers=10) as pool:
-                    for h_ref, g_val, ok in pool.map(fetch_detail_gmp, href_targets):
-                        detail_gmp_map[h_ref] = (g_val, ok)
+                    for h_ref, g_val, ok, ex in pool.map(fetch_detail_info, href_targets):
+                        detail_extra_map[h_ref] = (g_val, ok, ex)
                         if ok:
                             detail_succeeded += 1
 
@@ -1549,16 +1793,16 @@ def fetch_and_generate_live_ipos():
                 status = r["status"]
                 price_val = r["price_val"]
 
+                d_res = detail_extra_map.get(r["detail_href"])
+                extra = d_res[2] if d_res else {}
                 if r["gmp_val"] is not None:
                     gmp_val = r["gmp_val"]
+                elif d_res and d_res[1]:
+                    gmp_val = d_res[0]
+                elif r["fallback_gmp"] is not None:
+                    gmp_val = r["fallback_gmp"]
                 else:
-                    d_res = detail_gmp_map.get(r["detail_href"])
-                    if d_res and d_res[1]:
-                        gmp_val = d_res[0]
-                    elif r["fallback_gmp"] is not None:
-                        gmp_val = r["fallback_gmp"]
-                    else:
-                        gmp_val = 0.0
+                    gmp_val = 0.0
 
                 listing_price = None
                 listing_gains = None
@@ -1583,7 +1827,8 @@ def fetch_and_generate_live_ipos():
                     price_val=price_val, lot_val=r["lot_val"], size_val=r["size_val"],
                     open_d=r["open_d"], close_d=r["close_d"], allot_d=r["allot_d"], list_d=r["list_d"],
                     updated_d=r["updated_d"], gmp_val=gmp_val, sub_val=r["sub_val"],
-                    exchange=exchange, listing_price=listing_price, listing_gains=listing_gains
+                    exchange=exchange, listing_price=listing_price, listing_gains=listing_gains,
+                    extra=extra
                 ))
                 ig_count += 1
     except Exception as e:
@@ -1679,9 +1924,26 @@ def fetch_and_generate_live_ipos():
         sys.exit(1)
 
     # Sort strictly: ONGOING (0), UPCOMING (1), CLOSED (2), LISTED (3)
-    # Inside each category: highest issue size or GMP first
+    # Within each group, prioritize live market dates over legacy pinned marquee entries
     status_order = {"ONGOING": 0, "UPCOMING": 1, "CLOSED": 2, "LISTED": 3}
-    compiled_ipos.sort(key=lambda x: (status_order.get(x["status"], 4), -x["gmpValue"]))
+
+    def sort_key(x):
+        st = x.get("status", "")
+        grp = status_order.get(st, 4)
+        open_t = parse_day_month_tuple(x.get("openDate")) or (9999, 12, 31)
+        close_t = parse_day_month_tuple(x.get("closeDate")) or (1970, 1, 1)
+        list_t = parse_day_month_tuple(x.get("listingDate")) or (1970, 1, 1)
+        gmp = x.get("gmpValue") or 0.0
+        if st == "ONGOING":
+            return (grp, close_t, -gmp)
+        elif st == "UPCOMING":
+            return (grp, open_t, -gmp)
+        elif st == "CLOSED":
+            return (grp, -close_t[0], -close_t[1], -close_t[2], -gmp)
+        else:
+            return (grp, -list_t[0], -list_t[1], -list_t[2], -gmp)
+
+    compiled_ipos.sort(key=sort_key)
 
     print(f"Total compiled authoritative IPO records: {len(compiled_ipos)}")
 
