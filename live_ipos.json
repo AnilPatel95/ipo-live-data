@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798266302613,
-  "lastUpdatedText": "Live • 26 Dec, 11:55 AM IST",
+  "lastUpdatedMillis": 1798352152506,
+  "lastUpdatedText": "Live • 27 Dec, 11:45 AM IST",
   "totalCount": 58,
   "ipos": [
     {
@@ -22,7 +22,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 50.0,
-      "gmpUpdatedTime": "26-Dec 11:02",
+      "gmpUpdatedTime": "27-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -92,8 +92,8 @@
       "closeDate": "30-Dec",
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
-      "gmpValue": 11.0,
-      "gmpUpdatedTime": "26-Dec 11:02",
+      "gmpValue": 10.5,
+      "gmpUpdatedTime": "27-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -164,7 +164,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 8.0,
-      "gmpUpdatedTime": "26-Dec 11:02",
+      "gmpUpdatedTime": "27-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
@@ -234,9 +234,9 @@
       "closeDate": "30-Dec",
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "26-Dec 10:55",
-      "gmpTrend": "NEUTRAL",
+      "gmpValue": 3.0,
+      "gmpUpdatedTime": "27-Dec 11:02",
+      "gmpTrend": "BULLISH",
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
@@ -305,8 +305,8 @@
       "closeDate": "22-Dec",
       "allotmentDate": "23-Dec",
       "listingDate": "28-Dec",
-      "gmpValue": 258.0,
-      "gmpUpdatedTime": "26-Dec 11:02",
+      "gmpValue": 255.0,
+      "gmpUpdatedTime": "27-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 65.23,
       "subscriptionNii": 130.46,
@@ -926,77 +926,6 @@
       ]
     },
     {
-      "id": "ipo_ecofuelsys",
-      "companyName": "Ecofuel Systems India",
-      "symbol": "ECOFUELSYS",
-      "logoEmoji": "⚡",
-      "category": "SME",
-      "status": "CLOSED",
-      "priceBandLow": 103.0,
-      "priceBandHigh": 108.0,
-      "lotSize": 1200,
-      "issueSizeCr": 64.83,
-      "freshIssueCr": 51.86,
-      "ofsCr": 12.97,
-      "openDate": "21-Dec",
-      "closeDate": "23-Dec",
-      "allotmentDate": "24-Dec",
-      "listingDate": "29-Dec",
-      "gmpValue": 12.0,
-      "gmpUpdatedTime": "26-Dec 11:02",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 2.33,
-      "subscriptionNii": 4.67,
-      "subscriptionRetail": 3.5,
-      "subscriptionTotal": 3.89,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "NSE Emerge",
-      "aboutCompany": "Ecofuel Systems India is entering the Indian capital markets with an aggregate issue size of ₹64.83 Cr in the SME segment.",
-      "strengths": [
-        "Established market footprint in the Indian SME sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 142.6,
-          "patCr": 14.3,
-          "netWorthCr": 90.8
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 103.7,
-          "patCr": 10.4,
-          "netWorthCr": 71.3
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 71.3,
-          "patCr": 5.8,
-          "netWorthCr": 51.9
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 23.0,
-      "eps": 4.91,
-      "marketCapCr": 272.3,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Ecofuel Systems India operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
       "id": "ipo_parashlth",
       "companyName": "Paras Healthcare Limited",
       "symbol": "PARASHLTH",
@@ -1065,6 +994,77 @@
         "Expansion of bed capacity and medical equipment at Gurugram and Srinagar hospital units (₹520 Cr)",
         "Repayment of term loan borrowings (₹250 Cr)",
         "General corporate purposes"
+      ]
+    },
+    {
+      "id": "ipo_supreetche",
+      "companyName": "Supreet Chemicals",
+      "symbol": "SUPREETCHE",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "CLOSED",
+      "priceBandLow": 135.0,
+      "priceBandHigh": 142.0,
+      "lotSize": 105,
+      "issueSizeCr": 400.0,
+      "freshIssueCr": 320.0,
+      "ofsCr": 80.0,
+      "openDate": "22-Dec",
+      "closeDate": "24-Dec",
+      "allotmentDate": "28-Dec",
+      "listingDate": "30-Dec",
+      "gmpValue": 10.5,
+      "gmpUpdatedTime": "27-Dec 11:02",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 27.14,
+      "subscriptionNii": 54.29,
+      "subscriptionRetail": 40.72,
+      "subscriptionTotal": 45.24,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Supreet Chemicals is entering the Indian capital markets with an aggregate issue size of ₹400.00 Cr in the MAINBOARD segment.",
+      "strengths": [
+        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 880.0,
+          "patCr": 88.0,
+          "netWorthCr": 560.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 640.0,
+          "patCr": 64.0,
+          "netWorthCr": 440.0
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 440.0,
+          "patCr": 36.0,
+          "netWorthCr": 320.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 17.0,
+      "eps": 6.45,
+      "marketCapCr": 1680.0,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Supreet Chemicals operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
       ]
     },
     {
@@ -1138,35 +1138,35 @@
       ]
     },
     {
-      "id": "ipo_supreetche",
-      "companyName": "Supreet Chemicals",
-      "symbol": "SUPREETCHE",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
+      "id": "ipo_ecofuelsys",
+      "companyName": "Ecofuel Systems India",
+      "symbol": "ECOFUELSYS",
+      "logoEmoji": "⚡",
+      "category": "SME",
       "status": "CLOSED",
-      "priceBandLow": 135.0,
-      "priceBandHigh": 142.0,
-      "lotSize": 105,
-      "issueSizeCr": 400.0,
-      "freshIssueCr": 320.0,
-      "ofsCr": 80.0,
-      "openDate": "22-Dec",
-      "closeDate": "24-Dec",
-      "allotmentDate": "28-Dec",
-      "listingDate": "30-Dec",
-      "gmpValue": 7.0,
-      "gmpUpdatedTime": "26-Dec 11:02",
+      "priceBandLow": 103.0,
+      "priceBandHigh": 108.0,
+      "lotSize": 1200,
+      "issueSizeCr": 64.83,
+      "freshIssueCr": 51.86,
+      "ofsCr": 12.97,
+      "openDate": "21-Dec",
+      "closeDate": "23-Dec",
+      "allotmentDate": "24-Dec",
+      "listingDate": "29-Dec",
+      "gmpValue": 6.0,
+      "gmpUpdatedTime": "27-Dec 11:02",
       "gmpTrend": "BULLISH",
-      "subscriptionQib": 27.14,
-      "subscriptionNii": 54.29,
-      "subscriptionRetail": 40.72,
-      "subscriptionTotal": 45.24,
+      "subscriptionQib": 2.33,
+      "subscriptionNii": 4.67,
+      "subscriptionRetail": 3.5,
+      "subscriptionTotal": 3.89,
       "registrarName": "Link Intime / KFin Technologies",
       "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Supreet Chemicals is entering the Indian capital markets with an aggregate issue size of ₹400.00 Cr in the MAINBOARD segment.",
+      "exchange": "NSE Emerge",
+      "aboutCompany": "Ecofuel Systems India is entering the Indian capital markets with an aggregate issue size of ₹64.83 Cr in the SME segment.",
       "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Established market footprint in the Indian SME sector with solid customer stickiness",
         "Consistent revenue trajectory and operating profit margin profile",
         "Expanding domestic manufacturing infrastructure aligned with industry demand"
       ],
@@ -1177,33 +1177,33 @@
       "financials": [
         {
           "year": "FY24",
-          "revenueCr": 880.0,
-          "patCr": 88.0,
-          "netWorthCr": 560.0
+          "revenueCr": 142.6,
+          "patCr": 14.3,
+          "netWorthCr": 90.8
         },
         {
           "year": "FY23",
-          "revenueCr": 640.0,
-          "patCr": 64.0,
-          "netWorthCr": 440.0
+          "revenueCr": 103.7,
+          "patCr": 10.4,
+          "netWorthCr": 71.3
         },
         {
           "year": "FY22",
-          "revenueCr": 440.0,
-          "patCr": 36.0,
-          "netWorthCr": 320.0
+          "revenueCr": 71.3,
+          "patCr": 5.8,
+          "netWorthCr": 51.9
         }
       ],
       "listingPrice": null,
       "listingGainsPercent": null,
-      "peRatio": 17.0,
-      "eps": 6.45,
-      "marketCapCr": 1680.0,
+      "peRatio": 23.0,
+      "eps": 4.91,
+      "marketCapCr": 272.3,
       "promoterHoldingPre": 82.5,
       "promoterHoldingPost": 64.0,
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
-        "Funding capital expenditure for expansion of Supreet Chemicals operational infrastructure",
+        "Funding capital expenditure for expansion of Ecofuel Systems India operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
@@ -1365,7 +1365,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 2.0,
-      "gmpUpdatedTime": "26-Dec 11:02",
+      "gmpUpdatedTime": "27-Dec 11:02",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 3.91,
       "subscriptionNii": 7.82,
@@ -1436,7 +1436,7 @@
       "allotmentDate": "14-Dec",
       "listingDate": "16-Dec",
       "gmpValue": 1.0,
-      "gmpUpdatedTime": "26-Dec 5:55",
+      "gmpUpdatedTime": "27-Dec 5:55",
       "gmpTrend": "BULLISH",
       "subscriptionQib": 0.86,
       "subscriptionNii": 1.73,
@@ -1485,77 +1485,6 @@
       "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
       "useOfProceeds": [
         "Funding capital expenditure for expansion of Sobo Films Holdings operational infrastructure",
-        "Repayment of existing borrowings availed from banks",
-        "General corporate purposes and working capital requirements"
-      ]
-    },
-    {
-      "id": "ipo_sagardefen",
-      "companyName": "Sagar Defence Engineering",
-      "symbol": "SAGARDEFEN",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 93.0,
-      "priceBandHigh": 98.0,
-      "lotSize": 153,
-      "issueSizeCr": 3409.29,
-      "freshIssueCr": 2727.43,
-      "ofsCr": 681.86,
-      "openDate": "22-Dec",
-      "closeDate": "24-Dec",
-      "allotmentDate": "28-Dec",
-      "listingDate": "30-Dec",
-      "gmpValue": 0.3,
-      "gmpUpdatedTime": "26-Dec 11:02",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 1.1,
-      "subscriptionNii": 2.21,
-      "subscriptionRetail": 1.66,
-      "subscriptionTotal": 1.84,
-      "registrarName": "Link Intime / KFin Technologies",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Sagar Defence Engineering is entering the Indian capital markets with an aggregate issue size of ₹3,409.29 Cr in the MAINBOARD segment.",
-      "strengths": [
-        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
-        "Consistent revenue trajectory and operating profit margin profile",
-        "Expanding domestic manufacturing infrastructure aligned with industry demand"
-      ],
-      "risks": [
-        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
-        "Competitive intensity from both domestic manufacturers and international suppliers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 7500.4,
-          "patCr": 750.0,
-          "netWorthCr": 4773.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 5454.9,
-          "patCr": 545.5,
-          "netWorthCr": 3750.2
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 3750.2,
-          "patCr": 306.8,
-          "netWorthCr": 2727.4
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 33.0,
-      "eps": 4.45,
-      "marketCapCr": 14319.0,
-      "promoterHoldingPre": 82.5,
-      "promoterHoldingPost": 64.0,
-      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
-      "useOfProceeds": [
-        "Funding capital expenditure for expansion of Sagar Defence Engineering operational infrastructure",
         "Repayment of existing borrowings availed from banks",
         "General corporate purposes and working capital requirements"
       ]
@@ -1648,7 +1577,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "26-Dec 10:57",
+      "gmpUpdatedTime": "27-Dec 10:54",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.79,
       "subscriptionNii": 1.58,
@@ -1702,6 +1631,77 @@
       ]
     },
     {
+      "id": "ipo_sagardefen",
+      "companyName": "Sagar Defence Engineering",
+      "symbol": "SAGARDEFEN",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "CLOSED",
+      "priceBandLow": 93.0,
+      "priceBandHigh": 98.0,
+      "lotSize": 153,
+      "issueSizeCr": 3409.29,
+      "freshIssueCr": 2727.43,
+      "ofsCr": 681.86,
+      "openDate": "22-Dec",
+      "closeDate": "24-Dec",
+      "allotmentDate": "28-Dec",
+      "listingDate": "30-Dec",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "27-Dec 11:02",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 1.1,
+      "subscriptionNii": 2.21,
+      "subscriptionRetail": 1.66,
+      "subscriptionTotal": 1.84,
+      "registrarName": "Link Intime / KFin Technologies",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Sagar Defence Engineering is entering the Indian capital markets with an aggregate issue size of ₹3,409.29 Cr in the MAINBOARD segment.",
+      "strengths": [
+        "Established market footprint in the Indian MAINBOARD sector with solid customer stickiness",
+        "Consistent revenue trajectory and operating profit margin profile",
+        "Expanding domestic manufacturing infrastructure aligned with industry demand"
+      ],
+      "risks": [
+        "Macroeconomic inflation and interest rate cycles impacting end-market demand",
+        "Competitive intensity from both domestic manufacturers and international suppliers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 7500.4,
+          "patCr": 750.0,
+          "netWorthCr": 4773.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 5454.9,
+          "patCr": 545.5,
+          "netWorthCr": 3750.2
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 3750.2,
+          "patCr": 306.8,
+          "netWorthCr": 2727.4
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 33.0,
+      "eps": 4.45,
+      "marketCapCr": 14319.0,
+      "promoterHoldingPre": 82.5,
+      "promoterHoldingPost": 64.0,
+      "leadManagers": "Axis Capital, Kotak Mahindra, ICICI Securities",
+      "useOfProceeds": [
+        "Funding capital expenditure for expansion of Sagar Defence Engineering operational infrastructure",
+        "Repayment of existing borrowings availed from banks",
+        "General corporate purposes and working capital requirements"
+      ]
+    },
+    {
       "id": "ipo_neptunehol",
       "companyName": "Neptune Holidays",
       "symbol": "NEPTUNEHOL",
@@ -1719,7 +1719,7 @@
       "allotmentDate": "24-Dec",
       "listingDate": "29-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "26-Dec 11:02",
+      "gmpUpdatedTime": "27-Dec 11:01",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.67,
       "subscriptionNii": 1.34,
@@ -1790,7 +1790,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "31-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "26-Dec 11:02",
+      "gmpUpdatedTime": "27-Dec 11:01",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 0.01,
       "subscriptionNii": 0.01,
@@ -1861,7 +1861,7 @@
       "allotmentDate": "23-Dec",
       "listingDate": "28-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "26-Dec 11:02",
+      "gmpUpdatedTime": "27-Dec 11:02",
       "gmpTrend": "NEUTRAL",
       "subscriptionQib": 6.05,
       "subscriptionNii": 12.1,
