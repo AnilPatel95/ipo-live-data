@@ -2141,6 +2141,58 @@ def fetch_and_generate_live_ipos():
         elif open_t and open_t > ref_today:
             ipo["status"] = "UPCOMING"
 
+    # Preserve & append rolling 14-day GMP history snapshot in our own CDN JSON
+    # so charts grow automatically even if InvestorGain omits per-day gmp values.
+    repo_root_hist = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    prev_feed_path = os.path.join(repo_root_hist, "live_ipos.json")
+    prev_hist_by_id = {}
+    try:
+        prev_data = None
+        if os.path.exists(prev_feed_path):
+            with open(prev_feed_path, "r", encoding="utf-8") as pf:
+                prev_data = json.load(pf)
+        if not prev_data:
+            req_prev = urllib.request.Request(
+                "https://raw.githubusercontent.com/AnilPatel95/ipo-live-data/main/live_ipos.json",
+                headers={"User-Agent": "IPOBot", "Cache-Control": "no-cache"}
+            )
+            with urllib.request.urlopen(req_prev, timeout=10) as rp:
+                prev_data = json.loads(rp.read().decode("utf-8"))
+        for old_item in (prev_data.get("ipos") or []):
+            oid = old_item.get("id")
+            oh = old_item.get("gmpHistory") or []
+            if oid and isinstance(oh, list) and oh:
+                prev_hist_by_id[oid] = [
+                    pt for pt in oh
+                    if isinstance(pt, dict) and pt.get("date")
+                ]
+    except Exception as e:
+        print(f"Previous GMP history load notice: {e}")
+
+    today_label = f"{now.day} {now.strftime('%b')}"
+    for ipo in compiled_ipos:
+        if ipo.get("country", "IN") != "IN":
+            continue
+        cur_hist = list(ipo.get("gmpHistory") or [])
+        prev_hist = prev_hist_by_id.get(ipo.get("id"), [])
+        # Prefer richer scraped history; otherwise carry forward our previous CDN history
+        if len(prev_hist) > len(cur_hist):
+            merged = list(prev_hist)
+        else:
+            merged = list(cur_hist)
+        # Skip building history for legacy all-zero snapshots when current GMP is also zero
+        cur_gmp = round(float(ipo.get("gmpValue") or 0.0), 2)
+        p_high = float(ipo.get("priceBandHigh") or 0.0)
+        cur_pct = round((cur_gmp / p_high) * 100.0, 2) if p_high > 0 else 0.0
+        if ipo.get("status") in ("ONGOING", "UPCOMING", "CLOSED") and (cur_gmp != 0.0 or merged):
+            existing_idx = next((idx for idx, pt in enumerate(merged) if pt.get("date") == today_label), None)
+            snap = {"date": today_label, "gmp": cur_gmp, "estPercent": cur_pct}
+            if existing_idx is not None:
+                merged[existing_idx] = snap
+            else:
+                merged.append(snap)
+        ipo["gmpHistory"] = merged[-14:]
+
     # Automatic Sanity Gate: abort cleanly before overwriting live feeds if scrape looks corrupt
     gate_errors = validate_compiled_ipos(
         compiled_ipos=compiled_ipos,
