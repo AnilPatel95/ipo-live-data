@@ -1267,40 +1267,59 @@ def scrape_ipowatch():
                             if key and l_price > 0:
                                 ipowatch_listed[key] = (l_price, l_ret)
                 elif any('ipo name' in h for h in hdr) and any('date' in h for h in hdr):
+                    def _find_col(*keywords):
+                        for i, h in enumerate(hdr):
+                            if all(k in h for k in keywords):
+                                return i
+                        return None
+                    idx_name = _find_col('ipo') if _find_col('ipo', 'name') is None else _find_col('ipo', 'name')
+                    idx_price = _find_col('price')
+                    idx_date = _find_col('date')
+                    idx_type = _find_col('type')
+                    idx_status = _find_col('status')
+                    idx_upd = _find_col('update')
+                    if idx_name is None:
+                        idx_name = 0
                     for r in t_rows[1:]:
                         rc = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip()
                               for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, re.DOTALL)]
-                        if len(rc) >= 5:
-                            clean_name = rc[0].strip()
-                            if not clean_name:
-                                continue
-                            price_val = parse_num(rc[1], 0.0)
-                            date_parts = [p.strip() for p in re.split(r'\s*-\s*|\s+to\s+', rc[2]) if p.strip()]
+                        if len(rc) < 4:
+                            continue
+                        clean_name = rc[idx_name].strip() if idx_name < len(rc) else ""
+                        if not clean_name:
+                            continue
+                        price_val = parse_num(rc[idx_price], 0.0) if (idx_price is not None and idx_price < len(rc)) else 0.0
+                        raw_date = rc[idx_date] if (idx_date is not None and idx_date < len(rc)) else ""
+                        # Guard against shifted columns where a currency value lands in the date cell
+                        if '₹' in raw_date or not re.search(r'\d+\s*[-\s]\s*[A-Za-z]{3}', raw_date):
+                            open_d, close_d = "-", "-"
+                        else:
+                            date_parts = [p.strip() for p in re.split(r'\s*-\s*|\s+to\s+', raw_date) if p.strip()]
                             open_d = date_parts[0] if len(date_parts) >= 1 else "-"
                             close_d = date_parts[1] if len(date_parts) >= 2 else open_d
-                            ipo_type = rc[3].upper()
-                            is_sme = ('SME' in ipo_type or 'EMERGE' in ipo_type)
-                            status_txt = rc[4].lower()
-                            status = (
-                                "ONGOING" if 'open' in status_txt else (
-                                    "CLOSED" if 'close' in status_txt else (
-                                        "LISTED" if 'list' in status_txt else "UPCOMING"
-                                    )
+                        ipo_type = (rc[idx_type].upper() if (idx_type is not None and idx_type < len(rc)) else "")
+                        is_sme = ('SME' in ipo_type or 'EMERGE' in ipo_type or 'SME' in clean_name.upper())
+                        status_txt = (rc[idx_status].lower() if (idx_status is not None and idx_status < len(rc)) else "")
+                        status = (
+                            "ONGOING" if 'open' in status_txt else (
+                                "CLOSED" if 'close' in status_txt else (
+                                    "LISTED" if 'list' in status_txt else "UPCOMING"
                                 )
                             )
-                            updated_d = rc[5] if len(rc) > 5 else "Live Feed"
-                            exchange = "BSE SME" if "BSE" in ipo_type else ("NSE Emerge" if "NSE" in ipo_type else "BSE, NSE")
-                            ipowatch_live_rows.append({
-                                "clean_name": clean_name,
-                                "category": "SME" if is_sme else "MAINBOARD",
-                                "is_sme": is_sme,
-                                "status": status,
-                                "price_val": price_val,
-                                "open_d": clean_date_str(open_d),
-                                "close_d": clean_date_str(close_d),
-                                "updated_d": updated_d,
-                                "exchange": exchange,
-                            })
+                        )
+                        updated_d = rc[idx_upd] if (idx_upd is not None and idx_upd < len(rc)) else "Live Feed"
+                        exchange = "BSE SME" if "BSE" in ipo_type else ("NSE Emerge" if "NSE" in ipo_type else "BSE, NSE")
+                        ipowatch_live_rows.append({
+                            "clean_name": clean_name,
+                            "category": "SME" if is_sme else "MAINBOARD",
+                            "is_sme": is_sme,
+                            "status": status,
+                            "price_val": price_val,
+                            "open_d": clean_date_str(open_d),
+                            "close_d": clean_date_str(close_d),
+                            "updated_d": updated_d,
+                            "exchange": exchange,
+                        })
     except Exception as e:
         print(f"IPOWatch notice: {e}")
     return ipowatch_listed, ipowatch_live_rows
@@ -1330,7 +1349,9 @@ def validate_compiled_ipos(compiled_ipos, marquee_count, ig_count, iw_live_count
         errors.append(f"Malformed/shifted date columns detected: {bad_dates[:5]}")
 
     if ig_count > 0 and detail_attempted >= 5 and detail_succeeded == 0:
-        errors.append(f"All {detail_attempted} InvestorGain detail GMP fetches failed")
+        has_nonzero_gmp = any((x.get("gmpValue") or 0.0) != 0.0 for x in scraped if x.get("status") in ("ONGOING", "UPCOMING", "CLOSED"))
+        if not has_nonzero_gmp:
+            errors.append(f"All {detail_attempted} InvestorGain detail GMP fetches failed and no fallback GMP values found")
 
     return errors
 
@@ -1654,10 +1675,18 @@ def fetch_and_generate_live_ipos():
 
                         g_arr = _extract_rsc_value(d_stream, "gmpData")
                         if isinstance(g_arr, list) and g_arr:
-                            gmp_val_d = parse_num(g_arr[0].get('gmp'), 0.0)
-                            gmp_ok = True
+                            # Only treat gmpData as authoritative when the 'gmp' key is actually present
+                            raw_latest_gmp = g_arr[0].get('gmp') if isinstance(g_arr[0], dict) else None
+                            if raw_latest_gmp is not None and str(raw_latest_gmp).strip() != '':
+                                gmp_val_d = parse_num(raw_latest_gmp, 0.0)
+                                gmp_ok = True
                             hist = []
                             for g_item in g_arr[:10]:
+                                if not isinstance(g_item, dict):
+                                    continue
+                                raw_item_gmp = g_item.get('gmp')
+                                if raw_item_gmp is None or str(raw_item_gmp).strip() == '':
+                                    continue
                                 g_date = str(g_item.get('gmp_date') or '').strip()
                                 if g_date:
                                     # Shorten "27-12-2026" -> "27 Dec"
@@ -1668,11 +1697,12 @@ def fetch_and_generate_live_ipos():
                                         g_date = f"{int(dm.group(1))} {m_names[mi] if 1 <= mi <= 12 else dm.group(2)}"
                                     hist.append({
                                         "date": g_date,
-                                        "gmp": round(parse_num(g_item.get('gmp'), 0.0), 2),
+                                        "gmp": round(parse_num(raw_item_gmp, 0.0), 2),
                                         "estPercent": round(parse_num(g_item.get('gmp_percent_calc'), 0.0), 2),
                                     })
                             hist.reverse()  # oldest -> newest for chart rendering
-                            extra["gmp_history"] = hist
+                            if hist:
+                                extra["gmp_history"] = hist
 
                         if not gmp_ok:
                             meta = re.search(r'<meta[^>]*name="description"[^>]*content="([^"]+)"', d_html, re.IGNORECASE)
