@@ -1234,8 +1234,201 @@ def build_ipo_record(
         "anchorUrl": extra.get("anchor_url") or "",
         "hasAnchor": bool(extra.get("has_anchor", False)),
         "leadManagers": lead_mgrs,
-        "useOfProceeds": []
+        "useOfProceeds": [],
+        "country": "IN",
+        "currencySymbol": "₹",
     }
+
+
+def scrape_us_ipos():
+    """Fetch free US IPO calendar data from IPOScoop and StockAnalysis (no API key required)."""
+    us_ipos = []
+    seen_us = set()
+    headers = {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    }
+
+    def _clean_cell(c):
+        return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html.unescape(c))).strip()
+
+    def _short_date(d_str):
+        s = d_str.strip()
+        if not s or s == '-':
+            return '-'
+        m = re.match(r'(\d{1,2})/(\d{1,2})/(\d{4})', s)
+        if m:
+            m_names = ['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+            mi = int(m.group(1))
+            day = int(m.group(2))
+            if 1 <= mi <= 12:
+                return f"{day}-{m_names[mi]}"
+        m2 = re.match(r'([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})', s)
+        if m2:
+            return f"{int(m2.group(2))}-{m2.group(1)[:3].capitalize()}"
+        return s
+
+    def _make_us_item(sym, name, status, price_low=0.0, price_high=0.0, offer_m=0.0, shares_m=0.0,
+                      list_date="-", filing_date="-", lead_mgrs="Not Disclosed",
+                      listing_price=None, listing_pct=None, exchange="NASDAQ / NYSE"):
+        about = f"{name} ({sym}) is a US market IPO on {exchange}"
+        if offer_m > 0:
+            about += f" with an estimated offering size of ${offer_m:,.1f}M"
+        if shares_m > 0:
+            about += f" ({shares_m:,.2f}M shares)"
+        about += "."
+        return {
+            "id": f"us_{re.sub(r'[^a-z0-9]', '', sym.lower())}",
+            "companyName": name,
+            "symbol": sym.upper()[:10],
+            "logoEmoji": "🇺🇸",
+            "category": "MAINBOARD",
+            "status": status,
+            "priceBandLow": round(price_low, 2),
+            "priceBandHigh": round(price_high, 2),
+            "lotSize": 1,
+            "issueSizeCr": round(offer_m, 2),  # Stored in $ Millions when country == "US"
+            "freshIssueCr": round(offer_m, 2),
+            "ofsCr": 0.0,
+            "openDate": filing_date,
+            "closeDate": list_date,
+            "allotmentDate": "-",
+            "listingDate": list_date,
+            "gmpValue": 0.0,
+            "gmpUpdatedTime": "US Calendar",
+            "gmpTrend": "NEUTRAL",
+            "gmpHistory": [],
+            "subscriptionQib": 0.0,
+            "subscriptionNii": 0.0,
+            "subscriptionRetail": 0.0,
+            "subscriptionTotal": 0.0,
+            "registrarName": "Not Applicable (US)",
+            "registrarUrl": "",
+            "exchange": exchange,
+            "aboutCompany": about,
+            "strengths": [],
+            "risks": [],
+            "financials": [],
+            "listingPrice": listing_price,
+            "listingGainsPercent": listing_pct,
+            "peRatio": None,
+            "eps": None,
+            "marketCapCr": None,
+            "promoterHoldingPre": None,
+            "promoterHoldingPost": None,
+            "leadManagers": lead_mgrs or "Not Disclosed",
+            "useOfProceeds": [],
+            "country": "US",
+            "currencySymbol": "$",
+        }
+
+    # 1. IPOScoop calendar (upcoming & priced US IPOs with Lead Managers, Shares, Price Low/High, Est $ Vol)
+    try:
+        req = urllib.request.Request('https://www.iposcoop.com/ipo-calendar/', headers=headers)
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            page = resp.read().decode('utf-8', errors='ignore')
+        tables = re.findall(r'<table[^>]*>(.*?)</table>', page, re.DOTALL)
+        if tables:
+            trs = re.findall(r'<tr[^>]*>(.*?)</tr>', tables[0], re.DOTALL)
+            for tr in trs[1:]:
+                rc = [_clean_cell(c) for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', tr, re.DOTALL)]
+                if len(rc) < 8:
+                    continue
+                name, sym, lead, sh_s, low_s, high_s, vol_s, exp_s = rc[:8]
+                if not sym or sym.lower() in ('tba', '-'):
+                    continue
+                sym_k = re.sub(r'[^A-Z0-9]', '', sym.upper())
+                if not sym_k or sym_k in seen_us:
+                    continue
+                seen_us.add(sym_k)
+                p_low = parse_num(low_s, 0.0)
+                p_high = parse_num(high_s, 0.0)
+                sh_m = parse_num(sh_s, 0.0)
+                vol_m = parse_num(vol_s, 0.0)
+                if vol_m <= 0 and sh_m > 0 and p_high > 0:
+                    vol_m = sh_m * p_high
+                is_priced = 'priced' in exp_s.lower()
+                st = "CLOSED" if is_priced else "UPCOMING"
+                l_date = _short_date(exp_s)
+                us_ipos.append(_make_us_item(
+                    sym=sym_k, name=name, status=st, price_low=p_low, price_high=p_high,
+                    offer_m=vol_m, shares_m=sh_m, list_date=l_date, filing_date=l_date,
+                    lead_mgrs=lead, exchange="NASDAQ / NYSE"
+                ))
+    except Exception as e:
+        print(f"US IPOScoop notice: {e}")
+
+    # 2. StockAnalysis filings (latest 12 upcoming/filed US IPOs)
+    try:
+        req = urllib.request.Request('https://stockanalysis.com/ipos/filings/', headers=headers)
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            page = resp.read().decode('utf-8', errors='ignore')
+        tables = re.findall(r'<table[^>]*>(.*?)</table>', page, re.DOTALL)
+        if tables:
+            trs = re.findall(r'<tr[^>]*>(.*?)</tr>', tables[0], re.DOTALL)
+            added = 0
+            for tr in trs[1:]:
+                if added >= 12:
+                    break
+                rc = [_clean_cell(c) for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', tr, re.DOTALL)]
+                if len(rc) < 5:
+                    continue
+                f_date, sym, name, pr_range, sh_s = rc[:5]
+                sym_k = re.sub(r'[^A-Z0-9]', '', sym.upper())
+                if not sym_k or sym_k in seen_us:
+                    continue
+                seen_us.add(sym_k)
+                nums = re.findall(r'\d+(?:\.\d+)?', pr_range.replace(',', ''))
+                p_low = float(nums[0]) if len(nums) >= 1 else 0.0
+                p_high = float(nums[1]) if len(nums) >= 2 else p_low
+                sh_val = parse_num(sh_s, 0.0)
+                sh_m = sh_val / 1e6 if sh_val > 10000 else sh_val
+                offer_m = sh_m * p_high if (sh_m > 0 and p_high > 0) else 0.0
+                us_ipos.append(_make_us_item(
+                    sym=sym_k, name=name, status="UPCOMING", price_low=p_low, price_high=p_high,
+                    offer_m=offer_m, shares_m=sh_m, list_date="-", filing_date=_short_date(f_date),
+                    exchange="NASDAQ / NYSE"
+                ))
+                added += 1
+    except Exception as e:
+        print(f"US StockAnalysis filings notice: {e}")
+
+    # 3. StockAnalysis recent listed US IPOs (latest 15)
+    try:
+        req = urllib.request.Request('https://stockanalysis.com/ipos/', headers=headers)
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            page = resp.read().decode('utf-8', errors='ignore')
+        tables = re.findall(r'<table[^>]*>(.*?)</table>', page, re.DOTALL)
+        if tables:
+            trs = re.findall(r'<tr[^>]*>(.*?)</tr>', tables[0], re.DOTALL)
+            added = 0
+            for tr in trs[1:]:
+                if added >= 15:
+                    break
+                rc = [_clean_cell(c) for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', tr, re.DOTALL)]
+                if len(rc) < 6:
+                    continue
+                ipo_date, sym, name, ipo_p_s, curr_s, ret_s = rc[:6]
+                sym_k = re.sub(r'[^A-Z0-9]', '', sym.upper())
+                if not sym_k or sym_k in seen_us:
+                    continue
+                seen_us.add(sym_k)
+                ipo_p = parse_num(ipo_p_s, 0.0)
+                curr_p = parse_num(curr_s, 0.0)
+                ret_pct = parse_num(ret_s.replace('%', ''), 0.0)
+                l_date = _short_date(ipo_date)
+                us_ipos.append(_make_us_item(
+                    sym=sym_k, name=name, status="LISTED", price_low=ipo_p, price_high=ipo_p,
+                    list_date=l_date, filing_date=l_date,
+                    listing_price=(curr_p if curr_p > 0 else ipo_p),
+                    listing_pct=ret_pct, exchange="NASDAQ / NYSE"
+                ))
+                added += 1
+    except Exception as e:
+        print(f"US StockAnalysis listed notice: {e}")
+
+    print(f"Scraped {len(us_ipos)} US IPOs (IPOScoop + StockAnalysis)")
+    return us_ipos
 
 
 def scrape_ipowatch():
@@ -1336,6 +1529,8 @@ def validate_compiled_ipos(compiled_ipos, marquee_count, ig_count, iw_live_count
     time_pat = re.compile(r'\b\d{1,2}:\d{2}\b')
     bad_dates = []
     for item in scraped:
+        if item.get("country", "IN") != "IN":
+            continue
         for field in ("openDate", "closeDate", "allotmentDate", "listingDate"):
             val = str(item.get(field, "") or "")
             if time_pat.search(val):
@@ -1404,7 +1599,9 @@ def fetch_and_generate_live_ipos():
             "promoterHoldingPre": m.get("promoterHoldingPre"),
             "promoterHoldingPost": m.get("promoterHoldingPost"),
             "leadManagers": m.get("leadManagers", "Axis Capital, Kotak Mahindra, ICICI Securities"),
-            "useOfProceeds": m.get("useOfProceeds", [])
+            "useOfProceeds": m.get("useOfProceeds", []),
+            "country": "IN",
+            "currencySymbol": "₹",
         })
     marquee_count = len(compiled_ipos)
 
@@ -1891,6 +2088,10 @@ def fetch_and_generate_live_ipos():
     if iw_added:
         print(f"IPOWatch fallback/supplement added {iw_added} IPOs")
 
+    # 4b. Append US IPOs (free IPOScoop + StockAnalysis data; zero auth required)
+    us_ipos = scrape_us_ipos()
+    compiled_ipos.extend(us_ipos)
+
     # Ensure 100% authoritative status accuracy dynamically based on IST market calendar dates
     ist_tz = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
     now = datetime.datetime.now(ist_tz)
@@ -1920,6 +2121,8 @@ def fetch_and_generate_live_ipos():
 
     ref_today = (now.year, now.month, now.day)
     for ipo in compiled_ipos:
+        if ipo.get("country", "IN") != "IN":
+            continue
         st = ipo["status"]
         if st == "LISTED" or ipo.get("listingPrice") is not None:
             ipo["status"] = "LISTED"
