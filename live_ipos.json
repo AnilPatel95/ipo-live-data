@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798473859184,
-  "lastUpdatedText": "Live • 28 Dec, 09:34 PM IST",
+  "lastUpdatedMillis": 1798475306008,
+  "lastUpdatedText": "Live • 28 Dec, 09:58 PM IST",
   "totalCount": 93,
   "ipos": [
     {
@@ -24,7 +24,13 @@
       "gmpValue": 45.0,
       "gmpUpdatedTime": "28-Dec 21:02",
       "gmpTrend": "BULLISH",
-      "gmpHistory": [],
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 45.0,
+          "estPercent": 55.56
+        }
+      ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
@@ -104,7 +110,13 @@
       "gmpValue": 5.99,
       "gmpUpdatedTime": "28-Dec 21:02",
       "gmpTrend": "BULLISH",
-      "gmpHistory": [],
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 5.99,
+          "estPercent": 2.26
+        }
+      ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
@@ -178,7 +190,13 @@
       "gmpValue": 4.0,
       "gmpUpdatedTime": "28-Dec 21:02",
       "gmpTrend": "BULLISH",
-      "gmpHistory": [],
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 4.0,
+          "estPercent": 7.02
+        }
+      ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
@@ -258,7 +276,13 @@
       "gmpValue": 3.0,
       "gmpUpdatedTime": "28-Dec 21:02",
       "gmpTrend": "BULLISH",
-      "gmpHistory": [],
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 3.0,
+          "estPercent": 2.83
+        }
+      ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
@@ -1196,7 +1220,13 @@
       "gmpValue": 7.99,
       "gmpUpdatedTime": "28-Dec 21:02",
       "gmpTrend": "BULLISH",
-      "gmpHistory": [],
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 7.99,
+          "estPercent": 5.63
+        }
+      ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
@@ -1276,7 +1306,13 @@
       "gmpValue": 2.0,
       "gmpUpdatedTime": "28-Dec 21:02",
       "gmpTrend": "BULLISH",
-      "gmpHistory": [],
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 2.0,
+          "estPercent": 1.47
+        }
+      ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
@@ -1343,12 +1379,12 @@
       "logoEmoji": "📈",
       "category": "MAINBOARD",
       "status": "CLOSED",
-      "priceBandLow": 93.0,
+      "priceBandLow": 98.0,
       "priceBandHigh": 98.0,
       "lotSize": 153,
       "issueSizeCr": 3409.5,
-      "freshIssueCr": 1200.0,
-      "ofsCr": 2209.5,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
       "openDate": "22-Dec",
       "closeDate": "24-Dec",
       "allotmentDate": "28-Dec",
@@ -1356,62 +1392,43 @@
       "gmpValue": 0.5,
       "gmpUpdatedTime": "28-Dec 21:02",
       "gmpTrend": "BULLISH",
-      "gmpHistory": [],
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 0.5,
+          "estPercent": 0.51
+        }
+      ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
       "subscriptionTotal": 1.84,
-      "registrarName": "MUFG Intime India Pvt.Ltd.",
+      "registrarName": "Not Disclosed",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
       "exchange": "BSE, NSE",
-      "aboutCompany": "Sagar Defence Engineering is entering the Indian capital markets (MAINBOARD) in the Aerospace & Defense sector with an issue size of ₹3,409.50 Cr.",
+      "aboutCompany": "Sagar Defence Engineering is entering the Indian capital markets (MAINBOARD) with an issue size of ₹3,409.50 Cr.",
       "strengths": [],
       "risks": [],
-      "financials": [
-        {
-          "year": "Sep'26",
-          "revenueCr": 231.26,
-          "patCr": 101.61,
-          "netWorthCr": 651.8
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 264.95,
-          "patCr": 87.9,
-          "netWorthCr": 451.44
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 119.01,
-          "patCr": 30.86,
-          "netWorthCr": 267.98
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 40.09,
-          "patCr": -6.26,
-          "netWorthCr": -1.44
-        }
-      ],
+      "financials": [],
       "listingPrice": null,
       "listingGainsPercent": null,
-      "peRatio": 233.33,
-      "eps": 0.42,
-      "marketCapCr": 21630.37,
-      "promoterHoldingPre": 62.27,
-      "promoterHoldingPost": 52.11,
-      "faceValue": 2.0,
-      "roe": 24.44,
-      "roce": 24.31,
-      "patMargin": 34.53,
-      "debtToEquity": 0.18,
-      "priceToBook": 31.21,
-      "sector": "Aerospace & Defense",
-      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html",
-      "drhpUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html",
-      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/sagar-defence-anchor-list.pdf",
-      "hasAnchor": true,
-      "leadManagers": "Kotak Mahindra Capital Co.Ltd., UBS Securities India Pvt.Ltd., JM Financial Ltd., IIFL Capital Services Ltd.",
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "faceValue": null,
+      "roe": null,
+      "roce": null,
+      "patMargin": null,
+      "debtToEquity": null,
+      "priceToBook": null,
+      "sector": "",
+      "rhpUrl": "",
+      "drhpUrl": "",
+      "anchorUrl": "",
+      "hasAnchor": false,
+      "leadManagers": "Not Disclosed",
       "useOfProceeds": [],
       "country": "IN",
       "currencySymbol": "₹"
@@ -1516,7 +1533,13 @@
       "gmpValue": 3.0,
       "gmpUpdatedTime": "28-Dec 21:02",
       "gmpTrend": "BULLISH",
-      "gmpHistory": [],
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 3.0,
+          "estPercent": 2.78
+        }
+      ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
@@ -1838,7 +1861,13 @@
       "gmpValue": 1.0,
       "gmpUpdatedTime": "28-Dec 5:55",
       "gmpTrend": "BULLISH",
-      "gmpHistory": [],
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 1.0,
+          "estPercent": 1.23
+        }
+      ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
@@ -1962,7 +1991,14 @@
         "General corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 5.0,
+          "estPercent": 6.76
+        }
+      ]
     },
     {
       "id": "ipo_acmesolar",
@@ -2034,7 +2070,14 @@
         "General corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 30.0,
+          "estPercent": 10.38
+        }
+      ]
     },
     {
       "id": "ipo_sagility",
@@ -2105,7 +2148,14 @@
         "The issue is entirely an Offer for Sale (OFS); the company will not receive any proceeds from the issue"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 3.0,
+          "estPercent": 10.0
+        }
+      ]
     },
     {
       "id": "ipo_bombaycoat",
@@ -2177,7 +2227,14 @@
         "Working capital requirements and general corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 8.0,
+          "estPercent": 9.76
+        }
+      ]
     },
     {
       "id": "ipo_afcons",
@@ -2251,7 +2308,14 @@
         "General corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 45.0,
+          "estPercent": 9.72
+        }
+      ]
     },
     {
       "id": "ipo_blspolymer",
@@ -2324,7 +2388,14 @@
         "General corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 38.0,
+          "estPercent": 25.33
+        }
+      ]
     },
     {
       "id": "ipo_sfcenv",
@@ -2397,7 +2468,14 @@
         "General corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 21.0,
+          "estPercent": 6.36
+        }
+      ]
     },
     {
       "id": "ipo_eaaaindiaa",
@@ -2470,7 +2548,14 @@
         "General corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 121.0,
+          "estPercent": 7.27
+        }
+      ]
     },
     {
       "id": "ipo_core4",
@@ -2542,7 +2627,8 @@
         "Repayment of short-term borrowings and working capital expansion"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": []
     },
     {
       "id": "ipo_godavari",
@@ -2614,7 +2700,14 @@
         "General corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 15.0,
+          "estPercent": 4.26
+        }
+      ]
     },
     {
       "id": "ipo_jioplatfor",
@@ -2686,7 +2779,14 @@
         "Prepayment of certain borrowings and general corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 250.0,
+          "estPercent": 22.34
+        }
+      ]
     },
     {
       "id": "ipo_deepakbldr",
@@ -2759,7 +2859,14 @@
         "General corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 35.0,
+          "estPercent": 17.24
+        }
+      ]
     },
     {
       "id": "ipo_parashlth",
@@ -2832,7 +2939,14 @@
         "General corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 11.0,
+          "estPercent": 1.59
+        }
+      ]
     },
     {
       "id": "ipo_anjalilabt",
@@ -4140,7 +4254,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.96,
+      "listingPrice": 9.98,
       "listingGainsPercent": -0.4,
       "peRatio": null,
       "eps": null,
@@ -4399,12 +4513,12 @@
       "logoEmoji": "📈",
       "category": "MAINBOARD",
       "status": "LISTED",
-      "priceBandLow": 123.0,
+      "priceBandLow": 130.0,
       "priceBandHigh": 130.0,
       "lotSize": 115,
       "issueSizeCr": 1494.05,
-      "freshIssueCr": 750.36,
-      "ofsCr": 743.69,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
       "openDate": "9-Dec",
       "closeDate": "11-Dec",
       "allotmentDate": "14-Dec",
@@ -4417,57 +4531,32 @@
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
       "subscriptionTotal": 4.5,
-      "registrarName": "MUFG Intime India Pvt.Ltd.",
+      "registrarName": "Not Disclosed",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
       "exchange": "BSE, NSE",
-      "aboutCompany": "InCred Holdings is entering the Indian capital markets (MAINBOARD) in the Holding Company sector with an issue size of ₹1,494.05 Cr.",
+      "aboutCompany": "InCred Holdings is entering the Indian capital markets (MAINBOARD) with an issue size of ₹1,494.05 Cr.",
       "strengths": [],
       "risks": [],
-      "financials": [
-        {
-          "year": "Sep'26",
-          "revenueCr": 1612.99,
-          "patCr": 320.5,
-          "netWorthCr": 4705.97
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 2572.72,
-          "patCr": 415.73,
-          "netWorthCr": 4348.98
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 1893.77,
-          "patCr": 373.15,
-          "netWorthCr": 3803.27
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 1296.13,
-          "patCr": 309.04,
-          "netWorthCr": 3386.77
-        }
-      ],
+      "financials": [],
       "listingPrice": 129.8,
       "listingGainsPercent": -0.15,
-      "peRatio": 20.97,
-      "eps": 6.2,
-      "marketCapCr": 9473.79,
-      "promoterHoldingPre": 21.05,
-      "promoterHoldingPost": 19.38,
-      "faceValue": 10.0,
-      "roe": 10.2,
-      "roce": 9.76,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "faceValue": null,
+      "roe": null,
+      "roce": null,
       "patMargin": null,
-      "debtToEquity": 2.52,
-      "priceToBook": 1.96,
-      "sector": "Holding Company",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_INCRDFIN.zip",
-      "drhpUrl": "https://nsearchives.nseindia.com/corporate/InCred_Holdings_Limited_UDRHP_I.zip",
-      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/incred-holdings-ipo-anchor-allocation-letter.pdf",
-      "hasAnchor": true,
-      "leadManagers": "Kotak Mahindra Capital Co.Ltd., UBS Securities India Pvt.Ltd., IIFL Capital Services Ltd., Nomura Financial Advisory & Securities (India) Pvt.Ltd., InCred Capital Wealth Portfolio Managers Pvt.Ltd.",
+      "debtToEquity": null,
+      "priceToBook": null,
+      "sector": "",
+      "rhpUrl": "",
+      "drhpUrl": "",
+      "anchorUrl": "",
+      "hasAnchor": false,
+      "leadManagers": "Not Disclosed",
       "useOfProceeds": [],
       "country": "IN",
       "currencySymbol": "₹"
@@ -4628,7 +4717,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 10.61,
+      "listingPrice": 10.5,
       "listingGainsPercent": 63.75,
       "peRatio": null,
       "eps": null,
@@ -5127,12 +5216,12 @@
       "logoEmoji": "⚡",
       "category": "SME",
       "status": "LISTED",
-      "priceBandLow": 64.0,
+      "priceBandLow": 66.0,
       "priceBandHigh": 66.0,
       "lotSize": 2000,
       "issueSizeCr": 43.03,
-      "freshIssueCr": 34.28,
-      "ofsCr": 6.6,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
       "openDate": "7-Dec",
       "closeDate": "9-Dec",
       "allotmentDate": "10-Dec",
@@ -5145,57 +5234,32 @@
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
       "subscriptionTotal": 21.14,
-      "registrarName": "Bigshare Services Pvt.Ltd.",
-      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
+      "registrarName": "Not Disclosed",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
       "exchange": "BSE SME",
-      "aboutCompany": "Cloud Interiors is entering the Indian capital markets (SME) in the Civil Construction sector with an issue size of ₹43.03 Cr.",
+      "aboutCompany": "Cloud Interiors is entering the Indian capital markets (SME) with an issue size of ₹43.03 Cr.",
       "strengths": [],
       "risks": [],
-      "financials": [
-        {
-          "year": "Jun'26",
-          "revenueCr": 13.37,
-          "patCr": 2.28,
-          "netWorthCr": 23.89
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 51.19,
-          "patCr": 8.49,
-          "netWorthCr": 21.61
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 33.0,
-          "patCr": 3.3,
-          "netWorthCr": 6.28
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 28.28,
-          "patCr": 1.09,
-          "netWorthCr": 2.98
-        }
-      ],
+      "financials": [],
       "listingPrice": 63.0,
       "listingGainsPercent": -4.55,
-      "peRatio": 9.87,
-      "eps": 6.69,
-      "marketCapCr": 120.2,
-      "promoterHoldingPre": 86.67,
-      "promoterHoldingPost": 54.91,
-      "faceValue": 5.0,
-      "roe": 39.28,
-      "roce": 32.04,
-      "patMargin": 16.59,
-      "debtToEquity": 0.92,
-      "priceToBook": 0.17,
-      "sector": "Civil Construction",
-      "rhpUrl": "https://www.bseindia.com/downloads/ipo/RHP_041220261826.zip",
-      "drhpUrl": "https://www.bsesme.com/download/377422/SME_IPO%20InPrinciple/DRHPandDRAFTABRIDGEDCLOUDINTERIORS11062026_20260611202804.zip",
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "faceValue": null,
+      "roe": null,
+      "roce": null,
+      "patMargin": null,
+      "debtToEquity": null,
+      "priceToBook": null,
+      "sector": "",
+      "rhpUrl": "",
+      "drhpUrl": "",
       "anchorUrl": "",
       "hasAnchor": false,
-      "leadManagers": "Axial Capital Pvt.Ltd.",
+      "leadManagers": "Not Disclosed",
       "useOfProceeds": [],
       "country": "IN",
       "currencySymbol": "₹"
@@ -5276,7 +5340,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 10.68,
+      "listingPrice": 10.85,
       "listingGainsPercent": 7.0,
       "peRatio": null,
       "eps": null,
@@ -5320,7 +5384,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 155.26,
+      "listingPrice": 155.35,
       "listingGainsPercent": 86.57,
       "peRatio": null,
       "eps": null,
@@ -5364,7 +5428,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 2.68,
+      "listingPrice": 2.72,
       "listingGainsPercent": -36.71,
       "peRatio": null,
       "eps": null,
@@ -5452,7 +5516,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 27.82,
+      "listingPrice": 27.64,
       "listingGainsPercent": 64.71,
       "peRatio": null,
       "eps": null,
@@ -5496,7 +5560,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 14.46,
+      "listingPrice": 14.15,
       "listingGainsPercent": -5.93,
       "peRatio": null,
       "eps": null,
@@ -5540,7 +5604,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 15.28,
+      "listingPrice": 15.04,
       "listingGainsPercent": -6.06,
       "peRatio": null,
       "eps": null,
@@ -5672,7 +5736,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 46.96,
+      "listingPrice": 45.46,
       "listingGainsPercent": 160.06,
       "peRatio": null,
       "eps": null,
@@ -5716,7 +5780,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 23.47,
+      "listingPrice": 22.84,
       "listingGainsPercent": 30.39,
       "peRatio": null,
       "eps": null,
@@ -5798,7 +5862,8 @@
         "General corporate purposes"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": []
     },
     {
       "id": "ipo_swiggy",
@@ -5871,7 +5936,8 @@
         "Brand marketing and business promotion across India (₹1,115 Cr)"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": []
     },
     {
       "id": "ipo_waaree",
@@ -5943,7 +6009,8 @@
         "General corporate purposes and working capital requirements"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": []
     },
     {
       "id": "ipo_hyundai",
@@ -6014,7 +6081,8 @@
         "100% Offer for Sale by Promoter Hyundai Motor Company - zero proceeds to HMIL"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": []
     },
     {
       "id": "ipo_bajajhfl",
@@ -6084,7 +6152,8 @@
         "Augment Tier-I capital base to meet future capital requirements and onward lending"
       ],
       "country": "IN",
-      "currencySymbol": "₹"
+      "currencySymbol": "₹",
+      "gmpHistory": []
     }
   ]
 }
