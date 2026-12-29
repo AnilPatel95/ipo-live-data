@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798548967620,
-  "lastUpdatedText": "Live • 29 Dec, 06:26 PM IST",
+  "lastUpdatedMillis": 1798577724860,
+  "lastUpdatedText": "Live • 30 Dec, 02:25 AM IST",
   "totalCount": 93,
   "ipos": [
     {
@@ -22,7 +22,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 45.0,
-      "gmpUpdatedTime": "29-Dec 17:02",
+      "gmpUpdatedTime": "29-Dec 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -34,12 +34,17 @@
           "date": "29 Dec",
           "gmp": 45.0,
           "estPercent": 55.56
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 45.0,
+          "estPercent": 55.56
         }
       ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
-      "subscriptionTotal": 194.49,
+      "subscriptionTotal": 195.63,
       "registrarName": "Integrated Registry Management Services Pvt.Ltd.",
       "registrarUrl": "https://www.integratedregistry.in/RegistrarsToSTA.aspx?OD=1",
       "exchange": "NSE Emerge",
@@ -96,91 +101,6 @@
       "currencySymbol": "₹"
     },
     {
-      "id": "ipo_translinet",
-      "companyName": "Transline Technologies",
-      "symbol": "TRANSLINET",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "ONGOING",
-      "priceBandLow": 252.0,
-      "priceBandHigh": 265.0,
-      "lotSize": 56,
-      "issueSizeCr": 429.07,
-      "freshIssueCr": 0.0,
-      "ofsCr": 429.07,
-      "openDate": "28-Dec",
-      "closeDate": "30-Dec",
-      "allotmentDate": "31-Dec",
-      "listingDate": "4-Jan",
-      "gmpValue": 5.99,
-      "gmpUpdatedTime": "29-Dec 17:02",
-      "gmpTrend": "BULLISH",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 5.99,
-          "estPercent": 2.26
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 5.99,
-          "estPercent": 2.26
-        }
-      ],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 3.3,
-      "registrarName": "Bigshare Services Pvt.Ltd.",
-      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Transline Technologies is entering the Indian capital markets (MAINBOARD) in the Software Products sector with an issue size of ₹429.07 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "FY26",
-          "revenueCr": 489.8,
-          "patCr": 70.28,
-          "netWorthCr": 249.09
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 371.91,
-          "patCr": 48.33,
-          "netWorthCr": 178.56
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 226.34,
-          "patCr": 35.47,
-          "netWorthCr": 83.7
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 33.8,
-      "eps": 7.84,
-      "marketCapCr": 2376.39,
-      "promoterHoldingPre": 70.81,
-      "promoterHoldingPost": 52.81,
-      "faceValue": 2.0,
-      "roe": 32.87,
-      "roce": 46.99,
-      "patMargin": 14.35,
-      "debtToEquity": 0.44,
-      "priceToBook": 9.54,
-      "sector": "Software Products",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
-      "drhpUrl": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html",
-      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/translineanchor_notice215d7a55-4b11-40ee-8674-b562e457ff1a.pdf",
-      "hasAnchor": true,
-      "leadManagers": "Motilal Oswal Investment Advisors Ltd.",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
       "id": "ipo_shriramfoo",
       "companyName": "Shriram Food Industry",
       "symbol": "SHRIRAMFOO",
@@ -198,7 +118,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 3.0,
-      "gmpUpdatedTime": "29-Dec 17:02",
+      "gmpUpdatedTime": "29-Dec 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -210,12 +130,17 @@
           "date": "29 Dec",
           "gmp": 3.0,
           "estPercent": 5.26
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 3.0,
+          "estPercent": 5.26
         }
       ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
-      "subscriptionTotal": 5.72,
+      "subscriptionTotal": 5.74,
       "registrarName": "MUFG Intime India Pvt.Ltd.",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -272,6 +197,96 @@
       "currencySymbol": "₹"
     },
     {
+      "id": "ipo_translinet",
+      "companyName": "Transline Technologies",
+      "symbol": "TRANSLINET",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "ONGOING",
+      "priceBandLow": 252.0,
+      "priceBandHigh": 265.0,
+      "lotSize": 56,
+      "issueSizeCr": 429.07,
+      "freshIssueCr": 0.0,
+      "ofsCr": 429.07,
+      "openDate": "28-Dec",
+      "closeDate": "30-Dec",
+      "allotmentDate": "31-Dec",
+      "listingDate": "4-Jan",
+      "gmpValue": 2.76,
+      "gmpUpdatedTime": "29-Dec 23:37",
+      "gmpTrend": "BULLISH",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 5.99,
+          "estPercent": 2.26
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 5.99,
+          "estPercent": 2.26
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 2.76,
+          "estPercent": 1.04
+        }
+      ],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 3.31,
+      "registrarName": "Bigshare Services Pvt.Ltd.",
+      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Transline Technologies is entering the Indian capital markets (MAINBOARD) in the Software Products sector with an issue size of ₹429.07 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "FY26",
+          "revenueCr": 489.8,
+          "patCr": 70.28,
+          "netWorthCr": 249.09
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 371.91,
+          "patCr": 48.33,
+          "netWorthCr": 178.56
+        },
+        {
+          "year": "FY24",
+          "revenueCr": 226.34,
+          "patCr": 35.47,
+          "netWorthCr": 83.7
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 33.8,
+      "eps": 7.84,
+      "marketCapCr": 2376.39,
+      "promoterHoldingPre": 70.81,
+      "promoterHoldingPost": 52.81,
+      "faceValue": 2.0,
+      "roe": 32.87,
+      "roce": 46.99,
+      "patMargin": 14.35,
+      "debtToEquity": 0.44,
+      "priceToBook": 9.54,
+      "sector": "Software Products",
+      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
+      "drhpUrl": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html",
+      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/translineanchor_notice215d7a55-4b11-40ee-8674-b562e457ff1a.pdf",
+      "hasAnchor": true,
+      "leadManagers": "Motilal Oswal Investment Advisors Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
+    },
+    {
       "id": "ipo_oswalcable",
       "companyName": "Oswal Cables",
       "symbol": "OSWALCABLE",
@@ -288,8 +303,8 @@
       "closeDate": "30-Dec",
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
-      "gmpValue": 2.0,
-      "gmpUpdatedTime": "29-Dec 17:02",
+      "gmpValue": 1.51,
+      "gmpUpdatedTime": "29-Dec 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -301,12 +316,17 @@
           "date": "29 Dec",
           "gmp": 2.0,
           "estPercent": 1.89
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 1.51,
+          "estPercent": 1.42
         }
       ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
-      "subscriptionTotal": 1.4,
+      "subscriptionTotal": 1.41,
       "registrarName": "MUFG Intime India Pvt.Ltd.",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -1238,7 +1258,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 10.49,
-      "gmpUpdatedTime": "29-Dec 17:02",
+      "gmpUpdatedTime": "29-Dec 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -1248,6 +1268,11 @@
         },
         {
           "date": "29 Dec",
+          "gmp": 10.49,
+          "estPercent": 7.39
+        },
+        {
+          "date": "30 Dec",
           "gmp": 10.49,
           "estPercent": 7.39
         }
@@ -1329,7 +1354,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 3.5,
-      "gmpUpdatedTime": "29-Dec 17:02",
+      "gmpUpdatedTime": "29-Dec 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -1339,6 +1364,11 @@
         },
         {
           "date": "29 Dec",
+          "gmp": 3.5,
+          "estPercent": 2.57
+        },
+        {
+          "date": "30 Dec",
           "gmp": 3.5,
           "estPercent": 2.57
         }
@@ -1419,8 +1449,8 @@
       "closeDate": "24-Dec",
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
-      "gmpValue": 0.5,
-      "gmpUpdatedTime": "29-Dec 17:02",
+      "gmpValue": 1.0,
+      "gmpUpdatedTime": "29-Dec 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -1432,6 +1462,11 @@
           "date": "29 Dec",
           "gmp": 0.5,
           "estPercent": 0.51
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 1.0,
+          "estPercent": 1.02
         }
       ],
       "subscriptionQib": 0.0,
@@ -1511,7 +1546,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "29-Dec 17:00",
+      "gmpUpdatedTime": "29-Dec 23:29",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [],
       "subscriptionQib": 0.0,
@@ -1591,7 +1626,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "31-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "29-Dec 17:02",
+      "gmpUpdatedTime": "29-Dec 23:28",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [],
       "subscriptionQib": 0.0,
@@ -1765,6 +1800,11 @@
           "date": "29 Dec",
           "gmp": 1.0,
           "estPercent": 1.23
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 1.0,
+          "estPercent": 1.23
         }
       ],
       "subscriptionQib": 0.0,
@@ -1901,6 +1941,11 @@
           "date": "29 Dec",
           "gmp": 5.0,
           "estPercent": 6.76
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 5.0,
+          "estPercent": 6.76
         }
       ]
     },
@@ -1983,6 +2028,11 @@
         },
         {
           "date": "29 Dec",
+          "gmp": 30.0,
+          "estPercent": 10.38
+        },
+        {
+          "date": "30 Dec",
           "gmp": 30.0,
           "estPercent": 10.38
         }
@@ -2068,6 +2118,11 @@
           "date": "29 Dec",
           "gmp": 3.0,
           "estPercent": 10.0
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 3.0,
+          "estPercent": 10.0
         }
       ]
     },
@@ -2150,6 +2205,11 @@
         },
         {
           "date": "29 Dec",
+          "gmp": 8.0,
+          "estPercent": 9.76
+        },
+        {
+          "date": "30 Dec",
           "gmp": 8.0,
           "estPercent": 9.76
         }
@@ -2238,6 +2298,11 @@
           "date": "29 Dec",
           "gmp": 45.0,
           "estPercent": 9.72
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 45.0,
+          "estPercent": 9.72
         }
       ]
     },
@@ -2321,6 +2386,11 @@
         },
         {
           "date": "29 Dec",
+          "gmp": 38.0,
+          "estPercent": 25.33
+        },
+        {
+          "date": "30 Dec",
           "gmp": 38.0,
           "estPercent": 25.33
         }
@@ -2408,6 +2478,11 @@
           "date": "29 Dec",
           "gmp": 21.0,
           "estPercent": 6.36
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 21.0,
+          "estPercent": 6.36
         }
       ]
     },
@@ -2491,6 +2566,11 @@
         },
         {
           "date": "29 Dec",
+          "gmp": 121.0,
+          "estPercent": 7.27
+        },
+        {
+          "date": "30 Dec",
           "gmp": 121.0,
           "estPercent": 7.27
         }
@@ -2650,6 +2730,11 @@
           "date": "29 Dec",
           "gmp": 15.0,
           "estPercent": 4.26
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 15.0,
+          "estPercent": 4.26
         }
       ]
     },
@@ -2732,6 +2817,11 @@
         },
         {
           "date": "29 Dec",
+          "gmp": 250.0,
+          "estPercent": 22.34
+        },
+        {
+          "date": "30 Dec",
           "gmp": 250.0,
           "estPercent": 22.34
         }
@@ -2819,6 +2909,11 @@
           "date": "29 Dec",
           "gmp": 35.0,
           "estPercent": 17.24
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 35.0,
+          "estPercent": 17.24
         }
       ]
     },
@@ -2902,6 +2997,11 @@
         },
         {
           "date": "29 Dec",
+          "gmp": 11.0,
+          "estPercent": 1.59
+        },
+        {
+          "date": "30 Dec",
           "gmp": 11.0,
           "estPercent": 1.59
         }
@@ -4379,8 +4479,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.98,
-      "listingGainsPercent": -0.2,
+      "listingPrice": 9.97,
+      "listingGainsPercent": -0.3,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -4823,8 +4923,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 10.02,
-      "listingGainsPercent": 0.2,
+      "listingPrice": 10.03,
+      "listingGainsPercent": 0.3,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -4867,8 +4967,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 10.03,
-      "listingGainsPercent": 67.17,
+      "listingPrice": 9.54,
+      "listingGainsPercent": 60.67,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5559,8 +5659,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 154.16,
-      "listingGainsPercent": 85.74,
+      "listingPrice": 150.21,
+      "listingGainsPercent": 87.36,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5603,7 +5703,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 2.7,
+      "listingPrice": 3.1,
       "listingGainsPercent": -36.47,
       "peRatio": null,
       "eps": null,
@@ -5647,8 +5747,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 16.81,
-      "listingGainsPercent": -6.61,
+      "listingPrice": 17.67,
+      "listingGainsPercent": -1.67,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5691,8 +5791,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 28.39,
-      "listingGainsPercent": 67.0,
+      "listingPrice": 28.09,
+      "listingGainsPercent": 67.88,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5735,8 +5835,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 14.37,
-      "listingGainsPercent": -4.2,
+      "listingPrice": 12.81,
+      "listingGainsPercent": -12.47,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5779,8 +5879,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 14.04,
-      "listingGainsPercent": -12.25,
+      "listingPrice": 15.1,
+      "listingGainsPercent": -6.38,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5823,8 +5923,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 10.04,
-      "listingGainsPercent": 0.4,
+      "listingPrice": 10.0,
+      "listingGainsPercent": -0.2,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5867,8 +5967,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.97,
-      "listingGainsPercent": -0.29,
+      "listingPrice": 9.93,
+      "listingGainsPercent": -0.9,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5911,8 +6011,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 46.0,
-      "listingGainsPercent": 155.56,
+      "listingPrice": 45.82,
+      "listingGainsPercent": 156.56,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5955,8 +6055,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 22.82,
-      "listingGainsPercent": 26.78,
+      "listingPrice": 20.78,
+      "listingGainsPercent": 22.33,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
