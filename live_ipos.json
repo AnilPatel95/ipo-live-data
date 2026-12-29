@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798475326587,
-  "lastUpdatedText": "Live • 28 Dec, 09:58 PM IST",
+  "lastUpdatedMillis": 1798529509897,
+  "lastUpdatedText": "Live • 29 Dec, 01:01 PM IST",
   "totalCount": 93,
   "ipos": [
     {
@@ -22,11 +22,16 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 45.0,
-      "gmpUpdatedTime": "28-Dec 21:02",
+      "gmpUpdatedTime": "29-Dec 12:02",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
           "date": "28 Dec",
+          "gmp": 45.0,
+          "estPercent": 55.56
+        },
+        {
+          "date": "29 Dec",
           "gmp": 45.0,
           "estPercent": 55.56
         }
@@ -34,7 +39,7 @@
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
-      "subscriptionTotal": 37.55,
+      "subscriptionTotal": 89.0,
       "registrarName": "Integrated Registry Management Services Pvt.Ltd.",
       "registrarUrl": "https://www.integratedregistry.in/RegistrarsToSTA.aspx?OD=1",
       "exchange": "NSE Emerge",
@@ -91,86 +96,6 @@
       "currencySymbol": "₹"
     },
     {
-      "id": "ipo_translinet",
-      "companyName": "Transline Technologies",
-      "symbol": "TRANSLINET",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "ONGOING",
-      "priceBandLow": 252.0,
-      "priceBandHigh": 265.0,
-      "lotSize": 56,
-      "issueSizeCr": 429.07,
-      "freshIssueCr": 0.0,
-      "ofsCr": 429.07,
-      "openDate": "28-Dec",
-      "closeDate": "30-Dec",
-      "allotmentDate": "31-Dec",
-      "listingDate": "4-Jan",
-      "gmpValue": 5.99,
-      "gmpUpdatedTime": "28-Dec 21:02",
-      "gmpTrend": "BULLISH",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 5.99,
-          "estPercent": 2.26
-        }
-      ],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 1.56,
-      "registrarName": "Bigshare Services Pvt.Ltd.",
-      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Transline Technologies is entering the Indian capital markets (MAINBOARD) in the Software Products sector with an issue size of ₹429.07 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "FY26",
-          "revenueCr": 489.8,
-          "patCr": 70.28,
-          "netWorthCr": 249.09
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 371.91,
-          "patCr": 48.33,
-          "netWorthCr": 178.56
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 226.34,
-          "patCr": 35.47,
-          "netWorthCr": 83.7
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 33.8,
-      "eps": 7.84,
-      "marketCapCr": 2376.39,
-      "promoterHoldingPre": 70.81,
-      "promoterHoldingPost": 52.81,
-      "faceValue": 2.0,
-      "roe": 32.87,
-      "roce": 46.99,
-      "patMargin": 14.35,
-      "debtToEquity": 0.44,
-      "priceToBook": 9.54,
-      "sector": "Software Products",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
-      "drhpUrl": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html",
-      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/translineanchor_notice215d7a55-4b11-40ee-8674-b562e457ff1a.pdf",
-      "hasAnchor": true,
-      "leadManagers": "Motilal Oswal Investment Advisors Ltd.",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
       "id": "ipo_shriramfoo",
       "companyName": "Shriram Food Industry",
       "symbol": "SHRIRAMFOO",
@@ -187,20 +112,25 @@
       "closeDate": "30-Dec",
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
-      "gmpValue": 4.0,
-      "gmpUpdatedTime": "28-Dec 21:02",
+      "gmpValue": 3.0,
+      "gmpUpdatedTime": "29-Dec 12:02",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
           "date": "28 Dec",
           "gmp": 4.0,
           "estPercent": 7.02
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 3.0,
+          "estPercent": 5.26
         }
       ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
-      "subscriptionTotal": 2.71,
+      "subscriptionTotal": 3.95,
       "registrarName": "MUFG Intime India Pvt.Ltd.",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -257,6 +187,91 @@
       "currencySymbol": "₹"
     },
     {
+      "id": "ipo_translinet",
+      "companyName": "Transline Technologies",
+      "symbol": "TRANSLINET",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "ONGOING",
+      "priceBandLow": 252.0,
+      "priceBandHigh": 265.0,
+      "lotSize": 56,
+      "issueSizeCr": 429.07,
+      "freshIssueCr": 0.0,
+      "ofsCr": 429.07,
+      "openDate": "28-Dec",
+      "closeDate": "30-Dec",
+      "allotmentDate": "31-Dec",
+      "listingDate": "4-Jan",
+      "gmpValue": 2.99,
+      "gmpUpdatedTime": "29-Dec 12:02",
+      "gmpTrend": "BULLISH",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 5.99,
+          "estPercent": 2.26
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 2.99,
+          "estPercent": 1.13
+        }
+      ],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 2.21,
+      "registrarName": "Bigshare Services Pvt.Ltd.",
+      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Transline Technologies is entering the Indian capital markets (MAINBOARD) in the Software Products sector with an issue size of ₹429.07 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "FY26",
+          "revenueCr": 489.8,
+          "patCr": 70.28,
+          "netWorthCr": 249.09
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 371.91,
+          "patCr": 48.33,
+          "netWorthCr": 178.56
+        },
+        {
+          "year": "FY24",
+          "revenueCr": 226.34,
+          "patCr": 35.47,
+          "netWorthCr": 83.7
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 33.8,
+      "eps": 7.84,
+      "marketCapCr": 2376.39,
+      "promoterHoldingPre": 70.81,
+      "promoterHoldingPost": 52.81,
+      "faceValue": 2.0,
+      "roe": 32.87,
+      "roce": 46.99,
+      "patMargin": 14.35,
+      "debtToEquity": 0.44,
+      "priceToBook": 9.54,
+      "sector": "Software Products",
+      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
+      "drhpUrl": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html",
+      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/translineanchor_notice215d7a55-4b11-40ee-8674-b562e457ff1a.pdf",
+      "hasAnchor": true,
+      "leadManagers": "Motilal Oswal Investment Advisors Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
+    },
+    {
       "id": "ipo_oswalcable",
       "companyName": "Oswal Cables",
       "symbol": "OSWALCABLE",
@@ -273,20 +288,25 @@
       "closeDate": "30-Dec",
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
-      "gmpValue": 3.0,
-      "gmpUpdatedTime": "28-Dec 21:02",
+      "gmpValue": 2.0,
+      "gmpUpdatedTime": "29-Dec 12:02",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
           "date": "28 Dec",
           "gmp": 3.0,
           "estPercent": 2.83
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 2.0,
+          "estPercent": 1.89
         }
       ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.33,
+      "subscriptionTotal": 0.69,
       "registrarName": "MUFG Intime India Pvt.Ltd.",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -341,138 +361,6 @@
       "useOfProceeds": [],
       "country": "IN",
       "currencySymbol": "₹"
-    },
-    {
-      "id": "us_alzz",
-      "companyName": "Algobizz Limited",
-      "symbol": "ALZZ",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 4.0,
-      "priceBandHigh": 6.0,
-      "lotSize": 1,
-      "issueSizeCr": 24.0,
-      "freshIssueCr": 24.0,
-      "ofsCr": 0.0,
-      "openDate": "25-Nov",
-      "closeDate": "-",
-      "allotmentDate": "-",
-      "listingDate": "-",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Algobizz Limited (ALZZ) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $24.0M (4.00M shares).",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_ssec",
-      "companyName": "Spirit SPAC Europa Acquisition Corporation",
-      "symbol": "SSEC",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 10.0,
-      "priceBandHigh": 10.0,
-      "lotSize": 1,
-      "issueSizeCr": 150.0,
-      "freshIssueCr": 150.0,
-      "ofsCr": 0.0,
-      "openDate": "27-Nov",
-      "closeDate": "-",
-      "allotmentDate": "-",
-      "listingDate": "-",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Spirit SPAC Europa Acquisition Corporation (SSEC) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $150.0M (15.00M shares).",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_judy",
-      "companyName": "Judys Acquisition",
-      "symbol": "JUDY",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 10.0,
-      "priceBandHigh": 10.0,
-      "lotSize": 1,
-      "issueSizeCr": 105.0,
-      "freshIssueCr": 105.0,
-      "ofsCr": 0.0,
-      "openDate": "9-Dec",
-      "closeDate": "-",
-      "allotmentDate": "-",
-      "listingDate": "-",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Judys Acquisition (JUDY) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $105.0M (10.50M shares).",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
     },
     {
       "id": "us_eac",
@@ -827,6 +715,50 @@
       "currencySymbol": "$"
     },
     {
+      "id": "us_qdy",
+      "companyName": "Naoris Quantum Protocol Inc.",
+      "symbol": "QDY",
+      "logoEmoji": "🇺🇸",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 4.0,
+      "priceBandHigh": 4.0,
+      "lotSize": 1,
+      "issueSizeCr": 24.0,
+      "freshIssueCr": 24.0,
+      "ofsCr": 0.0,
+      "openDate": "23-Dec",
+      "closeDate": "-",
+      "allotmentDate": "-",
+      "listingDate": "-",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "Naoris Quantum Protocol Inc. (QDY) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $24.0M (6.00M shares).",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
+    },
+    {
       "id": "us_rigp",
       "companyName": "ReadySpaces Industrial Growth Partners, Inc.",
       "symbol": "RIGP",
@@ -855,6 +787,94 @@
       "registrarUrl": "",
       "exchange": "NASDAQ / NYSE",
       "aboutCompany": "ReadySpaces Industrial Growth Partners, Inc. (RIGP) is a US market IPO on NASDAQ / NYSE.",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
+    },
+    {
+      "id": "us_ctab",
+      "companyName": "ClearThink 2 Acquisition Corp.",
+      "symbol": "CTAB",
+      "logoEmoji": "🇺🇸",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 10.0,
+      "priceBandHigh": 10.0,
+      "lotSize": 1,
+      "issueSizeCr": 150.0,
+      "freshIssueCr": 150.0,
+      "ofsCr": 0.0,
+      "openDate": "28-Dec",
+      "closeDate": "-",
+      "allotmentDate": "-",
+      "listingDate": "-",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "ClearThink 2 Acquisition Corp. (CTAB) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $150.0M (15.00M shares).",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
+    },
+    {
+      "id": "us_elos",
+      "companyName": "Edge Total Intelligence Inc.",
+      "symbol": "ELOS",
+      "logoEmoji": "🇺🇸",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 0.0,
+      "priceBandHigh": 0.0,
+      "lotSize": 1,
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "openDate": "28-Dec",
+      "closeDate": "-",
+      "allotmentDate": "-",
+      "listingDate": "-",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "Edge Total Intelligence Inc. (ELOS) is a US market IPO on NASDAQ / NYSE.",
       "strengths": [],
       "risks": [],
       "financials": [],
@@ -1218,11 +1238,16 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 7.99,
-      "gmpUpdatedTime": "28-Dec 21:02",
+      "gmpUpdatedTime": "29-Dec 12:02",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
           "date": "28 Dec",
+          "gmp": 7.99,
+          "estPercent": 5.63
+        },
+        {
+          "date": "29 Dec",
           "gmp": 7.99,
           "estPercent": 5.63
         }
@@ -1304,11 +1329,16 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 2.0,
-      "gmpUpdatedTime": "28-Dec 21:02",
+      "gmpUpdatedTime": "29-Dec 12:02",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
           "date": "28 Dec",
+          "gmp": 2.0,
+          "estPercent": 1.47
+        },
+        {
+          "date": "29 Dec",
           "gmp": 2.0,
           "estPercent": 1.47
         }
@@ -1390,11 +1420,16 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 0.5,
-      "gmpUpdatedTime": "28-Dec 21:02",
+      "gmpUpdatedTime": "29-Dec 12:02",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
           "date": "28 Dec",
+          "gmp": 0.5,
+          "estPercent": 0.51
+        },
+        {
+          "date": "29 Dec",
           "gmp": 0.5,
           "estPercent": 0.51
         }
@@ -1476,7 +1511,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "28-Dec 20:56",
+      "gmpUpdatedTime": "29-Dec 11:57",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [],
       "subscriptionQib": 0.0,
@@ -1539,172 +1574,6 @@
       "currencySymbol": "₹"
     },
     {
-      "id": "ipo_ecofuelsys",
-      "companyName": "Ecofuel Systems India",
-      "symbol": "ECOFUELSYS",
-      "logoEmoji": "⚡",
-      "category": "SME",
-      "status": "CLOSED",
-      "priceBandLow": 102.0,
-      "priceBandHigh": 108.0,
-      "lotSize": 1200,
-      "issueSizeCr": 64.83,
-      "freshIssueCr": 61.57,
-      "ofsCr": 0.0,
-      "openDate": "21-Dec",
-      "closeDate": "23-Dec",
-      "allotmentDate": "24-Dec",
-      "listingDate": "29-Dec",
-      "gmpValue": 3.0,
-      "gmpUpdatedTime": "28-Dec 21:02",
-      "gmpTrend": "BULLISH",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 3.0,
-          "estPercent": 2.78
-        }
-      ],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 3.89,
-      "registrarName": "Skyline Financial Services Pvt.Ltd.",
-      "registrarUrl": "https://www.skylinerta.com/ipo.php",
-      "exchange": "NSE Emerge",
-      "aboutCompany": "Ecofuel Systems India is entering the Indian capital markets (SME) in the Auto Components & Equipments sector with an issue size of ₹64.83 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "Sep'26",
-          "revenueCr": 74.9,
-          "patCr": 7.54,
-          "netWorthCr": 91.08
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 95.81,
-          "patCr": 12.36,
-          "netWorthCr": 83.49
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 81.58,
-          "patCr": 12.26,
-          "netWorthCr": 71.07
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 76.3,
-          "patCr": 7.36,
-          "netWorthCr": 58.81
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 13.76,
-      "eps": 7.85,
-      "marketCapCr": 234.88,
-      "promoterHoldingPre": 98.28,
-      "promoterHoldingPost": 71.16,
-      "faceValue": 10.0,
-      "roe": 8.28,
-      "roce": 10.64,
-      "patMargin": 10.13,
-      "debtToEquity": 14.99,
-      "priceToBook": 1.87,
-      "sector": "Auto Components & Equipments",
-      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/eco-fuel-systems-india-limited_106343.html",
-      "drhpUrl": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_25022025211154_Eco_fuel_Systems_India_Limited_DRHP.pdf",
-      "anchorUrl": "",
-      "hasAnchor": false,
-      "leadManagers": "Arihant Capital Markets Ltd.",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
-      "id": "ipo_neptunehol",
-      "companyName": "Neptune Holidays",
-      "symbol": "NEPTUNEHOL",
-      "logoEmoji": "⚡",
-      "category": "SME",
-      "status": "CLOSED",
-      "priceBandLow": 68.0,
-      "priceBandHigh": 72.0,
-      "lotSize": 1600,
-      "issueSizeCr": 33.18,
-      "freshIssueCr": 24.03,
-      "ofsCr": 6.5,
-      "openDate": "21-Dec",
-      "closeDate": "23-Dec",
-      "allotmentDate": "24-Dec",
-      "listingDate": "29-Dec",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "28-Dec 20:53",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 1.12,
-      "registrarName": "Bigshare Services Pvt.Ltd.",
-      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
-      "exchange": "BSE SME",
-      "aboutCompany": "Neptune Holidays is entering the Indian capital markets (SME) in the Tour, Travel Related Services sector with an issue size of ₹33.18 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "Jun'26",
-          "revenueCr": 57.88,
-          "patCr": 4.87,
-          "netWorthCr": 33.83
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 121.21,
-          "patCr": 1.01,
-          "netWorthCr": 28.96
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 129.7,
-          "patCr": 6.87,
-          "netWorthCr": 26.98
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 110.36,
-          "patCr": 8.88,
-          "netWorthCr": 20.84
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 93.51,
-      "eps": 0.77,
-      "marketCapCr": 120.18,
-      "promoterHoldingPre": 98.92,
-      "promoterHoldingPost": 71.55,
-      "faceValue": 10.0,
-      "roe": 15.52,
-      "roce": 9.69,
-      "patMargin": 8.83,
-      "debtToEquity": 1.1,
-      "priceToBook": 2.76,
-      "sector": "Tour, Travel Related Services",
-      "rhpUrl": "https://www.bseindia.com/downloads/ipo/RHP&GIDNeptune_181220261305.zip",
-      "drhpUrl": "https://www.bsesme.com/download/377244/SME_IPO%20InPrinciple/AddedumDRHPmerged_20260821203007.pdf",
-      "anchorUrl": "",
-      "hasAnchor": false,
-      "leadManagers": "Smart Horizon Capital Advisors Pvt.Ltd.",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
       "id": "ipo_ndrinvittr",
       "companyName": "NDR InvIT Trust InvIT",
       "symbol": "NDRINVITTR",
@@ -1722,7 +1591,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "31-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "28-Dec 20:58",
+      "gmpUpdatedTime": "29-Dec 11:53",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [],
       "subscriptionQib": 0.0,
@@ -1884,11 +1753,16 @@
       "allotmentDate": "14-Dec",
       "listingDate": "16-Dec",
       "gmpValue": 1.0,
-      "gmpUpdatedTime": "28-Dec 5:55",
+      "gmpUpdatedTime": "29-Dec 5:55",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
           "date": "28 Dec",
+          "gmp": 1.0,
+          "estPercent": 1.23
+        },
+        {
+          "date": "29 Dec",
           "gmp": 1.0,
           "estPercent": 1.23
         }
@@ -2022,6 +1896,11 @@
           "date": "28 Dec",
           "gmp": 5.0,
           "estPercent": 6.76
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 5.0,
+          "estPercent": 6.76
         }
       ]
     },
@@ -2099,6 +1978,11 @@
       "gmpHistory": [
         {
           "date": "28 Dec",
+          "gmp": 30.0,
+          "estPercent": 10.38
+        },
+        {
+          "date": "29 Dec",
           "gmp": 30.0,
           "estPercent": 10.38
         }
@@ -2179,6 +2063,11 @@
           "date": "28 Dec",
           "gmp": 3.0,
           "estPercent": 10.0
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 3.0,
+          "estPercent": 10.0
         }
       ]
     },
@@ -2256,6 +2145,11 @@
       "gmpHistory": [
         {
           "date": "28 Dec",
+          "gmp": 8.0,
+          "estPercent": 9.76
+        },
+        {
+          "date": "29 Dec",
           "gmp": 8.0,
           "estPercent": 9.76
         }
@@ -2339,6 +2233,11 @@
           "date": "28 Dec",
           "gmp": 45.0,
           "estPercent": 9.72
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 45.0,
+          "estPercent": 9.72
         }
       ]
     },
@@ -2417,6 +2316,11 @@
       "gmpHistory": [
         {
           "date": "28 Dec",
+          "gmp": 38.0,
+          "estPercent": 25.33
+        },
+        {
+          "date": "29 Dec",
           "gmp": 38.0,
           "estPercent": 25.33
         }
@@ -2499,6 +2403,11 @@
           "date": "28 Dec",
           "gmp": 21.0,
           "estPercent": 6.36
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 21.0,
+          "estPercent": 6.36
         }
       ]
     },
@@ -2577,6 +2486,11 @@
       "gmpHistory": [
         {
           "date": "28 Dec",
+          "gmp": 121.0,
+          "estPercent": 7.27
+        },
+        {
+          "date": "29 Dec",
           "gmp": 121.0,
           "estPercent": 7.27
         }
@@ -2731,6 +2645,11 @@
           "date": "28 Dec",
           "gmp": 15.0,
           "estPercent": 4.26
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 15.0,
+          "estPercent": 4.26
         }
       ]
     },
@@ -2808,6 +2727,11 @@
       "gmpHistory": [
         {
           "date": "28 Dec",
+          "gmp": 250.0,
+          "estPercent": 22.34
+        },
+        {
+          "date": "29 Dec",
           "gmp": 250.0,
           "estPercent": 22.34
         }
@@ -2890,6 +2814,11 @@
           "date": "28 Dec",
           "gmp": 35.0,
           "estPercent": 17.24
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 35.0,
+          "estPercent": 17.24
         }
       ]
     },
@@ -2970,8 +2899,179 @@
           "date": "28 Dec",
           "gmp": 11.0,
           "estPercent": 1.59
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 11.0,
+          "estPercent": 1.59
         }
       ]
+    },
+    {
+      "id": "ipo_ecofuelsys",
+      "companyName": "Ecofuel Systems India",
+      "symbol": "ECOFUELSYS",
+      "logoEmoji": "⚡",
+      "category": "SME",
+      "status": "LISTED",
+      "priceBandLow": 102.0,
+      "priceBandHigh": 108.0,
+      "lotSize": 1200,
+      "issueSizeCr": 64.83,
+      "freshIssueCr": 61.57,
+      "ofsCr": 0.0,
+      "openDate": "21-Dec",
+      "closeDate": "23-Dec",
+      "allotmentDate": "24-Dec",
+      "listingDate": "29-Dec",
+      "gmpValue": 3.0,
+      "gmpUpdatedTime": "29-Dec 9:37",
+      "gmpTrend": "BULLISH",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 3.0,
+          "estPercent": 2.78
+        }
+      ],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 3.89,
+      "registrarName": "Skyline Financial Services Pvt.Ltd.",
+      "registrarUrl": "https://www.skylinerta.com/ipo.php",
+      "exchange": "NSE Emerge",
+      "aboutCompany": "Ecofuel Systems India is entering the Indian capital markets (SME) in the Auto Components & Equipments sector with an issue size of ₹64.83 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "Sep'26",
+          "revenueCr": 74.9,
+          "patCr": 7.54,
+          "netWorthCr": 91.08
+        },
+        {
+          "year": "FY26",
+          "revenueCr": 95.81,
+          "patCr": 12.36,
+          "netWorthCr": 83.49
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 81.58,
+          "patCr": 12.26,
+          "netWorthCr": 71.07
+        },
+        {
+          "year": "FY24",
+          "revenueCr": 76.3,
+          "patCr": 7.36,
+          "netWorthCr": 58.81
+        }
+      ],
+      "listingPrice": 90.0,
+      "listingGainsPercent": -16.67,
+      "peRatio": 13.76,
+      "eps": 7.85,
+      "marketCapCr": 234.88,
+      "promoterHoldingPre": 98.28,
+      "promoterHoldingPost": 71.16,
+      "faceValue": 10.0,
+      "roe": 8.28,
+      "roce": 10.64,
+      "patMargin": 10.13,
+      "debtToEquity": 14.99,
+      "priceToBook": 1.87,
+      "sector": "Auto Components & Equipments",
+      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/eco-fuel-systems-india-limited_106343.html",
+      "drhpUrl": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_25022025211154_Eco_fuel_Systems_India_Limited_DRHP.pdf",
+      "anchorUrl": "",
+      "hasAnchor": false,
+      "leadManagers": "Arihant Capital Markets Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
+    },
+    {
+      "id": "ipo_neptunehol",
+      "companyName": "Neptune Holidays",
+      "symbol": "NEPTUNEHOL",
+      "logoEmoji": "⚡",
+      "category": "SME",
+      "status": "LISTED",
+      "priceBandLow": 68.0,
+      "priceBandHigh": 72.0,
+      "lotSize": 1600,
+      "issueSizeCr": 33.18,
+      "freshIssueCr": 24.03,
+      "ofsCr": 6.5,
+      "openDate": "21-Dec",
+      "closeDate": "23-Dec",
+      "allotmentDate": "24-Dec",
+      "listingDate": "29-Dec",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "29-Dec 9:34",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 1.12,
+      "registrarName": "Bigshare Services Pvt.Ltd.",
+      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
+      "exchange": "BSE SME",
+      "aboutCompany": "Neptune Holidays is entering the Indian capital markets (SME) in the Tour, Travel Related Services sector with an issue size of ₹33.18 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "Jun'26",
+          "revenueCr": 57.88,
+          "patCr": 4.87,
+          "netWorthCr": 33.83
+        },
+        {
+          "year": "FY26",
+          "revenueCr": 121.21,
+          "patCr": 1.01,
+          "netWorthCr": 28.96
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 129.7,
+          "patCr": 6.87,
+          "netWorthCr": 26.98
+        },
+        {
+          "year": "FY24",
+          "revenueCr": 110.36,
+          "patCr": 8.88,
+          "netWorthCr": 20.84
+        }
+      ],
+      "listingPrice": 72.0,
+      "listingGainsPercent": 0.0,
+      "peRatio": 93.51,
+      "eps": 0.77,
+      "marketCapCr": 120.18,
+      "promoterHoldingPre": 98.92,
+      "promoterHoldingPost": 71.55,
+      "faceValue": 10.0,
+      "roe": 15.52,
+      "roce": 9.69,
+      "patMargin": 8.83,
+      "debtToEquity": 1.1,
+      "priceToBook": 2.76,
+      "sector": "Tour, Travel Related Services",
+      "rhpUrl": "https://www.bseindia.com/downloads/ipo/RHP&GIDNeptune_181220261305.zip",
+      "drhpUrl": "https://www.bsesme.com/download/377244/SME_IPO%20InPrinciple/AddedumDRHPmerged_20260821203007.pdf",
+      "anchorUrl": "",
+      "hasAnchor": false,
+      "leadManagers": "Smart Horizon Capital Advisors Pvt.Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
     },
     {
       "id": "ipo_anjalilabt",
@@ -4280,7 +4380,7 @@
       "risks": [],
       "financials": [],
       "listingPrice": 9.98,
-      "listingGainsPercent": -0.4,
+      "listingGainsPercent": -0.2,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -4767,8 +4867,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 10.5,
-      "listingGainsPercent": 63.75,
+      "listingPrice": 10.03,
+      "listingGainsPercent": 67.17,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5415,8 +5515,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 11.0,
-      "listingGainsPercent": 7.0,
+      "listingPrice": 10.44,
+      "listingGainsPercent": 4.4,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5459,8 +5559,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 155.32,
-      "listingGainsPercent": 86.57,
+      "listingPrice": 154.16,
+      "listingGainsPercent": 85.74,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5503,8 +5603,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 2.72,
-      "listingGainsPercent": -36.71,
+      "listingPrice": 2.7,
+      "listingGainsPercent": -36.47,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5547,8 +5647,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 17.2,
-      "listingGainsPercent": -7.44,
+      "listingPrice": 16.81,
+      "listingGainsPercent": -6.61,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5591,8 +5691,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 27.64,
-      "listingGainsPercent": 64.71,
+      "listingPrice": 28.39,
+      "listingGainsPercent": 67.0,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5635,8 +5735,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 14.15,
-      "listingGainsPercent": -5.93,
+      "listingPrice": 14.37,
+      "listingGainsPercent": -4.2,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5679,8 +5779,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 15.04,
-      "listingGainsPercent": -6.06,
+      "listingPrice": 14.04,
+      "listingGainsPercent": -12.25,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5723,8 +5823,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.98,
-      "listingGainsPercent": -0.2,
+      "listingPrice": 10.04,
+      "listingGainsPercent": 0.4,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5767,8 +5867,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.95,
-      "listingGainsPercent": -0.5,
+      "listingPrice": 9.97,
+      "listingGainsPercent": -0.29,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5811,8 +5911,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 45.41,
-      "listingGainsPercent": 160.06,
+      "listingPrice": 46.0,
+      "listingGainsPercent": 155.56,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5855,8 +5955,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 22.83,
-      "listingGainsPercent": 30.39,
+      "listingPrice": 22.82,
+      "listingGainsPercent": 26.78,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
