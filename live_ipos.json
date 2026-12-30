@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798613866923,
-  "lastUpdatedText": "Live • 30 Dec, 12:27 PM IST",
+  "lastUpdatedMillis": 1798632491026,
+  "lastUpdatedText": "Live • 30 Dec, 05:38 PM IST",
   "totalCount": 93,
   "ipos": [
     {
@@ -22,7 +22,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 45.0,
-      "gmpUpdatedTime": "30-Dec 12:02",
+      "gmpUpdatedTime": "30-Dec 16:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -44,7 +44,7 @@
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
-      "subscriptionTotal": 401.71,
+      "subscriptionTotal": 1034.62,
       "registrarName": "Integrated Registry Management Services Pvt.Ltd.",
       "registrarUrl": "https://www.integratedregistry.in/RegistrarsToSTA.aspx?OD=1",
       "exchange": "NSE Emerge",
@@ -101,102 +101,6 @@
       "currencySymbol": "₹"
     },
     {
-      "id": "ipo_shriramfoo",
-      "companyName": "Shriram Food Industry",
-      "symbol": "SHRIRAMFOO",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "ONGOING",
-      "priceBandLow": 52.0,
-      "priceBandHigh": 57.0,
-      "lotSize": 260,
-      "issueSizeCr": 150.43,
-      "freshIssueCr": 120.79,
-      "ofsCr": 29.64,
-      "openDate": "28-Dec",
-      "closeDate": "30-Dec",
-      "allotmentDate": "31-Dec",
-      "listingDate": "4-Jan",
-      "gmpValue": 3.0,
-      "gmpUpdatedTime": "30-Dec 12:02",
-      "gmpTrend": "BULLISH",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 4.0,
-          "estPercent": 7.02
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 3.0,
-          "estPercent": 5.26
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 3.0,
-          "estPercent": 5.26
-        }
-      ],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 7.61,
-      "registrarName": "MUFG Intime India Pvt.Ltd.",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Shriram Food Industry is entering the Indian capital markets (MAINBOARD) in the Other Food Products sector with an issue size of ₹150.43 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "Jun'26",
-          "revenueCr": 508.22,
-          "patCr": 13.76,
-          "netWorthCr": 191.36
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 1375.62,
-          "patCr": 32.35,
-          "netWorthCr": 177.45
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 1370.71,
-          "patCr": 42.76,
-          "netWorthCr": 145.69
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 674.07,
-          "patCr": 14.48,
-          "netWorthCr": 102.96
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 14.81,
-      "eps": 3.85,
-      "marketCapCr": 599.64,
-      "promoterHoldingPre": 100.0,
-      "promoterHoldingPost": 74.9,
-      "faceValue": 10.0,
-      "roe": 20.02,
-      "roce": 15.11,
-      "patMargin": 2.4,
-      "debtToEquity": 0.92,
-      "priceToBook": 2.7,
-      "sector": "Other Food Products",
-      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html",
-      "drhpUrl": "https://nsearchives.nseindia.com/corporate/Registration_11092025222348_SFIL_DRHP_11092025.pdf",
-      "anchorUrl": "",
-      "hasAnchor": false,
-      "leadManagers": "Choice Capital Advisors Pvt.Ltd.",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
       "id": "ipo_translinet",
       "companyName": "Transline Technologies",
       "symbol": "TRANSLINET",
@@ -213,8 +117,8 @@
       "closeDate": "30-Dec",
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
-      "gmpValue": 2.76,
-      "gmpUpdatedTime": "30-Dec 12:02",
+      "gmpValue": 1.75,
+      "gmpUpdatedTime": "30-Dec 16:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -229,14 +133,14 @@
         },
         {
           "date": "30 Dec",
-          "gmp": 2.76,
-          "estPercent": 1.04
+          "gmp": 1.75,
+          "estPercent": 0.66
         }
       ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
-      "subscriptionTotal": 5.24,
+      "subscriptionTotal": 12.05,
       "registrarName": "Bigshare Services Pvt.Ltd.",
       "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
       "exchange": "BSE, NSE",
@@ -303,8 +207,8 @@
       "closeDate": "30-Dec",
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
-      "gmpValue": 1.51,
-      "gmpUpdatedTime": "30-Dec 12:02",
+      "gmpValue": 0.7,
+      "gmpUpdatedTime": "30-Dec 16:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -319,14 +223,14 @@
         },
         {
           "date": "30 Dec",
-          "gmp": 1.51,
-          "estPercent": 1.42
+          "gmp": 0.7,
+          "estPercent": 0.66
         }
       ],
       "subscriptionQib": 0.0,
       "subscriptionNii": 0.0,
       "subscriptionRetail": 0.0,
-      "subscriptionTotal": 2.36,
+      "subscriptionTotal": 6.0,
       "registrarName": "MUFG Intime India Pvt.Ltd.",
       "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
       "exchange": "BSE, NSE",
@@ -378,6 +282,102 @@
       "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/oswalanchor12d04c38-2fd7-4d35-9550-ccb1d4f17b43.pdf",
       "hasAnchor": true,
       "leadManagers": "Pantomath Capital Advisors Pvt.Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
+    },
+    {
+      "id": "ipo_shriramfoo",
+      "companyName": "Shriram Food Industry",
+      "symbol": "SHRIRAMFOO",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "ONGOING",
+      "priceBandLow": 52.0,
+      "priceBandHigh": 57.0,
+      "lotSize": 260,
+      "issueSizeCr": 150.43,
+      "freshIssueCr": 120.79,
+      "ofsCr": 29.64,
+      "openDate": "28-Dec",
+      "closeDate": "30-Dec",
+      "allotmentDate": "31-Dec",
+      "listingDate": "4-Jan",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "30-Dec 16:37",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 4.0,
+          "estPercent": 7.02
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 3.0,
+          "estPercent": 5.26
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 0.0,
+          "estPercent": 0.0
+        }
+      ],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 12.38,
+      "registrarName": "MUFG Intime India Pvt.Ltd.",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Shriram Food Industry is entering the Indian capital markets (MAINBOARD) in the Other Food Products sector with an issue size of ₹150.43 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "Jun'26",
+          "revenueCr": 508.22,
+          "patCr": 13.76,
+          "netWorthCr": 191.36
+        },
+        {
+          "year": "FY26",
+          "revenueCr": 1375.62,
+          "patCr": 32.35,
+          "netWorthCr": 177.45
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 1370.71,
+          "patCr": 42.76,
+          "netWorthCr": 145.69
+        },
+        {
+          "year": "FY24",
+          "revenueCr": 674.07,
+          "patCr": 14.48,
+          "netWorthCr": 102.96
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 14.81,
+      "eps": 3.85,
+      "marketCapCr": 599.64,
+      "promoterHoldingPre": 100.0,
+      "promoterHoldingPost": 74.9,
+      "faceValue": 10.0,
+      "roe": 20.02,
+      "roce": 15.11,
+      "patMargin": 2.4,
+      "debtToEquity": 0.92,
+      "priceToBook": 2.7,
+      "sector": "Other Food Products",
+      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html",
+      "drhpUrl": "https://nsearchives.nseindia.com/corporate/Registration_11092025222348_SFIL_DRHP_11092025.pdf",
+      "anchorUrl": "",
+      "hasAnchor": false,
+      "leadManagers": "Choice Capital Advisors Pvt.Ltd.",
       "useOfProceeds": [],
       "country": "IN",
       "currencySymbol": "₹"
@@ -1236,80 +1236,6 @@
       "anchorUrl": "",
       "hasAnchor": false,
       "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
-      "id": "ipo_ndrinvittr",
-      "companyName": "NDR InvIT Trust InvIT",
-      "symbol": "NDRINVITTR",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 144.0,
-      "priceBandHigh": 145.0,
-      "lotSize": 103,
-      "issueSizeCr": 750.0,
-      "freshIssueCr": 450.0,
-      "ofsCr": 300.0,
-      "openDate": "18-Dec",
-      "closeDate": "22-Dec",
-      "allotmentDate": "28-Dec",
-      "listingDate": "31-Dec",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "30-Dec 11:57",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.01,
-      "registrarName": "MUFG Intime India Pvt.Ltd.",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "NDR InvIT Trust InvIT is entering the Indian capital markets (MAINBOARD) in the Diversified Commercial Services sector with an issue size of ₹750.00 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "Jun'26",
-          "revenueCr": 132.1,
-          "patCr": 36.01,
-          "netWorthCr": 0.0
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 436.09,
-          "patCr": 113.44,
-          "netWorthCr": 0.0
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 338.35,
-          "patCr": 136.73,
-          "netWorthCr": 0.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": null,
-      "eps": 2.48,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "faceValue": null,
-      "roe": null,
-      "roce": null,
-      "patMargin": null,
-      "debtToEquity": null,
-      "priceToBook": null,
-      "sector": "Diversified Commercial Services",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_NDRINVIT.zip",
-      "drhpUrl": "https://www.sebi.gov.in/filings/invit-public-issues/aug-2026/ndr-invit-trust-private-to-public-_103486.html",
-      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/ndrinvit-anchor-list.pdf",
-      "hasAnchor": true,
-      "leadManagers": "ICICI Securities Ltd., Axis Capital Ltd., Ambit Pvt.Ltd.",
       "useOfProceeds": [],
       "country": "IN",
       "currencySymbol": "₹"
@@ -3003,6 +2929,80 @@
       "anchorUrl": "",
       "hasAnchor": false,
       "leadManagers": "Smart Horizon Capital Advisors Pvt.Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
+    },
+    {
+      "id": "ipo_ndrinvittr",
+      "companyName": "NDR InvIT Trust InvIT",
+      "symbol": "NDRINVITTR",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "LISTED",
+      "priceBandLow": 144.0,
+      "priceBandHigh": 145.0,
+      "lotSize": 103,
+      "issueSizeCr": 750.0,
+      "freshIssueCr": 450.0,
+      "ofsCr": 300.0,
+      "openDate": "18-Dec",
+      "closeDate": "22-Dec",
+      "allotmentDate": "28-Dec",
+      "listingDate": "30-Dec",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "30-Dec 16:33",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.01,
+      "registrarName": "MUFG Intime India Pvt.Ltd.",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "NDR InvIT Trust InvIT is entering the Indian capital markets (MAINBOARD) in the Diversified Commercial Services sector with an issue size of ₹750.00 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "Jun'26",
+          "revenueCr": 132.1,
+          "patCr": 36.01,
+          "netWorthCr": 0.0
+        },
+        {
+          "year": "FY26",
+          "revenueCr": 436.09,
+          "patCr": 113.44,
+          "netWorthCr": 0.0
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 338.35,
+          "patCr": 136.73,
+          "netWorthCr": 0.0
+        }
+      ],
+      "listingPrice": 145.0,
+      "listingGainsPercent": 0.0,
+      "peRatio": null,
+      "eps": 2.48,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "faceValue": null,
+      "roe": null,
+      "roce": null,
+      "patMargin": null,
+      "debtToEquity": null,
+      "priceToBook": null,
+      "sector": "Diversified Commercial Services",
+      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_NDRINVIT.zip",
+      "drhpUrl": "https://www.sebi.gov.in/filings/invit-public-issues/aug-2026/ndr-invit-trust-private-to-public-_103486.html",
+      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/ndrinvit-anchor-list.pdf",
+      "hasAnchor": true,
+      "leadManagers": "ICICI Securities Ltd., Axis Capital Ltd., Ambit Pvt.Ltd.",
       "useOfProceeds": [],
       "country": "IN",
       "currencySymbol": "₹"
