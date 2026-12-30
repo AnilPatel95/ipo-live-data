@@ -1,519 +1,9 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798632491026,
-  "lastUpdatedText": "Live • 30 Dec, 05:38 PM IST",
+  "lastUpdatedMillis": 1798673746316,
+  "lastUpdatedText": "Live • 31 Dec, 05:05 AM IST",
   "totalCount": 93,
   "ipos": [
-    {
-      "id": "ipo_conceptiat",
-      "companyName": "Conceptia Technologies",
-      "symbol": "CONCEPTIAT",
-      "logoEmoji": "⚡",
-      "category": "SME",
-      "status": "ONGOING",
-      "priceBandLow": 77.0,
-      "priceBandHigh": 81.0,
-      "lotSize": 1600,
-      "issueSizeCr": 21.07,
-      "freshIssueCr": 20.01,
-      "ofsCr": 0.0,
-      "openDate": "28-Dec",
-      "closeDate": "30-Dec",
-      "allotmentDate": "31-Dec",
-      "listingDate": "4-Jan",
-      "gmpValue": 45.0,
-      "gmpUpdatedTime": "30-Dec 16:37",
-      "gmpTrend": "BULLISH",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 45.0,
-          "estPercent": 55.56
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 45.0,
-          "estPercent": 55.56
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 45.0,
-          "estPercent": 55.56
-        }
-      ],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 1034.62,
-      "registrarName": "Integrated Registry Management Services Pvt.Ltd.",
-      "registrarUrl": "https://www.integratedregistry.in/RegistrarsToSTA.aspx?OD=1",
-      "exchange": "NSE Emerge",
-      "aboutCompany": "Conceptia Technologies is entering the Indian capital markets (SME) in the Aerospace & Defense sector with an issue size of ₹21.07 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "Jun'26",
-          "revenueCr": 16.31,
-          "patCr": 1.09,
-          "netWorthCr": 22.39
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 92.34,
-          "patCr": 6.03,
-          "netWorthCr": 21.24
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 63.44,
-          "patCr": 1.79,
-          "netWorthCr": 15.41
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 68.8,
-          "patCr": 3.13,
-          "netWorthCr": 13.6
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 9.45,
-      "eps": 8.57,
-      "marketCapCr": 78.1,
-      "promoterHoldingPre": 54.5,
-      "promoterHoldingPost": 39.79,
-      "faceValue": 10.0,
-      "roe": 32.9,
-      "roce": 35.85,
-      "patMargin": 6.57,
-      "debtToEquity": 0.2,
-      "priceToBook": 2.68,
-      "sector": "Aerospace & Defense",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip",
-      "drhpUrl": "https://nsearchives.nseindia.com/emerge/corporates/content/AD_IPO_7799_30092026011058.zip",
-      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/company-anchor-letter.pdf",
-      "hasAnchor": true,
-      "leadManagers": "GYR Capital Advisors Pvt.Ltd.",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
-      "id": "ipo_translinet",
-      "companyName": "Transline Technologies",
-      "symbol": "TRANSLINET",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "ONGOING",
-      "priceBandLow": 252.0,
-      "priceBandHigh": 265.0,
-      "lotSize": 56,
-      "issueSizeCr": 429.07,
-      "freshIssueCr": 0.0,
-      "ofsCr": 429.07,
-      "openDate": "28-Dec",
-      "closeDate": "30-Dec",
-      "allotmentDate": "31-Dec",
-      "listingDate": "4-Jan",
-      "gmpValue": 1.75,
-      "gmpUpdatedTime": "30-Dec 16:37",
-      "gmpTrend": "BULLISH",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 5.99,
-          "estPercent": 2.26
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 5.99,
-          "estPercent": 2.26
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 1.75,
-          "estPercent": 0.66
-        }
-      ],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 12.05,
-      "registrarName": "Bigshare Services Pvt.Ltd.",
-      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Transline Technologies is entering the Indian capital markets (MAINBOARD) in the Software Products sector with an issue size of ₹429.07 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "FY26",
-          "revenueCr": 489.8,
-          "patCr": 70.28,
-          "netWorthCr": 249.09
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 371.91,
-          "patCr": 48.33,
-          "netWorthCr": 178.56
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 226.34,
-          "patCr": 35.47,
-          "netWorthCr": 83.7
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 33.8,
-      "eps": 7.84,
-      "marketCapCr": 2376.39,
-      "promoterHoldingPre": 70.81,
-      "promoterHoldingPost": 52.81,
-      "faceValue": 2.0,
-      "roe": 32.87,
-      "roce": 46.99,
-      "patMargin": 14.35,
-      "debtToEquity": 0.44,
-      "priceToBook": 9.54,
-      "sector": "Software Products",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
-      "drhpUrl": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html",
-      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/translineanchor_notice215d7a55-4b11-40ee-8674-b562e457ff1a.pdf",
-      "hasAnchor": true,
-      "leadManagers": "Motilal Oswal Investment Advisors Ltd.",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
-      "id": "ipo_oswalcable",
-      "companyName": "Oswal Cables",
-      "symbol": "OSWALCABLE",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "ONGOING",
-      "priceBandLow": 100.0,
-      "priceBandHigh": 106.0,
-      "lotSize": 141,
-      "issueSizeCr": 435.0,
-      "freshIssueCr": 300.0,
-      "ofsCr": 135.0,
-      "openDate": "28-Dec",
-      "closeDate": "30-Dec",
-      "allotmentDate": "31-Dec",
-      "listingDate": "4-Jan",
-      "gmpValue": 0.7,
-      "gmpUpdatedTime": "30-Dec 16:37",
-      "gmpTrend": "BULLISH",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 3.0,
-          "estPercent": 2.83
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 2.0,
-          "estPercent": 1.89
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 0.7,
-          "estPercent": 0.66
-        }
-      ],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 6.0,
-      "registrarName": "MUFG Intime India Pvt.Ltd.",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Oswal Cables is entering the Indian capital markets (MAINBOARD) in the Cables - Electricals sector with an issue size of ₹435.00 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "Sep'26",
-          "revenueCr": 657.11,
-          "patCr": 44.23,
-          "netWorthCr": 181.77
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 626.47,
-          "patCr": 28.93,
-          "netWorthCr": 137.45
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 638.9,
-          "patCr": 29.77,
-          "netWorthCr": 108.58
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 504.46,
-          "patCr": 26.74,
-          "netWorthCr": 78.95
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 69.28,
-      "eps": 1.53,
-      "marketCapCr": 2303.4,
-      "promoterHoldingPre": 93.01,
-      "promoterHoldingPost": 75.04,
-      "faceValue": 5.0,
-      "roe": 21.05,
-      "roce": 15.27,
-      "patMargin": 4.62,
-      "debtToEquity": 1.7,
-      "priceToBook": 14.58,
-      "sector": "Cables - Electricals",
-      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html",
-      "drhpUrl": "https://www.bseindia.com/corporates/download/301711/IPO%20Prior/DRHPREVISED_20250930234426.pdf",
-      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/oswalanchor12d04c38-2fd7-4d35-9550-ccb1d4f17b43.pdf",
-      "hasAnchor": true,
-      "leadManagers": "Pantomath Capital Advisors Pvt.Ltd.",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
-      "id": "ipo_shriramfoo",
-      "companyName": "Shriram Food Industry",
-      "symbol": "SHRIRAMFOO",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "ONGOING",
-      "priceBandLow": 52.0,
-      "priceBandHigh": 57.0,
-      "lotSize": 260,
-      "issueSizeCr": 150.43,
-      "freshIssueCr": 120.79,
-      "ofsCr": 29.64,
-      "openDate": "28-Dec",
-      "closeDate": "30-Dec",
-      "allotmentDate": "31-Dec",
-      "listingDate": "4-Jan",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "30-Dec 16:37",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 4.0,
-          "estPercent": 7.02
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 3.0,
-          "estPercent": 5.26
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 0.0,
-          "estPercent": 0.0
-        }
-      ],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 12.38,
-      "registrarName": "MUFG Intime India Pvt.Ltd.",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Shriram Food Industry is entering the Indian capital markets (MAINBOARD) in the Other Food Products sector with an issue size of ₹150.43 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "Jun'26",
-          "revenueCr": 508.22,
-          "patCr": 13.76,
-          "netWorthCr": 191.36
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 1375.62,
-          "patCr": 32.35,
-          "netWorthCr": 177.45
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 1370.71,
-          "patCr": 42.76,
-          "netWorthCr": 145.69
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 674.07,
-          "patCr": 14.48,
-          "netWorthCr": 102.96
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 14.81,
-      "eps": 3.85,
-      "marketCapCr": 599.64,
-      "promoterHoldingPre": 100.0,
-      "promoterHoldingPost": 74.9,
-      "faceValue": 10.0,
-      "roe": 20.02,
-      "roce": 15.11,
-      "patMargin": 2.4,
-      "debtToEquity": 0.92,
-      "priceToBook": 2.7,
-      "sector": "Other Food Products",
-      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html",
-      "drhpUrl": "https://nsearchives.nseindia.com/corporate/Registration_11092025222348_SFIL_DRHP_11092025.pdf",
-      "anchorUrl": "",
-      "hasAnchor": false,
-      "leadManagers": "Choice Capital Advisors Pvt.Ltd.",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
-      "id": "us_eac",
-      "companyName": "Energia Acquisition Corporation",
-      "symbol": "EAC",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 10.0,
-      "priceBandHigh": 10.0,
-      "lotSize": 1,
-      "issueSizeCr": 100.0,
-      "freshIssueCr": 100.0,
-      "ofsCr": 0.0,
-      "openDate": "14-Dec",
-      "closeDate": "-",
-      "allotmentDate": "-",
-      "listingDate": "-",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Energia Acquisition Corporation (EAC) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $100.0M (10.00M shares).",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_rnab",
-      "companyName": "Rainier Acquisition Corporation II",
-      "symbol": "RNAB",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 10.0,
-      "priceBandHigh": 10.0,
-      "lotSize": 1,
-      "issueSizeCr": 75.0,
-      "freshIssueCr": 75.0,
-      "ofsCr": 0.0,
-      "openDate": "16-Dec",
-      "closeDate": "-",
-      "allotmentDate": "-",
-      "listingDate": "-",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Rainier Acquisition Corporation II (RNAB) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $75.0M (7.50M shares).",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_cndr",
-      "companyName": "ConsumerDirect, Inc.",
-      "symbol": "CNDR",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 0.0,
-      "priceBandHigh": 0.0,
-      "lotSize": 1,
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "openDate": "17-Dec",
-      "closeDate": "-",
-      "allotmentDate": "-",
-      "listingDate": "-",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "ConsumerDirect, Inc. (CNDR) is a US market IPO on NASDAQ / NYSE (79.92M shares).",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
     {
       "id": "us_ddr",
       "companyName": "Artios Pharma Holdings plc",
@@ -911,6 +401,138 @@
       "currencySymbol": "$"
     },
     {
+      "id": "us_admi",
+      "companyName": "A.D.A.M. Innovations Corporation",
+      "symbol": "ADMI",
+      "logoEmoji": "🇺🇸",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 0.0,
+      "priceBandHigh": 0.0,
+      "lotSize": 1,
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "openDate": "29-Dec",
+      "closeDate": "-",
+      "allotmentDate": "-",
+      "listingDate": "-",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "A.D.A.M. Innovations Corporation (ADMI) is a US market IPO on NASDAQ / NYSE.",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
+    },
+    {
+      "id": "us_sotr",
+      "companyName": "Soteria Battery Innovation Group Inc.",
+      "symbol": "SOTR",
+      "logoEmoji": "🇺🇸",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 4.0,
+      "priceBandHigh": 6.0,
+      "lotSize": 1,
+      "issueSizeCr": 21.0,
+      "freshIssueCr": 21.0,
+      "ofsCr": 0.0,
+      "openDate": "29-Dec",
+      "closeDate": "-",
+      "allotmentDate": "-",
+      "listingDate": "-",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "Soteria Battery Innovation Group Inc. (SOTR) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $21.0M (3.50M shares).",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
+    },
+    {
+      "id": "us_srsp",
+      "companyName": "Siris Performance Acquisition Corp.",
+      "symbol": "SRSP",
+      "logoEmoji": "🇺🇸",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 10.0,
+      "priceBandHigh": 10.0,
+      "lotSize": 1,
+      "issueSizeCr": 150.0,
+      "freshIssueCr": 150.0,
+      "ofsCr": 0.0,
+      "openDate": "29-Dec",
+      "closeDate": "-",
+      "allotmentDate": "-",
+      "listingDate": "-",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "Siris Performance Acquisition Corp. (SRSP) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $150.0M (15.00M shares).",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
+    },
+    {
       "id": "ipo_uepresstoo",
       "companyName": "UE Press Tools",
       "symbol": "UEPRESSTOO",
@@ -1241,6 +863,404 @@
       "currencySymbol": "₹"
     },
     {
+      "id": "ipo_conceptiat",
+      "companyName": "Conceptia Technologies",
+      "symbol": "CONCEPTIAT",
+      "logoEmoji": "⚡",
+      "category": "SME",
+      "status": "CLOSED",
+      "priceBandLow": 77.0,
+      "priceBandHigh": 81.0,
+      "lotSize": 1600,
+      "issueSizeCr": 21.07,
+      "freshIssueCr": 20.01,
+      "ofsCr": 0.0,
+      "openDate": "28-Dec",
+      "closeDate": "30-Dec",
+      "allotmentDate": "31-Dec",
+      "listingDate": "4-Jan",
+      "gmpValue": 52.0,
+      "gmpUpdatedTime": "30-Dec 23:37",
+      "gmpTrend": "BULLISH",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 45.0,
+          "estPercent": 55.56
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 45.0,
+          "estPercent": 55.56
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 45.0,
+          "estPercent": 55.56
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 52.0,
+          "estPercent": 64.2
+        }
+      ],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 1037.57,
+      "registrarName": "Integrated Registry Management Services Pvt.Ltd.",
+      "registrarUrl": "https://www.integratedregistry.in/RegistrarsToSTA.aspx?OD=1",
+      "exchange": "NSE Emerge",
+      "aboutCompany": "Conceptia Technologies is entering the Indian capital markets (SME) in the Aerospace & Defense sector with an issue size of ₹21.07 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "Jun'26",
+          "revenueCr": 16.31,
+          "patCr": 1.09,
+          "netWorthCr": 22.39
+        },
+        {
+          "year": "FY26",
+          "revenueCr": 92.34,
+          "patCr": 6.03,
+          "netWorthCr": 21.24
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 63.44,
+          "patCr": 1.79,
+          "netWorthCr": 15.41
+        },
+        {
+          "year": "FY24",
+          "revenueCr": 68.8,
+          "patCr": 3.13,
+          "netWorthCr": 13.6
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 9.45,
+      "eps": 8.57,
+      "marketCapCr": 78.1,
+      "promoterHoldingPre": 54.5,
+      "promoterHoldingPost": 39.79,
+      "faceValue": 10.0,
+      "roe": 32.9,
+      "roce": 35.85,
+      "patMargin": 6.57,
+      "debtToEquity": 0.2,
+      "priceToBook": 2.68,
+      "sector": "Aerospace & Defense",
+      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip",
+      "drhpUrl": "https://nsearchives.nseindia.com/emerge/corporates/content/AD_IPO_7799_30092026011058.zip",
+      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/company-anchor-letter.pdf",
+      "hasAnchor": true,
+      "leadManagers": "GYR Capital Advisors Pvt.Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
+    },
+    {
+      "id": "ipo_translinet",
+      "companyName": "Transline Technologies",
+      "symbol": "TRANSLINET",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "CLOSED",
+      "priceBandLow": 252.0,
+      "priceBandHigh": 265.0,
+      "lotSize": 56,
+      "issueSizeCr": 429.07,
+      "freshIssueCr": 0.0,
+      "ofsCr": 429.07,
+      "openDate": "28-Dec",
+      "closeDate": "30-Dec",
+      "allotmentDate": "31-Dec",
+      "listingDate": "4-Jan",
+      "gmpValue": 1.75,
+      "gmpUpdatedTime": "30-Dec 23:37",
+      "gmpTrend": "BULLISH",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 5.99,
+          "estPercent": 2.26
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 5.99,
+          "estPercent": 2.26
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 1.75,
+          "estPercent": 0.66
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 1.75,
+          "estPercent": 0.66
+        }
+      ],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 12.2,
+      "registrarName": "Bigshare Services Pvt.Ltd.",
+      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Transline Technologies is entering the Indian capital markets (MAINBOARD) in the Software Products sector with an issue size of ₹429.07 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "FY26",
+          "revenueCr": 489.8,
+          "patCr": 70.28,
+          "netWorthCr": 249.09
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 371.91,
+          "patCr": 48.33,
+          "netWorthCr": 178.56
+        },
+        {
+          "year": "FY24",
+          "revenueCr": 226.34,
+          "patCr": 35.47,
+          "netWorthCr": 83.7
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 33.8,
+      "eps": 7.84,
+      "marketCapCr": 2376.39,
+      "promoterHoldingPre": 70.81,
+      "promoterHoldingPost": 52.81,
+      "faceValue": 2.0,
+      "roe": 32.87,
+      "roce": 46.99,
+      "patMargin": 14.35,
+      "debtToEquity": 0.44,
+      "priceToBook": 9.54,
+      "sector": "Software Products",
+      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
+      "drhpUrl": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html",
+      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/translineanchor_notice215d7a55-4b11-40ee-8674-b562e457ff1a.pdf",
+      "hasAnchor": true,
+      "leadManagers": "Motilal Oswal Investment Advisors Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
+    },
+    {
+      "id": "ipo_oswalcable",
+      "companyName": "Oswal Cables",
+      "symbol": "OSWALCABLE",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "CLOSED",
+      "priceBandLow": 100.0,
+      "priceBandHigh": 106.0,
+      "lotSize": 141,
+      "issueSizeCr": 435.0,
+      "freshIssueCr": 300.0,
+      "ofsCr": 135.0,
+      "openDate": "28-Dec",
+      "closeDate": "30-Dec",
+      "allotmentDate": "31-Dec",
+      "listingDate": "4-Jan",
+      "gmpValue": 1.0,
+      "gmpUpdatedTime": "30-Dec 23:37",
+      "gmpTrend": "BULLISH",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 3.0,
+          "estPercent": 2.83
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 2.0,
+          "estPercent": 1.89
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 0.7,
+          "estPercent": 0.66
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 1.0,
+          "estPercent": 0.94
+        }
+      ],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 6.09,
+      "registrarName": "MUFG Intime India Pvt.Ltd.",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Oswal Cables is entering the Indian capital markets (MAINBOARD) in the Cables - Electricals sector with an issue size of ₹435.00 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "Sep'26",
+          "revenueCr": 657.11,
+          "patCr": 44.23,
+          "netWorthCr": 181.77
+        },
+        {
+          "year": "FY26",
+          "revenueCr": 626.47,
+          "patCr": 28.93,
+          "netWorthCr": 137.45
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 638.9,
+          "patCr": 29.77,
+          "netWorthCr": 108.58
+        },
+        {
+          "year": "FY24",
+          "revenueCr": 504.46,
+          "patCr": 26.74,
+          "netWorthCr": 78.95
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 69.28,
+      "eps": 1.53,
+      "marketCapCr": 2303.4,
+      "promoterHoldingPre": 93.01,
+      "promoterHoldingPost": 75.04,
+      "faceValue": 5.0,
+      "roe": 21.05,
+      "roce": 15.27,
+      "patMargin": 4.62,
+      "debtToEquity": 1.7,
+      "priceToBook": 14.58,
+      "sector": "Cables - Electricals",
+      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html",
+      "drhpUrl": "https://www.bseindia.com/corporates/download/301711/IPO%20Prior/DRHPREVISED_20250930234426.pdf",
+      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/oswalanchor12d04c38-2fd7-4d35-9550-ccb1d4f17b43.pdf",
+      "hasAnchor": true,
+      "leadManagers": "Pantomath Capital Advisors Pvt.Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
+    },
+    {
+      "id": "ipo_shriramfoo",
+      "companyName": "Shriram Food Industry",
+      "symbol": "SHRIRAMFOO",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "CLOSED",
+      "priceBandLow": 52.0,
+      "priceBandHigh": 57.0,
+      "lotSize": 260,
+      "issueSizeCr": 150.43,
+      "freshIssueCr": 120.79,
+      "ofsCr": 29.64,
+      "openDate": "28-Dec",
+      "closeDate": "30-Dec",
+      "allotmentDate": "31-Dec",
+      "listingDate": "4-Jan",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "30-Dec 23:37",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 4.0,
+          "estPercent": 7.02
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 3.0,
+          "estPercent": 5.26
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 0.0,
+          "estPercent": 0.0
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 0.0,
+          "estPercent": 0.0
+        }
+      ],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 12.53,
+      "registrarName": "MUFG Intime India Pvt.Ltd.",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Shriram Food Industry is entering the Indian capital markets (MAINBOARD) in the Other Food Products sector with an issue size of ₹150.43 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "Jun'26",
+          "revenueCr": 508.22,
+          "patCr": 13.76,
+          "netWorthCr": 191.36
+        },
+        {
+          "year": "FY26",
+          "revenueCr": 1375.62,
+          "patCr": 32.35,
+          "netWorthCr": 177.45
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 1370.71,
+          "patCr": 42.76,
+          "netWorthCr": 145.69
+        },
+        {
+          "year": "FY24",
+          "revenueCr": 674.07,
+          "patCr": 14.48,
+          "netWorthCr": 102.96
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 14.81,
+      "eps": 3.85,
+      "marketCapCr": 599.64,
+      "promoterHoldingPre": 100.0,
+      "promoterHoldingPost": 74.9,
+      "faceValue": 10.0,
+      "roe": 20.02,
+      "roce": 15.11,
+      "patMargin": 2.4,
+      "debtToEquity": 0.92,
+      "priceToBook": 2.7,
+      "sector": "Other Food Products",
+      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/shriram-food-industry-limited-red-herring-prospectus_106436.html",
+      "drhpUrl": "https://nsearchives.nseindia.com/corporate/Registration_11092025222348_SFIL_DRHP_11092025.pdf",
+      "anchorUrl": "",
+      "hasAnchor": false,
+      "leadManagers": "Choice Capital Advisors Pvt.Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
+    },
+    {
       "id": "us_ffm",
       "companyName": "Fairmount Biotech Opportunities (Stock-Only SPAC)",
       "symbol": "FFM",
@@ -1361,6 +1381,11 @@
         },
         {
           "date": "30 Dec",
+          "gmp": 1.0,
+          "estPercent": 1.23
+        },
+        {
+          "date": "31 Dec",
           "gmp": 1.0,
           "estPercent": 1.23
         }
@@ -1504,6 +1529,11 @@
           "date": "30 Dec",
           "gmp": 5.0,
           "estPercent": 6.76
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 5.0,
+          "estPercent": 6.76
         }
       ]
     },
@@ -1591,6 +1621,11 @@
         },
         {
           "date": "30 Dec",
+          "gmp": 30.0,
+          "estPercent": 10.38
+        },
+        {
+          "date": "31 Dec",
           "gmp": 30.0,
           "estPercent": 10.38
         }
@@ -1681,6 +1716,11 @@
           "date": "30 Dec",
           "gmp": 3.0,
           "estPercent": 10.0
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 3.0,
+          "estPercent": 10.0
         }
       ]
     },
@@ -1768,6 +1808,11 @@
         },
         {
           "date": "30 Dec",
+          "gmp": 8.0,
+          "estPercent": 9.76
+        },
+        {
+          "date": "31 Dec",
           "gmp": 8.0,
           "estPercent": 9.76
         }
@@ -1861,6 +1906,11 @@
           "date": "30 Dec",
           "gmp": 45.0,
           "estPercent": 9.72
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 45.0,
+          "estPercent": 9.72
         }
       ]
     },
@@ -1949,6 +1999,11 @@
         },
         {
           "date": "30 Dec",
+          "gmp": 38.0,
+          "estPercent": 25.33
+        },
+        {
+          "date": "31 Dec",
           "gmp": 38.0,
           "estPercent": 25.33
         }
@@ -2041,6 +2096,11 @@
           "date": "30 Dec",
           "gmp": 21.0,
           "estPercent": 6.36
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 21.0,
+          "estPercent": 6.36
         }
       ]
     },
@@ -2129,6 +2189,11 @@
         },
         {
           "date": "30 Dec",
+          "gmp": 121.0,
+          "estPercent": 7.27
+        },
+        {
+          "date": "31 Dec",
           "gmp": 121.0,
           "estPercent": 7.27
         }
@@ -2293,6 +2358,11 @@
           "date": "30 Dec",
           "gmp": 15.0,
           "estPercent": 4.26
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 15.0,
+          "estPercent": 4.26
         }
       ]
     },
@@ -2380,6 +2450,11 @@
         },
         {
           "date": "30 Dec",
+          "gmp": 250.0,
+          "estPercent": 22.34
+        },
+        {
+          "date": "31 Dec",
           "gmp": 250.0,
           "estPercent": 22.34
         }
@@ -2472,6 +2547,11 @@
           "date": "30 Dec",
           "gmp": 35.0,
           "estPercent": 17.24
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 35.0,
+          "estPercent": 17.24
         }
       ]
     },
@@ -2560,6 +2640,11 @@
         },
         {
           "date": "30 Dec",
+          "gmp": 11.0,
+          "estPercent": 1.59
+        },
+        {
+          "date": "31 Dec",
           "gmp": 11.0,
           "estPercent": 1.59
         }
@@ -2951,7 +3036,7 @@
       "allotmentDate": "28-Dec",
       "listingDate": "30-Dec",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "30-Dec 16:33",
+      "gmpUpdatedTime": "30-Dec 23:28",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [],
       "subscriptionQib": 0.0,
@@ -4479,8 +4564,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.97,
-      "listingGainsPercent": -0.3,
+      "listingPrice": 9.96,
+      "listingGainsPercent": -0.4,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -4924,7 +5009,7 @@
       "risks": [],
       "financials": [],
       "listingPrice": 10.02,
-      "listingGainsPercent": 0.2,
+      "listingGainsPercent": 0.3,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -4967,8 +5052,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.94,
-      "listingGainsPercent": 65.67,
+      "listingPrice": 9.48,
+      "listingGainsPercent": 54.67,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5571,8 +5656,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.95,
-      "listingGainsPercent": -0.55,
+      "listingPrice": 9.96,
+      "listingGainsPercent": -0.4,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5615,8 +5700,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 10.44,
-      "listingGainsPercent": 4.4,
+      "listingPrice": 10.5,
+      "listingGainsPercent": 5.0,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5659,8 +5744,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 150.34,
-      "listingGainsPercent": 81.13,
+      "listingPrice": 153.37,
+      "listingGainsPercent": 85.06,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5703,7 +5788,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 3.12,
+      "listingPrice": 3.24,
       "listingGainsPercent": -26.59,
       "peRatio": null,
       "eps": null,
@@ -5747,8 +5832,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 17.74,
-      "listingGainsPercent": -1.44,
+      "listingPrice": 17.33,
+      "listingGainsPercent": -1.78,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5791,8 +5876,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 28.58,
-      "listingGainsPercent": 68.12,
+      "listingPrice": 25.97,
+      "listingGainsPercent": 52.77,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5835,8 +5920,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 14.01,
-      "listingGainsPercent": -6.63,
+      "listingPrice": 12.26,
+      "listingGainsPercent": -19.5,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5879,8 +5964,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 15.17,
-      "listingGainsPercent": -5.19,
+      "listingPrice": 15.0,
+      "listingGainsPercent": -8.06,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5967,8 +6052,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.93,
-      "listingGainsPercent": -0.7,
+      "listingPrice": 9.96,
+      "listingGainsPercent": -0.6,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -6011,8 +6096,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 46.0,
-      "listingGainsPercent": 155.56,
+      "listingPrice": 44.91,
+      "listingGainsPercent": 150.28,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -6055,8 +6140,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 20.69,
-      "listingGainsPercent": 14.94,
+      "listingPrice": 22.73,
+      "listingGainsPercent": 26.28,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
