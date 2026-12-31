@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798720656836,
-  "lastUpdatedText": "Live • 31 Dec, 06:07 PM IST",
+  "lastUpdatedMillis": 1798749532255,
+  "lastUpdatedText": "Live • 01 Jan, 02:08 AM IST",
   "totalCount": 93,
   "ipos": [
     {
@@ -550,7 +550,7 @@
       "allotmentDate": "12-Jan",
       "listingDate": "14-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "31-Dec 17:33",
+      "gmpUpdatedTime": "31-Dec 23:35",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [],
       "subscriptionQib": 0.0,
@@ -605,6 +605,878 @@
       "useOfProceeds": [],
       "country": "IN",
       "currencySymbol": "₹"
+    },
+    {
+      "id": "ipo_jioplatfor",
+      "companyName": "Jio Platforms Limited",
+      "symbol": "JIOPLATFOR",
+      "logoEmoji": "📶",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 1065.0,
+      "priceBandHigh": 1119.0,
+      "lotSize": 12,
+      "issueSizeCr": 30213.0,
+      "freshIssueCr": 15000.0,
+      "ofsCr": 15213.0,
+      "openDate": "21 Oct",
+      "closeDate": "23 Oct",
+      "allotmentDate": "24 Oct",
+      "listingDate": "28 Oct",
+      "gmpValue": 250.0,
+      "gmpUpdatedTime": "Today, Market Close",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 48.2,
+      "subscriptionNii": 18.5,
+      "subscriptionRetail": 8.4,
+      "subscriptionTotal": 21.36,
+      "registrarName": "KFin Technologies Limited",
+      "registrarUrl": "https://kosmic.kfintech.com/ipostatus/",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Jio Platforms Limited, a subsidiary of Reliance Industries, is India's leading technology and telecom powerhouse providing high-speed 5G connectivity, JioFiber broadband, and enterprise cloud solutions to over 480 million customers.",
+      "strengths": [
+        "Over 480 million mobile and broadband subscribers across India",
+        "Proprietary 5G standalone core and enterprise AI infrastructure stack",
+        "Highest Average Revenue Per User (ARPU) growth among telecom peers"
+      ],
+      "risks": [
+        "Telecom regulatory spectrum fee and tariff policy modifications",
+        "Substantial capital requirements for nationwide 6G and AI data centers"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 109280.0,
+          "patCr": 18450.0,
+          "netWorthCr": 215000.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 91800.0,
+          "patCr": 15300.0,
+          "netWorthCr": 196500.0
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 76900.0,
+          "patCr": 12100.0,
+          "netWorthCr": 181400.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 31.5,
+      "eps": 35.52,
+      "marketCapCr": 610000.0,
+      "promoterHoldingPre": 67.03,
+      "promoterHoldingPost": 61.2,
+      "leadManagers": "Morgan Stanley, Goldman Sachs, Kotak Mahindra, BofA Securities, Citigroup, Axis Capital",
+      "useOfProceeds": [
+        "Expansion of hyperscale AI cloud data centers across India (₹8,000 Cr)",
+        "Prepayment of certain borrowings and general corporate purposes"
+      ],
+      "country": "IN",
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 250.0,
+          "estPercent": 22.34
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 250.0,
+          "estPercent": 22.34
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 250.0,
+          "estPercent": 22.34
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 250.0,
+          "estPercent": 22.34
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 250.0,
+          "estPercent": 22.34
+        }
+      ]
+    },
+    {
+      "id": "ipo_deepakbldr",
+      "companyName": "Deepak Builders & Engineers India Limited",
+      "symbol": "DEEPAKBLDR",
+      "logoEmoji": "🏢",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 192.0,
+      "priceBandHigh": 203.0,
+      "lotSize": 73,
+      "issueSizeCr": 260.04,
+      "freshIssueCr": 217.21,
+      "ofsCr": 42.83,
+      "openDate": "21 Oct",
+      "closeDate": "23 Oct",
+      "allotmentDate": "24 Oct",
+      "listingDate": "28 Oct",
+      "gmpValue": 35.0,
+      "gmpUpdatedTime": "Post-Bidding",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 13.91,
+      "subscriptionNii": 82.41,
+      "subscriptionRetail": 39.79,
+      "subscriptionTotal": 41.54,
+      "registrarName": "KFin Technologies Limited",
+      "registrarUrl": "https://kosmic.kfintech.com/ipostatus/",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Deepak Builders & Engineers India Limited is an integrated construction company executing turnkey infrastructure projects including administrative buildings, hospitals, railway stations, flyovers, and structural engineering works across North India.",
+      "strengths": [
+        "Over 30 years of specialized structural execution experience in government institutional infrastructure",
+        "Outstanding order book of ₹1,400+ Cr across railway, hospital, and municipal development works",
+        "High return on equity (ROE > 28%) and lean asset utilization model"
+      ],
+      "risks": [
+        "Geographical revenue concentration primarily across Punjab, Haryana, and Northern states",
+        "Fluctuations in core raw material prices of steel, cement, and bitumen"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 516.8,
+          "patCr": 60.4,
+          "netWorthCr": 212.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 432.0,
+          "patCr": 51.0,
+          "netWorthCr": 151.6
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 372.5,
+          "patCr": 38.5,
+          "netWorthCr": 100.6
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 16.4,
+      "eps": 12.38,
+      "marketCapCr": 948.0,
+      "promoterHoldingPre": 100.0,
+      "promoterHoldingPost": 72.5,
+      "leadManagers": "Fedex Securities Private Limited",
+      "useOfProceeds": [
+        "Repayment or pre-payment of certain borrowings availed by the company (₹30 Cr)",
+        "Funding working capital requirements of the company (₹112 Cr)",
+        "General corporate purposes"
+      ],
+      "country": "IN",
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 35.0,
+          "estPercent": 17.24
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 35.0,
+          "estPercent": 17.24
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 35.0,
+          "estPercent": 17.24
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 35.0,
+          "estPercent": 17.24
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 35.0,
+          "estPercent": 17.24
+        }
+      ]
+    },
+    {
+      "id": "ipo_parashlth",
+      "companyName": "Paras Healthcare Limited",
+      "symbol": "PARASHLTH",
+      "logoEmoji": "🏥",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 660.0,
+      "priceBandHigh": 693.0,
+      "lotSize": 21,
+      "issueSizeCr": 1450.0,
+      "freshIssueCr": 900.0,
+      "ofsCr": 550.0,
+      "openDate": "21 Oct",
+      "closeDate": "23 Oct",
+      "allotmentDate": "24 Oct",
+      "listingDate": "28 Oct",
+      "gmpValue": 11.0,
+      "gmpUpdatedTime": "Today, Market Close",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 3.8,
+      "subscriptionNii": 1.95,
+      "subscriptionRetail": 1.75,
+      "subscriptionTotal": 2.34,
+      "registrarName": "Link Intime India Pvt Ltd",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Paras Healthcare is a leading multi-specialty healthcare provider in North, Central, and Eastern India operating tertiary hospitals under the 'Paras Health' brand with over 2,100 operational beds.",
+      "strengths": [
+        "Dominant regional presence across under-served Tier-2 and Tier-3 healthcare corridors",
+        "High specialty mix in oncology, neurosurgery, and cardiac sciences",
+        "Consistent Average Revenue Per Occupied Bed (ARPOB) growth"
+      ],
+      "risks": [
+        "Doctor and specialist talent retention across regional hospital units",
+        "Healthcare regulatory fee and price caps on medical implants"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 1285.4,
+          "patCr": 103.2,
+          "netWorthCr": 680.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 980.2,
+          "patCr": 72.5,
+          "netWorthCr": 577.5
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 745.0,
+          "patCr": 45.0,
+          "netWorthCr": 505.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 42.1,
+      "eps": 16.46,
+      "marketCapCr": 4350.0,
+      "promoterHoldingPre": 81.4,
+      "promoterHoldingPost": 64.2,
+      "leadManagers": "ICICI Securities, IIFL Securities",
+      "useOfProceeds": [
+        "Expansion of bed capacity and medical equipment at Gurugram and Srinagar hospital units (₹520 Cr)",
+        "Repayment of term loan borrowings (₹250 Cr)",
+        "General corporate purposes"
+      ],
+      "country": "IN",
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 11.0,
+          "estPercent": 1.59
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 11.0,
+          "estPercent": 1.59
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 11.0,
+          "estPercent": 1.59
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 11.0,
+          "estPercent": 1.59
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 11.0,
+          "estPercent": 1.59
+        }
+      ]
+    },
+    {
+      "id": "ipo_godavari",
+      "companyName": "Godavari Biorefineries Limited",
+      "symbol": "GODAVARI",
+      "logoEmoji": "🌿",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 334.0,
+      "priceBandHigh": 352.0,
+      "lotSize": 42,
+      "issueSizeCr": 554.75,
+      "freshIssueCr": 325.0,
+      "ofsCr": 229.75,
+      "openDate": "23 Oct",
+      "closeDate": "25 Oct",
+      "allotmentDate": "28 Oct",
+      "listingDate": "30 Oct",
+      "gmpValue": 15.0,
+      "gmpUpdatedTime": "Live Market",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 0.48,
+      "subscriptionNii": 0.82,
+      "subscriptionRetail": 1.45,
+      "subscriptionTotal": 0.98,
+      "registrarName": "Link Intime India Pvt Ltd",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Godavari Biorefineries Limited is one of India's largest manufacturers of ethanol and bio-based specialty chemicals, utilizing sugarcane feedstocks to produce clean renewable chemicals, food grade ingredients, and fuel grade ethanol.",
+      "strengths": [
+        "One of the largest integrated bio-refinery complexes in India with 570 KLPD ethanol capacity",
+        "Diversified customer basket across 20+ countries including leading pharmaceutical and FMCG giants",
+        "Pioneer in high-value bio-derived chemical building blocks and green solvents"
+      ],
+      "risks": [
+        "Vulnerability to sugarcane crop output fluctuations and monsoon precipitation patterns",
+        "Government ethanol blending pricing notifications and feedstock export regulations"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 1701.0,
+          "patCr": 12.3,
+          "netWorthCr": 510.5
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 2023.0,
+          "patCr": 19.6,
+          "netWorthCr": 498.2
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 1718.0,
+          "patCr": 19.1,
+          "netWorthCr": 478.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 32.8,
+      "eps": 10.73,
+      "marketCapCr": 1800.0,
+      "promoterHoldingPre": 80.84,
+      "promoterHoldingPost": 66.8,
+      "leadManagers": "Equirus Capital Private Limited, SBI Capital Markets Limited",
+      "useOfProceeds": [
+        "Repayment or pre-payment of certain outstanding borrowings availed by the company (₹240 Cr)",
+        "General corporate purposes"
+      ],
+      "country": "IN",
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 15.0,
+          "estPercent": 4.26
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 15.0,
+          "estPercent": 4.26
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 15.0,
+          "estPercent": 4.26
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 15.0,
+          "estPercent": 4.26
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 15.0,
+          "estPercent": 4.26
+        }
+      ]
+    },
+    {
+      "id": "ipo_core4",
+      "companyName": "Core4 Engineers Limited",
+      "symbol": "CORE4",
+      "logoEmoji": "⚙️",
+      "category": "SME",
+      "status": "UPCOMING",
+      "priceBandLow": 93.0,
+      "priceBandHigh": 93.0,
+      "lotSize": 1200,
+      "issueSizeCr": 54.82,
+      "freshIssueCr": 45.0,
+      "ofsCr": 9.82,
+      "openDate": "23 Oct",
+      "closeDate": "27 Oct",
+      "allotmentDate": "28 Oct",
+      "listingDate": "30 Oct",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "Live Trading",
+      "gmpTrend": "NEUTRAL",
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.05,
+      "subscriptionRetail": 0.12,
+      "subscriptionTotal": 0.08,
+      "registrarName": "Bigshare Services Pvt Ltd",
+      "registrarUrl": "https://www.bigshareonline.com/ipo_Allotment.html",
+      "exchange": "BSE SME",
+      "aboutCompany": "Core4 Engineers is a precision engineering and heavy equipment fabrication firm supplying customized mechanical structures for energy, infrastructure, and defense clients.",
+      "strengths": [
+        "Strong order backlog from large capital equipment customers",
+        "Specialized high-tolerance CNC machining and robotic fabrication capacity",
+        "Consistent double-digit operational margin trajectory"
+      ],
+      "risks": [
+        "Steel and alloy raw material price volatility",
+        "Working capital intensity in long-cycle engineering fabrication projects"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 115.1,
+          "patCr": 10.5,
+          "netWorthCr": 42.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 82.3,
+          "patCr": 6.8,
+          "netWorthCr": 31.5
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 55.0,
+          "patCr": 3.9,
+          "netWorthCr": 24.7
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 18.5,
+      "eps": 5.02,
+      "marketCapCr": 195.0,
+      "promoterHoldingPre": 92.4,
+      "promoterHoldingPost": 67.8,
+      "leadManagers": "GYR Capital Advisors Pvt Ltd",
+      "useOfProceeds": [
+        "Setting up a new automated CNC machining facility in Gujarat",
+        "Repayment of short-term borrowings and working capital expansion"
+      ],
+      "country": "IN",
+      "currencySymbol": "₹",
+      "gmpHistory": []
+    },
+    {
+      "id": "ipo_afcons",
+      "companyName": "Afcons Infrastructure Limited",
+      "symbol": "AFCONS",
+      "logoEmoji": "🏗️",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 440.0,
+      "priceBandHigh": 463.0,
+      "lotSize": 32,
+      "issueSizeCr": 5430.0,
+      "freshIssueCr": 1250.0,
+      "ofsCr": 4180.0,
+      "openDate": "25 Oct",
+      "closeDate": "29 Oct",
+      "allotmentDate": "30 Oct",
+      "listingDate": "4 Nov",
+      "gmpValue": 45.0,
+      "gmpUpdatedTime": "Live Estimate",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Link Intime India Pvt Ltd",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Afcons Infrastructure Limited, the flagship infrastructure engineering arm of the Shapoorji Pallonji Group, specializes in complex marine, tunneling, bridges, and metro rail projects across Asia, Middle East, and Africa.",
+      "strengths": [
+        "Part of the reputed 150+ year legacy Shapoorji Pallonji Group",
+        "Order book exceeding ₹31,000 Cr across high-complexity infrastructure verticals",
+        "Strong track record of completing mega-projects ahead of schedule across 25+ countries"
+      ],
+      "risks": [
+        "Working capital intensive nature with dependence on milestone clearances from government agencies",
+        "Execution risks in extreme terrain and offshore marine construction environments"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 13646.8,
+          "patCr": 449.7,
+          "netWorthCr": 3612.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 12844.0,
+          "patCr": 410.8,
+          "netWorthCr": 3140.0
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 11269.5,
+          "patCr": 357.6,
+          "netWorthCr": 2690.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 37.9,
+      "eps": 12.21,
+      "marketCapCr": 17025.0,
+      "promoterHoldingPre": 99.48,
+      "promoterHoldingPost": 68.66,
+      "leadManagers": "ICICI Securities, DAM Capital Advisors, Jefferies India, Nomura Financial, Nuvama Wealth, SBI Capital Markets",
+      "useOfProceeds": [
+        "Capital expenditure towards purchase of advanced construction equipment (₹80 Cr)",
+        "Funding long-term working capital requirements (₹320 Cr)",
+        "Prepayment or scheduled repayment of outstanding borrowings (₹600 Cr)",
+        "General corporate purposes"
+      ],
+      "country": "IN",
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 45.0,
+          "estPercent": 9.72
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 45.0,
+          "estPercent": 9.72
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 45.0,
+          "estPercent": 9.72
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 45.0,
+          "estPercent": 9.72
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 45.0,
+          "estPercent": 9.72
+        }
+      ]
+    },
+    {
+      "id": "ipo_eaaaindiaa",
+      "companyName": "EAAA India Alternatives Limited",
+      "symbol": "EAAAINDIAA",
+      "logoEmoji": "📊",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 1580.0,
+      "priceBandHigh": 1665.0,
+      "lotSize": 9,
+      "issueSizeCr": 1200.0,
+      "freshIssueCr": 800.0,
+      "ofsCr": 400.0,
+      "openDate": "26 Oct",
+      "closeDate": "28 Oct",
+      "allotmentDate": "29 Oct",
+      "listingDate": "31 Oct",
+      "gmpValue": 121.0,
+      "gmpUpdatedTime": "Live Estimate",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Link Intime India Pvt Ltd",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "EAAA India Alternatives is a specialized alternative investment asset manager overseeing Category-II and Category-III AIFs across private debt, real estate yield, and pre-IPO private equity.",
+      "strengths": [
+        "Over ₹18,000 Cr in institutional and high-net-worth Assets Under Management (AUM)",
+        "Track record of zero credit defaults across all private debt fund vintages",
+        "High recurring management fee stream with carried interest upside"
+      ],
+      "risks": [
+        "Capital market volatility influencing fund raising cycles and redemption requests",
+        "SEBI regulatory changes regarding accredited investor definitions and AIF taxation"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 412.0,
+          "patCr": 157.5,
+          "netWorthCr": 620.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 298.4,
+          "patCr": 105.0,
+          "netWorthCr": 462.5
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 195.0,
+          "patCr": 65.0,
+          "netWorthCr": 357.5
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 36.8,
+      "eps": 45.24,
+      "marketCapCr": 5800.0,
+      "promoterHoldingPre": 74.5,
+      "promoterHoldingPost": 60.0,
+      "leadManagers": "Axis Capital, Morgan Stanley India",
+      "useOfProceeds": [
+        "Growth capital for co-investment in upcoming Category-II AIFs (₹350 Cr)",
+        "Investment in proprietary digital wealth distribution platforms (₹150 Cr)",
+        "General corporate purposes"
+      ],
+      "country": "IN",
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 121.0,
+          "estPercent": 7.27
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 121.0,
+          "estPercent": 7.27
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 121.0,
+          "estPercent": 7.27
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 121.0,
+          "estPercent": 7.27
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 121.0,
+          "estPercent": 7.27
+        }
+      ]
+    },
+    {
+      "id": "ipo_blspolymer",
+      "companyName": "BLS Polymers Limited",
+      "symbol": "BLSPOLYMER",
+      "logoEmoji": "🧪",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 142.0,
+      "priceBandHigh": 150.0,
+      "lotSize": 100,
+      "issueSizeCr": 255.0,
+      "freshIssueCr": 190.0,
+      "ofsCr": 65.0,
+      "openDate": "27 Oct",
+      "closeDate": "29 Oct",
+      "allotmentDate": "30 Oct",
+      "listingDate": "2 Nov",
+      "gmpValue": 38.0,
+      "gmpUpdatedTime": "Live Estimate",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Link Intime India Pvt Ltd",
+      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "BLS Polymers is a leading manufacturer of specialized engineering polymers, color masterbatches, and bio-degradable polymer compounds for packaging and automotive applications.",
+      "strengths": [
+        "Broad proprietary portfolio of over 1,200 polymer compound formulations",
+        "Advanced compounding facility in Dahej PCPIR zone, Gujarat",
+        "High customer stickiness in regulated pharma and food packaging"
+      ],
+      "risks": [
+        "Crude oil derivative monomer pricing volatility",
+        "Import tariff changes on overseas base polymer granules"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 512.4,
+          "patCr": 45.8,
+          "netWorthCr": 210.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 418.0,
+          "patCr": 34.2,
+          "netWorthCr": 164.2
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 325.5,
+          "patCr": 22.0,
+          "netWorthCr": 130.0
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 21.4,
+      "eps": 7.01,
+      "marketCapCr": 980.0,
+      "promoterHoldingPre": 79.2,
+      "promoterHoldingPost": 58.6,
+      "leadManagers": "Unistone Capital Pvt Ltd",
+      "useOfProceeds": [
+        "Funding capital expenditure for manufacturing facility at Dahej, Gujarat (₹125 Cr)",
+        "Repayment of existing high-interest credit lines (₹45 Cr)",
+        "General corporate purposes"
+      ],
+      "country": "IN",
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 38.0,
+          "estPercent": 25.33
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 38.0,
+          "estPercent": 25.33
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 38.0,
+          "estPercent": 25.33
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 38.0,
+          "estPercent": 25.33
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 38.0,
+          "estPercent": 25.33
+        }
+      ]
+    },
+    {
+      "id": "ipo_sfcenv",
+      "companyName": "SFC Environmental Technologies Limited",
+      "symbol": "SFCENV",
+      "logoEmoji": "💧",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 314.0,
+      "priceBandHigh": 330.0,
+      "lotSize": 45,
+      "issueSizeCr": 667.53,
+      "freshIssueCr": 450.0,
+      "ofsCr": 217.53,
+      "openDate": "27 Oct",
+      "closeDate": "29 Oct",
+      "allotmentDate": "30 Oct",
+      "listingDate": "2 Nov",
+      "gmpValue": 21.0,
+      "gmpUpdatedTime": "Live Estimate",
+      "gmpTrend": "BULLISH",
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "KFin Technologies Limited",
+      "registrarUrl": "https://kosmic.kfintech.com/ipostatus/",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "SFC Environmental Technologies provides proprietary C-Tech cyclic activated sludge wastewater treatment and municipal sewage reclamation solutions across India and the Middle East.",
+      "strengths": [
+        "Proprietary patented technology requiring 50% smaller physical footprint than conventional STPs",
+        "Over 600 completed municipal wastewater treatment installations",
+        "High-margin annual maintenance and operational service contracts"
+      ],
+      "risks": [
+        "Municipal corporation project tender execution and milestone payment delays",
+        "Public policy changes regarding environmental reclamation standards"
+      ],
+      "financials": [
+        {
+          "year": "FY24",
+          "revenueCr": 640.8,
+          "patCr": 85.6,
+          "netWorthCr": 340.0
+        },
+        {
+          "year": "FY23",
+          "revenueCr": 490.5,
+          "patCr": 61.2,
+          "netWorthCr": 254.4
+        },
+        {
+          "year": "FY22",
+          "revenueCr": 370.0,
+          "patCr": 42.0,
+          "netWorthCr": 193.2
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 28.6,
+      "eps": 11.53,
+      "marketCapCr": 2450.0,
+      "promoterHoldingPre": 88.0,
+      "promoterHoldingPost": 68.0,
+      "leadManagers": "Nuvama Wealth Management, JM Financial",
+      "useOfProceeds": [
+        "Investment in technology R&D center and international market expansion (₹180 Cr)",
+        "Working capital augmentation for EPC sewage treatment projects (₹160 Cr)",
+        "General corporate purposes"
+      ],
+      "country": "IN",
+      "currencySymbol": "₹",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 21.0,
+          "estPercent": 6.36
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 21.0,
+          "estPercent": 6.36
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 21.0,
+          "estPercent": 6.36
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 21.0,
+          "estPercent": 6.36
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 21.0,
+          "estPercent": 6.36
+        }
+      ]
     },
     {
       "id": "ipo_hindustanc",
@@ -954,7 +1826,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 52.0,
-      "gmpUpdatedTime": "31-Dec 17:37",
+      "gmpUpdatedTime": "31-Dec 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -974,6 +1846,11 @@
         },
         {
           "date": "31 Dec",
+          "gmp": 52.0,
+          "estPercent": 64.2
+        },
+        {
+          "date": "1 Jan",
           "gmp": 52.0,
           "estPercent": 64.2
         }
@@ -1055,7 +1932,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 2.5,
-      "gmpUpdatedTime": "31-Dec 17:37",
+      "gmpUpdatedTime": "31-Dec 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -1075,6 +1952,11 @@
         },
         {
           "date": "31 Dec",
+          "gmp": 2.5,
+          "estPercent": 2.36
+        },
+        {
+          "date": "1 Jan",
           "gmp": 2.5,
           "estPercent": 2.36
         }
@@ -1156,7 +2038,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 1.75,
-      "gmpUpdatedTime": "31-Dec 17:37",
+      "gmpUpdatedTime": "31-Dec 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -1176,6 +2058,11 @@
         },
         {
           "date": "31 Dec",
+          "gmp": 1.75,
+          "estPercent": 0.66
+        },
+        {
+          "date": "1 Jan",
           "gmp": 1.75,
           "estPercent": 0.66
         }
@@ -1251,7 +2138,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "31-Dec 17:37",
+      "gmpUpdatedTime": "31-Dec 23:37",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [
         {
@@ -1271,6 +2158,11 @@
         },
         {
           "date": "31 Dec",
+          "gmp": 0.0,
+          "estPercent": 0.0
+        },
+        {
+          "date": "1 Jan",
           "gmp": 0.0,
           "estPercent": 0.0
         }
@@ -1536,6 +2428,11 @@
           "date": "31 Dec",
           "gmp": 1.0,
           "estPercent": 1.23
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 1.0,
+          "estPercent": 1.23
         }
       ],
       "subscriptionQib": 0.0,
@@ -1682,6 +2579,11 @@
           "date": "31 Dec",
           "gmp": 5.0,
           "estPercent": 6.76
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 5.0,
+          "estPercent": 6.76
         }
       ]
     },
@@ -1776,6 +2678,11 @@
           "date": "31 Dec",
           "gmp": 30.0,
           "estPercent": 10.38
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 30.0,
+          "estPercent": 10.38
         }
       ]
     },
@@ -1867,6 +2774,11 @@
         },
         {
           "date": "31 Dec",
+          "gmp": 3.0,
+          "estPercent": 10.0
+        },
+        {
+          "date": "1 Jan",
           "gmp": 3.0,
           "estPercent": 10.0
         }
@@ -1963,840 +2875,277 @@
           "date": "31 Dec",
           "gmp": 8.0,
           "estPercent": 9.76
+        },
+        {
+          "date": "1 Jan",
+          "gmp": 8.0,
+          "estPercent": 9.76
         }
       ]
     },
     {
-      "id": "ipo_afcons",
-      "companyName": "Afcons Infrastructure Limited",
-      "symbol": "AFCONS",
-      "logoEmoji": "🏗️",
+      "id": "us_aspe",
+      "companyName": "Aspen Neuroscience, Inc.",
+      "symbol": "ASPE",
+      "logoEmoji": "🇺🇸",
       "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 440.0,
-      "priceBandHigh": 463.0,
-      "lotSize": 32,
-      "issueSizeCr": 5430.0,
-      "freshIssueCr": 1250.0,
-      "ofsCr": 4180.0,
-      "openDate": "25 Oct",
-      "closeDate": "29 Oct",
-      "allotmentDate": "30 Oct",
-      "listingDate": "4 Nov",
-      "gmpValue": 45.0,
-      "gmpUpdatedTime": "Live Estimate",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Link Intime India Pvt Ltd",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Afcons Infrastructure Limited, the flagship infrastructure engineering arm of the Shapoorji Pallonji Group, specializes in complex marine, tunneling, bridges, and metro rail projects across Asia, Middle East, and Africa.",
-      "strengths": [
-        "Part of the reputed 150+ year legacy Shapoorji Pallonji Group",
-        "Order book exceeding ₹31,000 Cr across high-complexity infrastructure verticals",
-        "Strong track record of completing mega-projects ahead of schedule across 25+ countries"
-      ],
-      "risks": [
-        "Working capital intensive nature with dependence on milestone clearances from government agencies",
-        "Execution risks in extreme terrain and offshore marine construction environments"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 13646.8,
-          "patCr": 449.7,
-          "netWorthCr": 3612.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 12844.0,
-          "patCr": 410.8,
-          "netWorthCr": 3140.0
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 11269.5,
-          "patCr": 357.6,
-          "netWorthCr": 2690.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 37.9,
-      "eps": 12.21,
-      "marketCapCr": 17025.0,
-      "promoterHoldingPre": 99.48,
-      "promoterHoldingPost": 68.66,
-      "leadManagers": "ICICI Securities, DAM Capital Advisors, Jefferies India, Nomura Financial, Nuvama Wealth, SBI Capital Markets",
-      "useOfProceeds": [
-        "Capital expenditure towards purchase of advanced construction equipment (₹80 Cr)",
-        "Funding long-term working capital requirements (₹320 Cr)",
-        "Prepayment or scheduled repayment of outstanding borrowings (₹600 Cr)",
-        "General corporate purposes"
-      ],
-      "country": "IN",
-      "currencySymbol": "₹",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 45.0,
-          "estPercent": 9.72
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 45.0,
-          "estPercent": 9.72
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 45.0,
-          "estPercent": 9.72
-        },
-        {
-          "date": "31 Dec",
-          "gmp": 45.0,
-          "estPercent": 9.72
-        }
-      ]
-    },
-    {
-      "id": "ipo_blspolymer",
-      "companyName": "BLS Polymers Limited",
-      "symbol": "BLSPOLYMER",
-      "logoEmoji": "🧪",
-      "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 142.0,
-      "priceBandHigh": 150.0,
-      "lotSize": 100,
-      "issueSizeCr": 255.0,
-      "freshIssueCr": 190.0,
-      "ofsCr": 65.0,
-      "openDate": "27 Oct",
-      "closeDate": "29 Oct",
-      "allotmentDate": "30 Oct",
-      "listingDate": "2 Nov",
-      "gmpValue": 38.0,
-      "gmpUpdatedTime": "Live Estimate",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Link Intime India Pvt Ltd",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "BLS Polymers is a leading manufacturer of specialized engineering polymers, color masterbatches, and bio-degradable polymer compounds for packaging and automotive applications.",
-      "strengths": [
-        "Broad proprietary portfolio of over 1,200 polymer compound formulations",
-        "Advanced compounding facility in Dahej PCPIR zone, Gujarat",
-        "High customer stickiness in regulated pharma and food packaging"
-      ],
-      "risks": [
-        "Crude oil derivative monomer pricing volatility",
-        "Import tariff changes on overseas base polymer granules"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 512.4,
-          "patCr": 45.8,
-          "netWorthCr": 210.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 418.0,
-          "patCr": 34.2,
-          "netWorthCr": 164.2
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 325.5,
-          "patCr": 22.0,
-          "netWorthCr": 130.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 21.4,
-      "eps": 7.01,
-      "marketCapCr": 980.0,
-      "promoterHoldingPre": 79.2,
-      "promoterHoldingPost": 58.6,
-      "leadManagers": "Unistone Capital Pvt Ltd",
-      "useOfProceeds": [
-        "Funding capital expenditure for manufacturing facility at Dahej, Gujarat (₹125 Cr)",
-        "Repayment of existing high-interest credit lines (₹45 Cr)",
-        "General corporate purposes"
-      ],
-      "country": "IN",
-      "currencySymbol": "₹",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 38.0,
-          "estPercent": 25.33
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 38.0,
-          "estPercent": 25.33
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 38.0,
-          "estPercent": 25.33
-        },
-        {
-          "date": "31 Dec",
-          "gmp": 38.0,
-          "estPercent": 25.33
-        }
-      ]
-    },
-    {
-      "id": "ipo_sfcenv",
-      "companyName": "SFC Environmental Technologies Limited",
-      "symbol": "SFCENV",
-      "logoEmoji": "💧",
-      "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 314.0,
-      "priceBandHigh": 330.0,
-      "lotSize": 45,
-      "issueSizeCr": 667.53,
-      "freshIssueCr": 450.0,
-      "ofsCr": 217.53,
-      "openDate": "27 Oct",
-      "closeDate": "29 Oct",
-      "allotmentDate": "30 Oct",
-      "listingDate": "2 Nov",
-      "gmpValue": 21.0,
-      "gmpUpdatedTime": "Live Estimate",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "KFin Technologies Limited",
-      "registrarUrl": "https://kosmic.kfintech.com/ipostatus/",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "SFC Environmental Technologies provides proprietary C-Tech cyclic activated sludge wastewater treatment and municipal sewage reclamation solutions across India and the Middle East.",
-      "strengths": [
-        "Proprietary patented technology requiring 50% smaller physical footprint than conventional STPs",
-        "Over 600 completed municipal wastewater treatment installations",
-        "High-margin annual maintenance and operational service contracts"
-      ],
-      "risks": [
-        "Municipal corporation project tender execution and milestone payment delays",
-        "Public policy changes regarding environmental reclamation standards"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 640.8,
-          "patCr": 85.6,
-          "netWorthCr": 340.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 490.5,
-          "patCr": 61.2,
-          "netWorthCr": 254.4
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 370.0,
-          "patCr": 42.0,
-          "netWorthCr": 193.2
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 28.6,
-      "eps": 11.53,
-      "marketCapCr": 2450.0,
-      "promoterHoldingPre": 88.0,
-      "promoterHoldingPost": 68.0,
-      "leadManagers": "Nuvama Wealth Management, JM Financial",
-      "useOfProceeds": [
-        "Investment in technology R&D center and international market expansion (₹180 Cr)",
-        "Working capital augmentation for EPC sewage treatment projects (₹160 Cr)",
-        "General corporate purposes"
-      ],
-      "country": "IN",
-      "currencySymbol": "₹",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 21.0,
-          "estPercent": 6.36
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 21.0,
-          "estPercent": 6.36
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 21.0,
-          "estPercent": 6.36
-        },
-        {
-          "date": "31 Dec",
-          "gmp": 21.0,
-          "estPercent": 6.36
-        }
-      ]
-    },
-    {
-      "id": "ipo_eaaaindiaa",
-      "companyName": "EAAA India Alternatives Limited",
-      "symbol": "EAAAINDIAA",
-      "logoEmoji": "📊",
-      "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 1580.0,
-      "priceBandHigh": 1665.0,
-      "lotSize": 9,
-      "issueSizeCr": 1200.0,
-      "freshIssueCr": 800.0,
-      "ofsCr": 400.0,
-      "openDate": "26 Oct",
-      "closeDate": "28 Oct",
-      "allotmentDate": "29 Oct",
-      "listingDate": "31 Oct",
-      "gmpValue": 121.0,
-      "gmpUpdatedTime": "Live Estimate",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Link Intime India Pvt Ltd",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "EAAA India Alternatives is a specialized alternative investment asset manager overseeing Category-II and Category-III AIFs across private debt, real estate yield, and pre-IPO private equity.",
-      "strengths": [
-        "Over ₹18,000 Cr in institutional and high-net-worth Assets Under Management (AUM)",
-        "Track record of zero credit defaults across all private debt fund vintages",
-        "High recurring management fee stream with carried interest upside"
-      ],
-      "risks": [
-        "Capital market volatility influencing fund raising cycles and redemption requests",
-        "SEBI regulatory changes regarding accredited investor definitions and AIF taxation"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 412.0,
-          "patCr": 157.5,
-          "netWorthCr": 620.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 298.4,
-          "patCr": 105.0,
-          "netWorthCr": 462.5
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 195.0,
-          "patCr": 65.0,
-          "netWorthCr": 357.5
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 36.8,
-      "eps": 45.24,
-      "marketCapCr": 5800.0,
-      "promoterHoldingPre": 74.5,
-      "promoterHoldingPost": 60.0,
-      "leadManagers": "Axis Capital, Morgan Stanley India",
-      "useOfProceeds": [
-        "Growth capital for co-investment in upcoming Category-II AIFs (₹350 Cr)",
-        "Investment in proprietary digital wealth distribution platforms (₹150 Cr)",
-        "General corporate purposes"
-      ],
-      "country": "IN",
-      "currencySymbol": "₹",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 121.0,
-          "estPercent": 7.27
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 121.0,
-          "estPercent": 7.27
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 121.0,
-          "estPercent": 7.27
-        },
-        {
-          "date": "31 Dec",
-          "gmp": 121.0,
-          "estPercent": 7.27
-        }
-      ]
-    },
-    {
-      "id": "ipo_core4",
-      "companyName": "Core4 Engineers Limited",
-      "symbol": "CORE4",
-      "logoEmoji": "⚙️",
-      "category": "SME",
-      "status": "CLOSED",
-      "priceBandLow": 93.0,
-      "priceBandHigh": 93.0,
-      "lotSize": 1200,
-      "issueSizeCr": 54.82,
-      "freshIssueCr": 45.0,
-      "ofsCr": 9.82,
-      "openDate": "23 Oct",
-      "closeDate": "27 Oct",
-      "allotmentDate": "28 Oct",
-      "listingDate": "30 Oct",
+      "status": "LISTED",
+      "priceBandLow": 15.0,
+      "priceBandHigh": 15.0,
+      "lotSize": 1,
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "openDate": "30-Oct",
+      "closeDate": "30-Oct",
+      "allotmentDate": "-",
+      "listingDate": "30-Oct",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "Live Trading",
+      "gmpUpdatedTime": "US Calendar",
       "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
       "subscriptionQib": 0.0,
-      "subscriptionNii": 0.05,
-      "subscriptionRetail": 0.12,
-      "subscriptionTotal": 0.08,
-      "registrarName": "Bigshare Services Pvt Ltd",
-      "registrarUrl": "https://www.bigshareonline.com/ipo_Allotment.html",
-      "exchange": "BSE SME",
-      "aboutCompany": "Core4 Engineers is a precision engineering and heavy equipment fabrication firm supplying customized mechanical structures for energy, infrastructure, and defense clients.",
-      "strengths": [
-        "Strong order backlog from large capital equipment customers",
-        "Specialized high-tolerance CNC machining and robotic fabrication capacity",
-        "Consistent double-digit operational margin trajectory"
-      ],
-      "risks": [
-        "Steel and alloy raw material price volatility",
-        "Working capital intensity in long-cycle engineering fabrication projects"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 115.1,
-          "patCr": 10.5,
-          "netWorthCr": 42.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 82.3,
-          "patCr": 6.8,
-          "netWorthCr": 31.5
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 55.0,
-          "patCr": 3.9,
-          "netWorthCr": 24.7
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 18.5,
-      "eps": 5.02,
-      "marketCapCr": 195.0,
-      "promoterHoldingPre": 92.4,
-      "promoterHoldingPost": 67.8,
-      "leadManagers": "GYR Capital Advisors Pvt Ltd",
-      "useOfProceeds": [
-        "Setting up a new automated CNC machining facility in Gujarat",
-        "Repayment of short-term borrowings and working capital expansion"
-      ],
-      "country": "IN",
-      "currencySymbol": "₹",
-      "gmpHistory": []
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "Aspen Neuroscience, Inc. (ASPE) is a US market IPO on NASDAQ / NYSE.",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": 11.37,
+      "listingGainsPercent": -25.0,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
     },
     {
-      "id": "ipo_godavari",
-      "companyName": "Godavari Biorefineries Limited",
-      "symbol": "GODAVARI",
-      "logoEmoji": "🌿",
+      "id": "us_bbtx",
+      "companyName": "Bambusa Therapeutics, Inc.",
+      "symbol": "BBTX",
+      "logoEmoji": "🇺🇸",
       "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 334.0,
-      "priceBandHigh": 352.0,
-      "lotSize": 42,
-      "issueSizeCr": 554.75,
-      "freshIssueCr": 325.0,
-      "ofsCr": 229.75,
-      "openDate": "23 Oct",
-      "closeDate": "25 Oct",
-      "allotmentDate": "28 Oct",
-      "listingDate": "30 Oct",
-      "gmpValue": 15.0,
-      "gmpUpdatedTime": "Live Market",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 0.48,
-      "subscriptionNii": 0.82,
-      "subscriptionRetail": 1.45,
-      "subscriptionTotal": 0.98,
-      "registrarName": "Link Intime India Pvt Ltd",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Godavari Biorefineries Limited is one of India's largest manufacturers of ethanol and bio-based specialty chemicals, utilizing sugarcane feedstocks to produce clean renewable chemicals, food grade ingredients, and fuel grade ethanol.",
-      "strengths": [
-        "One of the largest integrated bio-refinery complexes in India with 570 KLPD ethanol capacity",
-        "Diversified customer basket across 20+ countries including leading pharmaceutical and FMCG giants",
-        "Pioneer in high-value bio-derived chemical building blocks and green solvents"
-      ],
-      "risks": [
-        "Vulnerability to sugarcane crop output fluctuations and monsoon precipitation patterns",
-        "Government ethanol blending pricing notifications and feedstock export regulations"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 1701.0,
-          "patCr": 12.3,
-          "netWorthCr": 510.5
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 2023.0,
-          "patCr": 19.6,
-          "netWorthCr": 498.2
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 1718.0,
-          "patCr": 19.1,
-          "netWorthCr": 478.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 32.8,
-      "eps": 10.73,
-      "marketCapCr": 1800.0,
-      "promoterHoldingPre": 80.84,
-      "promoterHoldingPost": 66.8,
-      "leadManagers": "Equirus Capital Private Limited, SBI Capital Markets Limited",
-      "useOfProceeds": [
-        "Repayment or pre-payment of certain outstanding borrowings availed by the company (₹240 Cr)",
-        "General corporate purposes"
-      ],
-      "country": "IN",
-      "currencySymbol": "₹",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 15.0,
-          "estPercent": 4.26
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 15.0,
-          "estPercent": 4.26
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 15.0,
-          "estPercent": 4.26
-        },
-        {
-          "date": "31 Dec",
-          "gmp": 15.0,
-          "estPercent": 4.26
-        }
-      ]
+      "status": "LISTED",
+      "priceBandLow": 16.0,
+      "priceBandHigh": 16.0,
+      "lotSize": 1,
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "openDate": "30-Oct",
+      "closeDate": "30-Oct",
+      "allotmentDate": "-",
+      "listingDate": "30-Oct",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "Bambusa Therapeutics, Inc. (BBTX) is a US market IPO on NASDAQ / NYSE.",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": 13.88,
+      "listingGainsPercent": -13.75,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
     },
     {
-      "id": "ipo_jioplatfor",
-      "companyName": "Jio Platforms Limited",
-      "symbol": "JIOPLATFOR",
-      "logoEmoji": "📶",
+      "id": "us_bhai",
+      "companyName": "Bhav Acquisition Corp II",
+      "symbol": "BHAI",
+      "logoEmoji": "🇺🇸",
       "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 1065.0,
-      "priceBandHigh": 1119.0,
-      "lotSize": 12,
-      "issueSizeCr": 30213.0,
-      "freshIssueCr": 15000.0,
-      "ofsCr": 15213.0,
-      "openDate": "21 Oct",
-      "closeDate": "23 Oct",
-      "allotmentDate": "24 Oct",
-      "listingDate": "28 Oct",
-      "gmpValue": 250.0,
-      "gmpUpdatedTime": "Today, Market Close",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 48.2,
-      "subscriptionNii": 18.5,
-      "subscriptionRetail": 8.4,
-      "subscriptionTotal": 21.36,
-      "registrarName": "KFin Technologies Limited",
-      "registrarUrl": "https://kosmic.kfintech.com/ipostatus/",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Jio Platforms Limited, a subsidiary of Reliance Industries, is India's leading technology and telecom powerhouse providing high-speed 5G connectivity, JioFiber broadband, and enterprise cloud solutions to over 480 million customers.",
-      "strengths": [
-        "Over 480 million mobile and broadband subscribers across India",
-        "Proprietary 5G standalone core and enterprise AI infrastructure stack",
-        "Highest Average Revenue Per User (ARPU) growth among telecom peers"
-      ],
-      "risks": [
-        "Telecom regulatory spectrum fee and tariff policy modifications",
-        "Substantial capital requirements for nationwide 6G and AI data centers"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 109280.0,
-          "patCr": 18450.0,
-          "netWorthCr": 215000.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 91800.0,
-          "patCr": 15300.0,
-          "netWorthCr": 196500.0
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 76900.0,
-          "patCr": 12100.0,
-          "netWorthCr": 181400.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 31.5,
-      "eps": 35.52,
-      "marketCapCr": 610000.0,
-      "promoterHoldingPre": 67.03,
-      "promoterHoldingPost": 61.2,
-      "leadManagers": "Morgan Stanley, Goldman Sachs, Kotak Mahindra, BofA Securities, Citigroup, Axis Capital",
-      "useOfProceeds": [
-        "Expansion of hyperscale AI cloud data centers across India (₹8,000 Cr)",
-        "Prepayment of certain borrowings and general corporate purposes"
-      ],
-      "country": "IN",
-      "currencySymbol": "₹",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 250.0,
-          "estPercent": 22.34
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 250.0,
-          "estPercent": 22.34
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 250.0,
-          "estPercent": 22.34
-        },
-        {
-          "date": "31 Dec",
-          "gmp": 250.0,
-          "estPercent": 22.34
-        }
-      ]
+      "status": "LISTED",
+      "priceBandLow": 10.0,
+      "priceBandHigh": 10.0,
+      "lotSize": 1,
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "openDate": "29-Oct",
+      "closeDate": "29-Oct",
+      "allotmentDate": "-",
+      "listingDate": "29-Oct",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "Bhav Acquisition Corp II (BHAI) is a US market IPO on NASDAQ / NYSE.",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": 10.01,
+      "listingGainsPercent": 0.1,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
     },
     {
-      "id": "ipo_deepakbldr",
-      "companyName": "Deepak Builders & Engineers India Limited",
-      "symbol": "DEEPAKBLDR",
-      "logoEmoji": "🏢",
+      "id": "us_scqc",
+      "companyName": "SPACCircle Acquisition Corp.",
+      "symbol": "SCQC",
+      "logoEmoji": "🇺🇸",
       "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 192.0,
-      "priceBandHigh": 203.0,
-      "lotSize": 73,
-      "issueSizeCr": 260.04,
-      "freshIssueCr": 217.21,
-      "ofsCr": 42.83,
-      "openDate": "21 Oct",
-      "closeDate": "23 Oct",
-      "allotmentDate": "24 Oct",
-      "listingDate": "28 Oct",
-      "gmpValue": 35.0,
-      "gmpUpdatedTime": "Post-Bidding",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 13.91,
-      "subscriptionNii": 82.41,
-      "subscriptionRetail": 39.79,
-      "subscriptionTotal": 41.54,
-      "registrarName": "KFin Technologies Limited",
-      "registrarUrl": "https://kosmic.kfintech.com/ipostatus/",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Deepak Builders & Engineers India Limited is an integrated construction company executing turnkey infrastructure projects including administrative buildings, hospitals, railway stations, flyovers, and structural engineering works across North India.",
-      "strengths": [
-        "Over 30 years of specialized structural execution experience in government institutional infrastructure",
-        "Outstanding order book of ₹1,400+ Cr across railway, hospital, and municipal development works",
-        "High return on equity (ROE > 28%) and lean asset utilization model"
-      ],
-      "risks": [
-        "Geographical revenue concentration primarily across Punjab, Haryana, and Northern states",
-        "Fluctuations in core raw material prices of steel, cement, and bitumen"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 516.8,
-          "patCr": 60.4,
-          "netWorthCr": 212.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 432.0,
-          "patCr": 51.0,
-          "netWorthCr": 151.6
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 372.5,
-          "patCr": 38.5,
-          "netWorthCr": 100.6
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 16.4,
-      "eps": 12.38,
-      "marketCapCr": 948.0,
-      "promoterHoldingPre": 100.0,
-      "promoterHoldingPost": 72.5,
-      "leadManagers": "Fedex Securities Private Limited",
-      "useOfProceeds": [
-        "Repayment or pre-payment of certain borrowings availed by the company (₹30 Cr)",
-        "Funding working capital requirements of the company (₹112 Cr)",
-        "General corporate purposes"
-      ],
-      "country": "IN",
-      "currencySymbol": "₹",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 35.0,
-          "estPercent": 17.24
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 35.0,
-          "estPercent": 17.24
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 35.0,
-          "estPercent": 17.24
-        },
-        {
-          "date": "31 Dec",
-          "gmp": 35.0,
-          "estPercent": 17.24
-        }
-      ]
+      "status": "LISTED",
+      "priceBandLow": 10.0,
+      "priceBandHigh": 10.0,
+      "lotSize": 1,
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "openDate": "27-Oct",
+      "closeDate": "27-Oct",
+      "allotmentDate": "-",
+      "listingDate": "27-Oct",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "SPACCircle Acquisition Corp. (SCQC) is a US market IPO on NASDAQ / NYSE.",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": 9.96,
+      "listingGainsPercent": -0.45,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
     },
     {
-      "id": "ipo_parashlth",
-      "companyName": "Paras Healthcare Limited",
-      "symbol": "PARASHLTH",
-      "logoEmoji": "🏥",
+      "id": "us_lyca",
+      "companyName": "Lycia Therapeutics, Inc.",
+      "symbol": "LYCA",
+      "logoEmoji": "🇺🇸",
       "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 660.0,
-      "priceBandHigh": 693.0,
-      "lotSize": 21,
-      "issueSizeCr": 1450.0,
-      "freshIssueCr": 900.0,
-      "ofsCr": 550.0,
-      "openDate": "21 Oct",
-      "closeDate": "23 Oct",
-      "allotmentDate": "24 Oct",
-      "listingDate": "28 Oct",
-      "gmpValue": 11.0,
-      "gmpUpdatedTime": "Today, Market Close",
-      "gmpTrend": "BULLISH",
-      "subscriptionQib": 3.8,
-      "subscriptionNii": 1.95,
-      "subscriptionRetail": 1.75,
-      "subscriptionTotal": 2.34,
-      "registrarName": "Link Intime India Pvt Ltd",
-      "registrarUrl": "https://linkintime.co.in/initial_offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Paras Healthcare is a leading multi-specialty healthcare provider in North, Central, and Eastern India operating tertiary hospitals under the 'Paras Health' brand with over 2,100 operational beds.",
-      "strengths": [
-        "Dominant regional presence across under-served Tier-2 and Tier-3 healthcare corridors",
-        "High specialty mix in oncology, neurosurgery, and cardiac sciences",
-        "Consistent Average Revenue Per Occupied Bed (ARPOB) growth"
-      ],
-      "risks": [
-        "Doctor and specialist talent retention across regional hospital units",
-        "Healthcare regulatory fee and price caps on medical implants"
-      ],
-      "financials": [
-        {
-          "year": "FY24",
-          "revenueCr": 1285.4,
-          "patCr": 103.2,
-          "netWorthCr": 680.0
-        },
-        {
-          "year": "FY23",
-          "revenueCr": 980.2,
-          "patCr": 72.5,
-          "netWorthCr": 577.5
-        },
-        {
-          "year": "FY22",
-          "revenueCr": 745.0,
-          "patCr": 45.0,
-          "netWorthCr": 505.0
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 42.1,
-      "eps": 16.46,
-      "marketCapCr": 4350.0,
-      "promoterHoldingPre": 81.4,
-      "promoterHoldingPost": 64.2,
-      "leadManagers": "ICICI Securities, IIFL Securities",
-      "useOfProceeds": [
-        "Expansion of bed capacity and medical equipment at Gurugram and Srinagar hospital units (₹520 Cr)",
-        "Repayment of term loan borrowings (₹250 Cr)",
-        "General corporate purposes"
-      ],
-      "country": "IN",
-      "currencySymbol": "₹",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 11.0,
-          "estPercent": 1.59
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 11.0,
-          "estPercent": 1.59
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 11.0,
-          "estPercent": 1.59
-        },
-        {
-          "date": "31 Dec",
-          "gmp": 11.0,
-          "estPercent": 1.59
-        }
-      ]
+      "status": "LISTED",
+      "priceBandLow": 18.0,
+      "priceBandHigh": 18.0,
+      "lotSize": 1,
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "openDate": "23-Oct",
+      "closeDate": "23-Oct",
+      "allotmentDate": "-",
+      "listingDate": "23-Oct",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "Lycia Therapeutics, Inc. (LYCA) is a US market IPO on NASDAQ / NYSE.",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": 42.32,
+      "listingGainsPercent": 143.06,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
+    },
+    {
+      "id": "us_cty",
+      "companyName": "City Therapeutics, Inc.",
+      "symbol": "CTY",
+      "logoEmoji": "🇺🇸",
+      "category": "MAINBOARD",
+      "status": "LISTED",
+      "priceBandLow": 18.0,
+      "priceBandHigh": 18.0,
+      "lotSize": 1,
+      "issueSizeCr": 0.0,
+      "freshIssueCr": 0.0,
+      "ofsCr": 0.0,
+      "openDate": "16-Oct",
+      "closeDate": "16-Oct",
+      "allotmentDate": "-",
+      "listingDate": "16-Oct",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "City Therapeutics, Inc. (CTY) is a US market IPO on NASDAQ / NYSE.",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": 21.12,
+      "listingGainsPercent": 16.06,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
     },
     {
       "id": "ipo_supreetche",
@@ -5082,8 +5431,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 10.02,
-      "listingGainsPercent": 0.2,
+      "listingPrice": 10.03,
+      "listingGainsPercent": 0.3,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5126,8 +5475,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.48,
-      "listingGainsPercent": 58.0,
+      "listingPrice": 9.75,
+      "listingGainsPercent": 51.67,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5650,7 +5999,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 9.96,
+      "listingPrice": 9.98,
       "listingGainsPercent": -0.4,
       "peRatio": null,
       "eps": null,
@@ -5694,7 +6043,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 10.5,
+      "listingPrice": 10.28,
       "listingGainsPercent": 5.0,
       "peRatio": null,
       "eps": null,
@@ -5738,8 +6087,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 153.37,
-      "listingGainsPercent": 84.78,
+      "listingPrice": 143.22,
+      "listingGainsPercent": 72.59,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5782,7 +6131,7 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 3.24,
+      "listingPrice": 3.05,
       "listingGainsPercent": -23.77,
       "peRatio": null,
       "eps": null,
@@ -5826,8 +6175,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 17.33,
-      "listingGainsPercent": -3.72,
+      "listingPrice": 17.38,
+      "listingGainsPercent": -7.44,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
@@ -5870,272 +6219,8 @@
       "strengths": [],
       "risks": [],
       "financials": [],
-      "listingPrice": 25.97,
-      "listingGainsPercent": 52.77,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_aspe",
-      "companyName": "Aspen Neuroscience, Inc.",
-      "symbol": "ASPE",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "LISTED",
-      "priceBandLow": 15.0,
-      "priceBandHigh": 15.0,
-      "lotSize": 1,
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "openDate": "30-Oct",
-      "closeDate": "30-Oct",
-      "allotmentDate": "-",
-      "listingDate": "30-Oct",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Aspen Neuroscience, Inc. (ASPE) is a US market IPO on NASDAQ / NYSE.",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": 12.26,
-      "listingGainsPercent": -18.27,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_bbtx",
-      "companyName": "Bambusa Therapeutics, Inc.",
-      "symbol": "BBTX",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "LISTED",
-      "priceBandLow": 16.0,
-      "priceBandHigh": 16.0,
-      "lotSize": 1,
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "openDate": "30-Oct",
-      "closeDate": "30-Oct",
-      "allotmentDate": "-",
-      "listingDate": "30-Oct",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Bambusa Therapeutics, Inc. (BBTX) is a US market IPO on NASDAQ / NYSE.",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": 15.0,
-      "listingGainsPercent": -6.25,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_bhai",
-      "companyName": "Bhav Acquisition Corp II",
-      "symbol": "BHAI",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "LISTED",
-      "priceBandLow": 10.0,
-      "priceBandHigh": 10.0,
-      "lotSize": 1,
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "openDate": "29-Oct",
-      "closeDate": "29-Oct",
-      "allotmentDate": "-",
-      "listingDate": "29-Oct",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Bhav Acquisition Corp II (BHAI) is a US market IPO on NASDAQ / NYSE.",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": 10.01,
-      "listingGainsPercent": 0.1,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_scqc",
-      "companyName": "SPACCircle Acquisition Corp.",
-      "symbol": "SCQC",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "LISTED",
-      "priceBandLow": 10.0,
-      "priceBandHigh": 10.0,
-      "lotSize": 1,
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "openDate": "27-Oct",
-      "closeDate": "27-Oct",
-      "allotmentDate": "-",
-      "listingDate": "27-Oct",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "SPACCircle Acquisition Corp. (SCQC) is a US market IPO on NASDAQ / NYSE.",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": 9.96,
-      "listingGainsPercent": -0.45,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_lyca",
-      "companyName": "Lycia Therapeutics, Inc.",
-      "symbol": "LYCA",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "LISTED",
-      "priceBandLow": 18.0,
-      "priceBandHigh": 18.0,
-      "lotSize": 1,
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "openDate": "23-Oct",
-      "closeDate": "23-Oct",
-      "allotmentDate": "-",
-      "listingDate": "23-Oct",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Lycia Therapeutics, Inc. (LYCA) is a US market IPO on NASDAQ / NYSE.",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": 44.91,
-      "listingGainsPercent": 149.5,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_cty",
-      "companyName": "City Therapeutics, Inc.",
-      "symbol": "CTY",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "LISTED",
-      "priceBandLow": 18.0,
-      "priceBandHigh": 18.0,
-      "lotSize": 1,
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "openDate": "16-Oct",
-      "closeDate": "16-Oct",
-      "allotmentDate": "-",
-      "listingDate": "16-Oct",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "City Therapeutics, Inc. (CTY) is a US market IPO on NASDAQ / NYSE.",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": 22.73,
-      "listingGainsPercent": 26.28,
+      "listingPrice": 26.39,
+      "listingGainsPercent": 57.15,
       "peRatio": null,
       "eps": null,
       "marketCapCr": null,
