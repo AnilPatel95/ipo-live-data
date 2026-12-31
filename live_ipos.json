@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798700420204,
-  "lastUpdatedText": "Live • 31 Dec, 12:30 PM IST",
+  "lastUpdatedMillis": 1798720656836,
+  "lastUpdatedText": "Live • 31 Dec, 06:07 PM IST",
   "totalCount": 93,
   "ipos": [
     {
@@ -550,7 +550,7 @@
       "allotmentDate": "12-Jan",
       "listingDate": "14-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "31-Dec 11:37",
+      "gmpUpdatedTime": "31-Dec 17:33",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [],
       "subscriptionQib": 0.0,
@@ -565,39 +565,39 @@
       "risks": [],
       "financials": [
         {
-          "year": "Jun'26",
-          "revenueCr": 14.43,
-          "patCr": 2.29,
-          "netWorthCr": 9.81
+          "year": "Sep'26",
+          "revenueCr": 29.01,
+          "patCr": 4.58,
+          "netWorthCr": 13.71
         },
         {
           "year": "FY26",
-          "revenueCr": 21.81,
-          "patCr": 2.21,
+          "revenueCr": 53.45,
+          "patCr": 4.97,
           "netWorthCr": 7.59
         },
         {
           "year": "FY25",
           "revenueCr": 0.0,
           "patCr": -0.02,
-          "netWorthCr": 0.0
+          "netWorthCr": 2.7
         }
       ],
       "listingPrice": null,
       "listingGainsPercent": null,
-      "peRatio": null,
-      "eps": 2.48,
-      "marketCapCr": null,
+      "peRatio": 22.4,
+      "eps": 5.58,
+      "marketCapCr": 153.4,
       "promoterHoldingPre": 91.0,
       "promoterHoldingPost": 66.06,
       "faceValue": 10.0,
-      "roe": 23.39,
-      "roce": null,
-      "patMargin": 15.95,
-      "debtToEquity": null,
-      "priceToBook": null,
+      "roe": 65.48,
+      "roce": 39.02,
+      "patMargin": 15.83,
+      "debtToEquity": 0.03,
+      "priceToBook": 12.76,
       "sector": "Aerospace & Defense",
-      "rhpUrl": "",
+      "rhpUrl": "https://www.chittorgarh.net/reports/ipo_notes/rhp_nexa_defence.pdf",
       "drhpUrl": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_23092026182916_DRHP_Nexa_Defence_22-09-2026.pdf",
       "anchorUrl": "",
       "hasAnchor": true,
@@ -954,7 +954,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 52.0,
-      "gmpUpdatedTime": "31-Dec 11:37",
+      "gmpUpdatedTime": "31-Dec 17:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -1038,6 +1038,107 @@
       "currencySymbol": "₹"
     },
     {
+      "id": "ipo_oswalcable",
+      "companyName": "Oswal Cables",
+      "symbol": "OSWALCABLE",
+      "logoEmoji": "📈",
+      "category": "MAINBOARD",
+      "status": "CLOSED",
+      "priceBandLow": 100.0,
+      "priceBandHigh": 106.0,
+      "lotSize": 141,
+      "issueSizeCr": 435.0,
+      "freshIssueCr": 300.0,
+      "ofsCr": 135.0,
+      "openDate": "28-Dec",
+      "closeDate": "30-Dec",
+      "allotmentDate": "31-Dec",
+      "listingDate": "4-Jan",
+      "gmpValue": 2.5,
+      "gmpUpdatedTime": "31-Dec 17:37",
+      "gmpTrend": "BULLISH",
+      "gmpHistory": [
+        {
+          "date": "28 Dec",
+          "gmp": 3.0,
+          "estPercent": 2.83
+        },
+        {
+          "date": "29 Dec",
+          "gmp": 2.0,
+          "estPercent": 1.89
+        },
+        {
+          "date": "30 Dec",
+          "gmp": 0.7,
+          "estPercent": 0.66
+        },
+        {
+          "date": "31 Dec",
+          "gmp": 2.5,
+          "estPercent": 2.36
+        }
+      ],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 6.09,
+      "registrarName": "MUFG Intime India Pvt.Ltd.",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "exchange": "BSE, NSE",
+      "aboutCompany": "Oswal Cables is entering the Indian capital markets (MAINBOARD) in the Cables - Electricals sector with an issue size of ₹435.00 Cr.",
+      "strengths": [],
+      "risks": [],
+      "financials": [
+        {
+          "year": "Sep'26",
+          "revenueCr": 657.11,
+          "patCr": 44.23,
+          "netWorthCr": 181.77
+        },
+        {
+          "year": "FY26",
+          "revenueCr": 626.47,
+          "patCr": 28.93,
+          "netWorthCr": 137.45
+        },
+        {
+          "year": "FY25",
+          "revenueCr": 638.9,
+          "patCr": 29.77,
+          "netWorthCr": 108.58
+        },
+        {
+          "year": "FY24",
+          "revenueCr": 504.46,
+          "patCr": 26.74,
+          "netWorthCr": 78.95
+        }
+      ],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": 69.28,
+      "eps": 1.53,
+      "marketCapCr": 2303.4,
+      "promoterHoldingPre": 93.01,
+      "promoterHoldingPost": 75.04,
+      "faceValue": 5.0,
+      "roe": 21.05,
+      "roce": 15.27,
+      "patMargin": 4.62,
+      "debtToEquity": 1.7,
+      "priceToBook": 14.58,
+      "sector": "Cables - Electricals",
+      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html",
+      "drhpUrl": "https://www.bseindia.com/corporates/download/301711/IPO%20Prior/DRHPREVISED_20250930234426.pdf",
+      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/oswalanchor12d04c38-2fd7-4d35-9550-ccb1d4f17b43.pdf",
+      "hasAnchor": true,
+      "leadManagers": "Pantomath Capital Advisors Pvt.Ltd.",
+      "useOfProceeds": [],
+      "country": "IN",
+      "currencySymbol": "₹"
+    },
+    {
       "id": "ipo_translinet",
       "companyName": "Transline Technologies",
       "symbol": "TRANSLINET",
@@ -1055,7 +1156,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 1.75,
-      "gmpUpdatedTime": "31-Dec 11:37",
+      "gmpUpdatedTime": "31-Dec 17:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -1133,107 +1234,6 @@
       "currencySymbol": "₹"
     },
     {
-      "id": "ipo_oswalcable",
-      "companyName": "Oswal Cables",
-      "symbol": "OSWALCABLE",
-      "logoEmoji": "📈",
-      "category": "MAINBOARD",
-      "status": "CLOSED",
-      "priceBandLow": 100.0,
-      "priceBandHigh": 106.0,
-      "lotSize": 141,
-      "issueSizeCr": 435.0,
-      "freshIssueCr": 300.0,
-      "ofsCr": 135.0,
-      "openDate": "28-Dec",
-      "closeDate": "30-Dec",
-      "allotmentDate": "31-Dec",
-      "listingDate": "4-Jan",
-      "gmpValue": 1.0,
-      "gmpUpdatedTime": "31-Dec 11:37",
-      "gmpTrend": "BULLISH",
-      "gmpHistory": [
-        {
-          "date": "28 Dec",
-          "gmp": 3.0,
-          "estPercent": 2.83
-        },
-        {
-          "date": "29 Dec",
-          "gmp": 2.0,
-          "estPercent": 1.89
-        },
-        {
-          "date": "30 Dec",
-          "gmp": 0.7,
-          "estPercent": 0.66
-        },
-        {
-          "date": "31 Dec",
-          "gmp": 1.0,
-          "estPercent": 0.94
-        }
-      ],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 6.09,
-      "registrarName": "MUFG Intime India Pvt.Ltd.",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "exchange": "BSE, NSE",
-      "aboutCompany": "Oswal Cables is entering the Indian capital markets (MAINBOARD) in the Cables - Electricals sector with an issue size of ₹435.00 Cr.",
-      "strengths": [],
-      "risks": [],
-      "financials": [
-        {
-          "year": "Sep'26",
-          "revenueCr": 657.11,
-          "patCr": 44.23,
-          "netWorthCr": 181.77
-        },
-        {
-          "year": "FY26",
-          "revenueCr": 626.47,
-          "patCr": 28.93,
-          "netWorthCr": 137.45
-        },
-        {
-          "year": "FY25",
-          "revenueCr": 638.9,
-          "patCr": 29.77,
-          "netWorthCr": 108.58
-        },
-        {
-          "year": "FY24",
-          "revenueCr": 504.46,
-          "patCr": 26.74,
-          "netWorthCr": 78.95
-        }
-      ],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": 69.28,
-      "eps": 1.53,
-      "marketCapCr": 2303.4,
-      "promoterHoldingPre": 93.01,
-      "promoterHoldingPost": 75.04,
-      "faceValue": 5.0,
-      "roe": 21.05,
-      "roce": 15.27,
-      "patMargin": 4.62,
-      "debtToEquity": 1.7,
-      "priceToBook": 14.58,
-      "sector": "Cables - Electricals",
-      "rhpUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-rhp_106412.html",
-      "drhpUrl": "https://www.bseindia.com/corporates/download/301711/IPO%20Prior/DRHPREVISED_20250930234426.pdf",
-      "anchorUrl": "https://www.chittorgarh.net/reports/anchor-investor/oswalanchor12d04c38-2fd7-4d35-9550-ccb1d4f17b43.pdf",
-      "hasAnchor": true,
-      "leadManagers": "Pantomath Capital Advisors Pvt.Ltd.",
-      "useOfProceeds": [],
-      "country": "IN",
-      "currencySymbol": "₹"
-    },
-    {
       "id": "ipo_shriramfoo",
       "companyName": "Shriram Food Industry",
       "symbol": "SHRIRAMFOO",
@@ -1251,7 +1251,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "31-Dec 11:37",
+      "gmpUpdatedTime": "31-Dec 17:37",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [
         {
