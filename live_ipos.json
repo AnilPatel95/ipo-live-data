@@ -1,97 +1,9 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798808659527,
-  "lastUpdatedText": "Live • 01 Jan, 06:34 PM IST",
+  "lastUpdatedMillis": 1798837079934,
+  "lastUpdatedText": "Live • 02 Jan, 02:27 AM IST",
   "totalCount": 91,
   "ipos": [
-    {
-      "id": "us_ddr",
-      "companyName": "Artios Pharma Holdings plc",
-      "symbol": "DDR",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 0.0,
-      "priceBandHigh": 0.0,
-      "lotSize": 1,
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "openDate": "18-Dec",
-      "closeDate": "-",
-      "allotmentDate": "-",
-      "listingDate": "-",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Artios Pharma Holdings plc (DDR) is a US market IPO on NASDAQ / NYSE.",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
-    {
-      "id": "us_diag",
-      "companyName": "Diagonal Therapeutics, Inc.",
-      "symbol": "DIAG",
-      "logoEmoji": "🇺🇸",
-      "category": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceBandLow": 0.0,
-      "priceBandHigh": 0.0,
-      "lotSize": 1,
-      "issueSizeCr": 0.0,
-      "freshIssueCr": 0.0,
-      "ofsCr": 0.0,
-      "openDate": "18-Dec",
-      "closeDate": "-",
-      "allotmentDate": "-",
-      "listingDate": "-",
-      "gmpValue": 0.0,
-      "gmpUpdatedTime": "US Calendar",
-      "gmpTrend": "NEUTRAL",
-      "gmpHistory": [],
-      "subscriptionQib": 0.0,
-      "subscriptionNii": 0.0,
-      "subscriptionRetail": 0.0,
-      "subscriptionTotal": 0.0,
-      "registrarName": "Not Applicable (US)",
-      "registrarUrl": "",
-      "exchange": "NASDAQ / NYSE",
-      "aboutCompany": "Diagonal Therapeutics, Inc. (DIAG) is a US market IPO on NASDAQ / NYSE.",
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "listingPrice": null,
-      "listingGainsPercent": null,
-      "peRatio": null,
-      "eps": null,
-      "marketCapCr": null,
-      "promoterHoldingPre": null,
-      "promoterHoldingPost": null,
-      "leadManagers": "Not Disclosed",
-      "useOfProceeds": [],
-      "country": "US",
-      "currencySymbol": "$"
-    },
     {
       "id": "us_blsr",
       "companyName": "BluGlass Limited",
@@ -533,6 +445,94 @@
       "currencySymbol": "$"
     },
     {
+      "id": "us_crtx",
+      "companyName": "Cortex Acquisition Corp",
+      "symbol": "CRTX",
+      "logoEmoji": "🇺🇸",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 10.0,
+      "priceBandHigh": 10.0,
+      "lotSize": 1,
+      "issueSizeCr": 100.0,
+      "freshIssueCr": 100.0,
+      "ofsCr": 0.0,
+      "openDate": "31-Dec",
+      "closeDate": "-",
+      "allotmentDate": "-",
+      "listingDate": "-",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "Cortex Acquisition Corp (CRTX) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $100.0M (10.00M shares).",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
+    },
+    {
+      "id": "us_jatt",
+      "companyName": "JATT IV Acquisition Corp",
+      "symbol": "JATT",
+      "logoEmoji": "🇺🇸",
+      "category": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceBandLow": 10.0,
+      "priceBandHigh": 10.0,
+      "lotSize": 1,
+      "issueSizeCr": 60.0,
+      "freshIssueCr": 60.0,
+      "ofsCr": 0.0,
+      "openDate": "31-Dec",
+      "closeDate": "-",
+      "allotmentDate": "-",
+      "listingDate": "-",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "US Calendar",
+      "gmpTrend": "NEUTRAL",
+      "gmpHistory": [],
+      "subscriptionQib": 0.0,
+      "subscriptionNii": 0.0,
+      "subscriptionRetail": 0.0,
+      "subscriptionTotal": 0.0,
+      "registrarName": "Not Applicable (US)",
+      "registrarUrl": "",
+      "exchange": "NASDAQ / NYSE",
+      "aboutCompany": "JATT IV Acquisition Corp (JATT) is a US market IPO on NASDAQ / NYSE with an estimated offering size of $60.0M (6.00M shares).",
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "listingPrice": null,
+      "listingGainsPercent": null,
+      "peRatio": null,
+      "eps": null,
+      "marketCapCr": null,
+      "promoterHoldingPre": null,
+      "promoterHoldingPost": null,
+      "leadManagers": "Not Disclosed",
+      "useOfProceeds": [],
+      "country": "US",
+      "currencySymbol": "$"
+    },
+    {
       "id": "ipo_nexadefenc",
       "companyName": "Nexa Defence",
       "symbol": "NEXADEFENC",
@@ -550,7 +550,7 @@
       "allotmentDate": "12-Jan",
       "listingDate": "14-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "1-Jan 16:55",
+      "gmpUpdatedTime": "1-Jan 23:29",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [],
       "subscriptionQib": 0.0,
@@ -702,6 +702,11 @@
           "date": "1 Jan",
           "gmp": 250.0,
           "estPercent": 22.34
+        },
+        {
+          "date": "2 Jan",
+          "gmp": 250.0,
+          "estPercent": 22.34
         }
       ]
     },
@@ -800,6 +805,11 @@
         },
         {
           "date": "1 Jan",
+          "gmp": 35.0,
+          "estPercent": 17.24
+        },
+        {
+          "date": "2 Jan",
           "gmp": 35.0,
           "estPercent": 17.24
         }
@@ -902,6 +912,11 @@
           "date": "1 Jan",
           "gmp": 11.0,
           "estPercent": 1.59
+        },
+        {
+          "date": "2 Jan",
+          "gmp": 11.0,
+          "estPercent": 1.59
         }
       ]
     },
@@ -999,6 +1014,11 @@
         },
         {
           "date": "1 Jan",
+          "gmp": 15.0,
+          "estPercent": 4.26
+        },
+        {
+          "date": "2 Jan",
           "gmp": 15.0,
           "estPercent": 4.26
         }
@@ -1175,6 +1195,11 @@
           "date": "1 Jan",
           "gmp": 45.0,
           "estPercent": 9.72
+        },
+        {
+          "date": "2 Jan",
+          "gmp": 45.0,
+          "estPercent": 9.72
         }
       ]
     },
@@ -1273,6 +1298,11 @@
         },
         {
           "date": "1 Jan",
+          "gmp": 121.0,
+          "estPercent": 7.27
+        },
+        {
+          "date": "2 Jan",
           "gmp": 121.0,
           "estPercent": 7.27
         }
@@ -1375,6 +1405,11 @@
           "date": "1 Jan",
           "gmp": 38.0,
           "estPercent": 25.33
+        },
+        {
+          "date": "2 Jan",
+          "gmp": 38.0,
+          "estPercent": 25.33
         }
       ]
     },
@@ -1473,6 +1508,11 @@
         },
         {
           "date": "1 Jan",
+          "gmp": 21.0,
+          "estPercent": 6.36
+        },
+        {
+          "date": "2 Jan",
           "gmp": 21.0,
           "estPercent": 6.36
         }
@@ -1826,7 +1866,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 52.0,
-      "gmpUpdatedTime": "1-Jan 17:02",
+      "gmpUpdatedTime": "1-Jan 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -1851,6 +1891,11 @@
         },
         {
           "date": "1 Jan",
+          "gmp": 52.0,
+          "estPercent": 64.2
+        },
+        {
+          "date": "2 Jan",
           "gmp": 52.0,
           "estPercent": 64.2
         }
@@ -1932,7 +1977,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 2.5,
-      "gmpUpdatedTime": "1-Jan 17:02",
+      "gmpUpdatedTime": "1-Jan 23:37",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -1957,6 +2002,11 @@
         },
         {
           "date": "1 Jan",
+          "gmp": 2.5,
+          "estPercent": 2.36
+        },
+        {
+          "date": "2 Jan",
           "gmp": 2.5,
           "estPercent": 2.36
         }
@@ -2038,7 +2088,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "1-Jan 17:02",
+      "gmpUpdatedTime": "1-Jan 23:37",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [
         {
@@ -2063,6 +2113,11 @@
         },
         {
           "date": "1 Jan",
+          "gmp": 0.0,
+          "estPercent": 0.0
+        },
+        {
+          "date": "2 Jan",
           "gmp": 0.0,
           "estPercent": 0.0
         }
@@ -2138,7 +2193,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "1-Jan 17:02",
+      "gmpUpdatedTime": "1-Jan 23:37",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [
         {
@@ -2163,6 +2218,11 @@
         },
         {
           "date": "1 Jan",
+          "gmp": 0.0,
+          "estPercent": 0.0
+        },
+        {
+          "date": "2 Jan",
           "gmp": 0.0,
           "estPercent": 0.0
         }
@@ -2345,6 +2405,11 @@
           "date": "1 Jan",
           "gmp": 1.0,
           "estPercent": 1.23
+        },
+        {
+          "date": "2 Jan",
+          "gmp": 1.0,
+          "estPercent": 1.23
         }
       ],
       "subscriptionQib": 0.0,
@@ -2496,6 +2561,11 @@
           "date": "1 Jan",
           "gmp": 5.0,
           "estPercent": 6.76
+        },
+        {
+          "date": "2 Jan",
+          "gmp": 5.0,
+          "estPercent": 6.76
         }
       ]
     },
@@ -2593,6 +2663,11 @@
         },
         {
           "date": "1 Jan",
+          "gmp": 30.0,
+          "estPercent": 10.38
+        },
+        {
+          "date": "2 Jan",
           "gmp": 30.0,
           "estPercent": 10.38
         }
@@ -2693,6 +2768,11 @@
           "date": "1 Jan",
           "gmp": 3.0,
           "estPercent": 10.0
+        },
+        {
+          "date": "2 Jan",
+          "gmp": 3.0,
+          "estPercent": 10.0
         }
       ]
     },
@@ -2790,6 +2870,11 @@
         },
         {
           "date": "1 Jan",
+          "gmp": 8.0,
+          "estPercent": 9.76
+        },
+        {
+          "date": "2 Jan",
           "gmp": 8.0,
           "estPercent": 9.76
         }
