@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "lastUpdatedMillis": 1798788345196,
-  "lastUpdatedText": "Live • 01 Jan, 12:55 PM IST",
+  "lastUpdatedMillis": 1798808659527,
+  "lastUpdatedText": "Live • 01 Jan, 06:34 PM IST",
   "totalCount": 91,
   "ipos": [
     {
@@ -550,7 +550,7 @@
       "allotmentDate": "12-Jan",
       "listingDate": "14-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "1-Jan 11:34",
+      "gmpUpdatedTime": "1-Jan 16:55",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [],
       "subscriptionQib": 0.0,
@@ -1826,7 +1826,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 52.0,
-      "gmpUpdatedTime": "1-Jan 11:37",
+      "gmpUpdatedTime": "1-Jan 17:02",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -1932,7 +1932,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 2.5,
-      "gmpUpdatedTime": "1-Jan 11:37",
+      "gmpUpdatedTime": "1-Jan 17:02",
       "gmpTrend": "BULLISH",
       "gmpHistory": [
         {
@@ -2037,9 +2037,9 @@
       "closeDate": "30-Dec",
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
-      "gmpValue": 1.51,
-      "gmpUpdatedTime": "1-Jan 11:37",
-      "gmpTrend": "BULLISH",
+      "gmpValue": 0.0,
+      "gmpUpdatedTime": "1-Jan 17:02",
+      "gmpTrend": "NEUTRAL",
       "gmpHistory": [
         {
           "date": "28 Dec",
@@ -2063,8 +2063,8 @@
         },
         {
           "date": "1 Jan",
-          "gmp": 1.51,
-          "estPercent": 0.57
+          "gmp": 0.0,
+          "estPercent": 0.0
         }
       ],
       "subscriptionQib": 0.0,
@@ -2138,7 +2138,7 @@
       "allotmentDate": "31-Dec",
       "listingDate": "4-Jan",
       "gmpValue": 0.0,
-      "gmpUpdatedTime": "1-Jan 11:37",
+      "gmpUpdatedTime": "1-Jan 17:02",
       "gmpTrend": "NEUTRAL",
       "gmpHistory": [
         {
